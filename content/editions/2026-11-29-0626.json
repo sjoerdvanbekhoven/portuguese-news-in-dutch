@@ -1,0 +1,395 @@
+{
+  "id": "2026-11-29-0626",
+  "generatedAt": "2026-11-29T06:26:39.463Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 226,
+  "intro": "De politieke strijd over de begroting voor 2027 escaleert: premier Montenegro wil niet alle door het parlement aangenomen wijzigingen uitvoeren, terwijl oppositieleider Carneiro president Seguro om ingrijpen vraagt. Tegelijk lanceert Oeiras-burgemeester Isaltino Morais een nieuwe centrumpartij en kiest buurland Spanje vandaag een nieuw parlement. Dichter bij huis: Oliveira do Hospital start met gescheiden inzameling van etensresten en in de gemeente Tábua zijn honderden aardbeibomen geplant.",
+  "articles": [
+    {
+      "title": "Begrotingsruzie: regering wil oppositiewijzigingen toetsen en deels niet uitvoeren",
+      "category": "Politiek",
+      "lead": "Premier Luís Montenegro kondigt aan dat de regering alle begrotingsregels die PS en Chega samen door het parlement hebben gekregen gaat controleren, en dat ze niet zal uitvoeren wat volgens haar de scheiding der machten schendt. De PS spreekt van een affront.",
+      "body": [
+        "Montenegro zei zaterdag dat de regering 'alle begrotingsnormen' die door Chega en de PS zijn aangenomen zal nalopen, om te onderscheiden 'wat juridisch of grondwettelijk legitiem is' van wat 'de scheiding der machten en de beslissingsautonomie van de regering schendt'. Als voorbeeld van dat laatste noemde hij het voorstel voor een btw-vrij voedselpakket (IVA Zero). Hij verweet de oppositie 'caprices' en 'desoriëntatie'.",
+        "De premier beloofde tegelijk een begrotingsoverschot (superavit) in 2027 en zei geen moties te verwachten die de regering ten val brengen.",
+        "PS-leider José Luís Carneiro eiste opnieuw dat Montenegro de door het parlement aangenomen maatregelen uitvoert. Hij beschuldigde de premier van arrogantie en van het 'afronteren' van de Portugezen, ook omdat de regering volgens hem niet reageert op de gestegen kosten van levensonderhoud. Carneiro vroeg president António José Seguro om in te grijpen, maar zei ook de tijd van de president te respecteren. Volgens Carneiro was het geen vergissing van de PS om voor IVA Zero te stemmen.",
+        "Het begrotingsproces was dit jaar uitzonderlijk: er werden ruim 2.800 wijzigingsvoorstellen ingediend, een record, met vijf dagen stemmingen. Slechts 343 voorstellen, minder dan 12 procent, werden aangenomen. Commentatoren speculeren over de mogelijkheid dat de president de begroting voorlegt aan het Constitutioneel Hof (Tribunal Constitucional).",
+        "In de vorige editie diende Chega een eigen wet in voor het btw-vrije voedselpakket; nieuw is dat de regering nu openlijk zegt bepaalde aangenomen normen niet te zullen toepassen."
+      ],
+      "context": "De Orçamento do Estado (OE) is de jaarlijkse rijksbegroting. De minderheidsregering van Montenegro (PSD, centrumrechts) is afhankelijk van de PS (socialisten) of Chega (radicaal-rechts) voor meerderheden. De president kan wetten laten toetsen door het Constitutioneel Hof voordat hij ze ondertekent.",
+      "slug": "begrotingsruzie-regering-wil-oppositiewijzigingen-toetsen-en",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2483/",
+          "title": "2h. PM acusa oposição de ser \"caprichosa\""
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2460/",
+          "title": "1h. Governo vai verificar normas aprovadas pelo Chega e PS"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/11/28/politica/noticia/montenegro-promete-superavit-2027-afasta-cenario-mocoes-2196690",
+          "title": "Montenegro promete superavit em 2027 e afasta cenário de moções"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3091907/governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Governo vai verificar normas orçamentais aprovadas por Chega e PS"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/28/carneiro-pressiona-montenegro-a-aplicar-medidas-do-oe-e-aponta-caminho-a-seguro/",
+          "title": "Carneiro pressiona Montenegro a aplicar medidas do OE e aponta caminho a Seguro"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXotaFhnY1dpNTB0QWpiS0FuZVZZMVpPVjNZaDNQc0ZNc1lZTHhJcGRJZG11b2ljSkpieHEwTjNWVFVGYzJkVU5VZGV5OUVmSHZzWTR6SnZYMmVOQURfY2l3ZWZjWkdMNUk2LUdnbVdOSzV6dXVMdjZpQlFRR1VZZUlUN0JfVWNTOFFzVkpYYWRwZkZrbTExbnBEQnlGcFAyek5oR3pfdjdIV1FwSWhHYg?oc=5",
+          "title": "Carneiro diz que Montenegro tem de cumprir a lei e pede intervenção de Seguro - Observador"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/lider-do-ps-acusa-primeiro-ministro-de-afrontar-os-portugueses/",
+          "title": "Líder do PS acusa primeiro-ministro de afrontar os portugueses"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/opiniao/que-trapalhada/",
+          "title": "Que trapalhada!"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/opiniao/a-crise-politica-continua/",
+          "title": "A crise política continua"
+        }
+      ]
+    },
+    {
+      "title": "Isaltino Morais lanceert nieuwe centrumpartij 'Fazemos'",
+      "category": "Politiek",
+      "lead": "De burgemeester van Oeiras, Isaltino Morais, heeft een nieuwe partij gepresenteerd, 'Fazemos' ('Wij doen'), die zich 'radicaal gematigd' noemt en een 'geblokkeerd land' wil vlottrekken.",
+      "body": [
+        "Volgens Morais wil Fazemos de politieke en economische blokkades van het land oplossen en 'de grondbeginselen en waarden van de democratie' herstellen. Hij richt zich al op het parlement, maar zegt zijn mandaat als burgemeester van Oeiras 'tot het einde' uit te dienen.",
+        "Morais is voorlopig het enige gezicht van de partij. Bij de presentatie waren volgens berichten een voormalig Chega-parlementslid en oud-bestuurders van de PSD aanwezig. Hij belooft binnen zes maanden hervormingsvoorstellen voor essentiële terreinen te presenteren.",
+        "Chega-leider André Ventura beschuldigde Morais ervan met de nieuwe partij Chega te willen afremmen. Commentatoren op televisie waren verdeeld; sommigen noemden hem een omstreden en autoritaire figuur."
+      ],
+      "context": "Isaltino Morais is een ervaren politicus, oud-minister voor de PSD en al decennia burgemeester (presidente da Câmara) van Oeiras bij Lissabon. Hij is een bekende maar omstreden figuur; hij werd eerder veroordeeld in een corruptie- en belastingzaak.",
+      "slug": "isaltino-morais-lanceert-nieuwe-centrumpartij-fazemos",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/reportagem-observador/isaltino-apresenta-fazemos-partido-radicalmente-moderado/",
+          "title": "Isaltino apresenta Fazemos. Partido \"radicalmente moderado\""
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/28/isaltino-morais-afirma-que-o-seu-partido-fazemos-vem-para-resolver-um-pais-bloqueado/",
+          "title": "Isaltino Morais afirma que o seu partido “Fazemos” vem para resolver um país bloqueado"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNby1Hb2VtdzNFdHZzYlE1bGpvRFlfMUdQZkZlSVhNNW5sRFktVU9YYjdIeERoczZESWltUGRxc0lhY0ZucFFCc1paM2dmUlZodVFHY0YyRC1XLV8yU0tXUzAxbG5vSkNWZU93WVJpNEJsUlhuMXRhaXo2b3dDckZJckhPWFBFRUhKTlFtVjBMZERSX2dtWDh6QzlEd0sxLUZZYkRjLUltNUVnY21CbFJ0YlhobERFQmdOOFZ1Mg?oc=5",
+          "title": "Fazemos. Isaltino Morais apresenta novo projeto político num \"país bloqueado\" - RTP"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2483/",
+          "title": "2h. PM acusa oposição de ser \"caprichosa\""
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUW9ELWZPM0d2NnRMdnNVaFIxWWh1QXVITlNyZ3RBb1dsZmtMLW9SYVhZUnRvRzVTYU5hSU16dW4yeU81MmFKbG95bDdabnVBWTRodE5VNm5aWVVQUkRqZlBxZlBpTDUxRTd5VTFFYW81YTg0NVNWYUpDVjA4XzdFaEI2NzJJQzZ0cTBsWkh3Ni1OMk5SZ1YzUGl2bGpkLXV5YUVoUFczUEU5bFlkR1NldkVQNXd1Slg0anV1Nmp1ZUFxVTNXOVpmaDdzeVdzOVFub3pCVVMtSXVKY1pRZWllWC1aZTY4Um44el9MN3AwOGdXMjJuSnA1WTVNcldYRzBUWjRlb2wyM0NYZzdrbzBiVUJFR0FrRDZuVm9vOHNXSGtnNlEzTk9KT1ln?oc=5",
+          "title": "Isaltino Morais \"está a jogar no interesse mediático que ele próprio tem\" e \"na procura do centro que supostamente desapareceu, o que não é verdade\" - CNN Portugal"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMmFOZHcxMFNkemM0NmVZTVI4eGFoeDc0ZGxyLUE5TGIyLUlFZkZNNkR3S1oxLUpnczRKQm15d1lqRElySWltdVhjQUV2SzlIZ2hJaS1TN2tOd3Z3UWF6WnpQdVJBRVdZcXZWV1Z6Z0VveDJHLTZ6dWNWMU9wZEQ5bVRsN29ta21EM09EMW1yRTRYQ2kxelZtZV8xQWpNNVBZUWJBMDRyQUVVbW1fU2FBMVFocDBtZWdhakRpbVdPZnY2c3I0N2IzV2ZaT3F0ZkVuM0lHeTZESVZsTmY1eTA5TTBiS24xd3NtX1E4dWdQUVo0YnlMREl2SDU5Q3AxQnFfQTJRUVBRMndMd3RiaUpwRHhDZWpkaWVHUHBlTkEtaW4?oc=5",
+          "title": "\"Isaltino Morais tem um perfil que está nos antípodas daquilo que ele quer fazer: sempre foi uma personagem polémica, arrogante, autoritária\" - CNN Portugal"
+        }
+      ]
+    },
+    {
+      "title": "Politie haalt tenten van woonprotest in Lissabon weg",
+      "category": "Samenleving",
+      "lead": "De politie heeft de tenten van de 'Acampada' op het Restauradores-plein in Lissabon ontmanteld, waar op 1 december de officiële herdenking plaatsvindt. De actievoerders zeggen dat hun strijd doorgaat.",
+      "body": [
+        "Het protestkamp dreigde de ceremonie van 1 december (Dia da Restauração) op hetzelfde plein te verstoren. Zaterdag haalde de politie de tenten weg; de actievoerders kondigden aan dat de 'strijd niet eindigt'.",
+        "President Seguro sprak zich volgens Observador uit tegen een politiecharge op de demonstranten.",
+        "In Coimbra loopt sinds 14 november een vergelijkbaar kamp op de Praça da República. Burgemeester Ana Abrunhosa zei dat dit zonder verstoring van de openbare orde verloopt en dat de gemeente dat recht niet zal inperken."
+      ],
+      "context": "Vorige editie meldden we dat het woonprotest botste met de viering van 1 december; nieuw is dat de politie het kamp in Lissabon nu heeft opgeruimd. 1 december is een nationale feestdag die het herstel van de Portugese onafhankelijkheid van Spanje in 1640 herdenkt.",
+      "slug": "politie-haalt-tenten-van-woonprotest-in-lissabon-weg",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNXzQwY2JsVEdIM2o1U3VHeERBMThhWHFVU0pQUVM1RnF0WmUwXzJuSTlxQkNCcDBwYkZ2LWs5czA4WmVpb2U4MFhNenUzb005YWkxNzY1V2tIbTBxM2FzdnJ1M1h3SEQzcjBWNW9LYlVyNHlRMENhaUV5OU1NR0o0M1U0SDJqbXVnNWl4Qkl5ZGEtWkp5SVlxMkVVRnJ6dHZ4cTlnaUhR?oc=5",
+          "title": "Polícia desmonta tendas da acampada dos Restauradores - Expresso"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/11/27/acampada-de-coimbra-e-um-direito-que-a-camara-nao-limita-ana-abrunhosa/",
+          "title": "Acampada de Coimbra é um direito que a Câmara não limita – Ana Abrunhosa"
+        }
+      ]
+    },
+    {
+      "title": "Spanje kiest vandaag nieuw parlement; rechtse meerderheid verwacht",
+      "category": "Internationaal",
+      "lead": "Zo'n 38,6 miljoen Spanjaarden mogen vandaag stemmen in vervroegde verkiezingen. Peilingen voorspellen een meerderheid voor rechts en extreemrechts, wat een einde zou maken aan acht jaar linkse regeringen.",
+      "body": [
+        "Premier Pedro Sánchez (socialisten) schreef de verkiezingen op 5 oktober uit nadat het parlement twee decreten met woonmaatregelen had verworpen.",
+        "Scenario's die Portugese media schetsen: een regering van de PP met steun van extreemrechts, een nieuwe linkse samenwerking rond Sánchez, of opnieuw verkiezingen.",
+        "Portugese commentatoren wijzen erop dat een verlamd Spanje minder gewicht heeft in de EU, waar het vaak een belangrijke bondgenoot van Portugal is. Spaanse banken beheersen bovendien ongeveer een derde van de Portugese bankenmarkt; de Banco de Portugal en de Banco de España overleggen inmiddels elk kwartaal."
+      ],
+      "context": "Alberto Núñez Feijóo leidt de conservatieve Partido Popular (PP); extreemrechts is in Spanje vertegenwoordigd door Vox.",
+      "slug": "spanje-kiest-vandaag-nieuw-parlement-rechtse-meerderheid-ver",
+      "sources": [
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3091935/espanhaeleicoes-38-6-milhoes-chamados-a-votar-em-legislativas-antecipadas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Espanha: 38,6 milhões chamados a votar em legislativas antecipadas"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbEtGWG04emJacThmcUxXYTJOLWdZY3JLcDBBNVpsTTFFQ0lLUjZBUmZERjlkVVpLc2lOZmpReDhLNC1tbnF3V3JRWGN1SVN6aHlwSDl2NmZEZHBpN2szQWxMMXNwMFZwS2wyV3ZkSlB2SVEwZHE1ZldwdUpTRmZkTnRKUm9MMzNCSWNackpMMU1fYXpNcExxeWFtSndENDhfYk9QWlphZzMteEV4RW9OLURHTi16MjhsdDVNUVRhNGhQN0ZkUUJhYU1naUFDVGc3aGlSUlBsenRia1plT3lfcHJSSXhkUDJtUzBvbG00QmZvc0M1eVRubThmZ2NidDMzemVMR2dVM3FGWW50WTY3MEF5akc?oc=5",
+          "title": "Governo com apoio da extrema-direita, nova 'geringonça' de Sánchez ou mais eleições: estes são os cenários para o futuro de Espanha - CNN Portugal"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/opiniao/espanha-sem-ilusoes-e-sem-fantasmas/",
+          "title": "Espanha sem ilusões e sem fantasmas"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/11/28/economia/noticia/portugal-espanha-reunemse-tres-meses-causa-banca-2196559",
+          "title": "Portugal e Espanha reúnem-se a cada três meses por causa da banca"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUxncWdfdTZvNFBRSWp5TzhCZnhTMmFRWnJJRDNfeVFic21vcExRS3dTdUFzSVpSUzhCZkFzT3NidDJBdk1TMFliNWFaM0hDTUZoZzJ1bGNLUGd2dTVaQVd0Mzg4QWI5akFKRG5vSm10QzNkTzhoR3Q2VHJNMEFPVks3NW5OYlFpYVM1NnpweUFQSU9KWGVZRURZY3BfMmFkclJmM3FRbFpJeHRJOU9TNzF1UnkzdnlSRVZNV242ODZGZkd2NzBrV1UxVXZHQQ?oc=5",
+          "title": "\"A pequena batota\" de Feijóo na \"guerra\" com Sánchez pela liderança de Espanha - CNN Portugal"
+        }
+      ]
+    },
+    {
+      "title": "Lego begint in januari met werving voor fabriek in Estarreja",
+      "category": "Economie",
+      "lead": "Lego, dat ongeveer een miljard euro investeert in een nieuwe fabriek in Estarreja (district Aveiro), start begin volgend jaar met het aannemen van personeel.",
+      "body": [
+        "Tot eind 2027 wil het Deense bedrijf 50 à 60 mensen in dienst nemen. Uiteindelijk moet de fabriek zo'n duizend banen opleveren.",
+        "De bouw van het complex van 115.000 vierkante meter moet in de eerste helft van 2027 beginnen; de productie staat gepland voor de tweede helft van 2030.",
+        "Ook voor het spoor in de regio is er nieuws: het tweede deel van de hogesnelheidslijn Lissabon-Porto, dat door de gemeente Coimbra loopt, wordt volgens burgemeester Ana Abrunhosa in december gegund aan een consortium onder leiding van het Spaanse Sacyr."
+      ],
+      "context": "",
+      "slug": "lego-begint-in-januari-met-werving-voor-fabriek-in-estarreja",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/28/contratacao-para-fabrica-da-lego-que-vai-criar-mil-empregos-em-estarreja-arranca-ja-em-janeiro/",
+          "title": "Contratação para fábrica da Lego que vai criar mil empregos em Estarreja arranca já em janeiro"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/28/eco-quiz-lego-vai-abrir-fabrica-de-mil-milhoes-de-euros-em-estarreja/",
+          "title": "ECO Quiz. Lego vai abrir fábrica de mil milhões de euros em Estarreja?"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/11/27/segundo-troco-de-alta-velocidade-deve-ser-adjudicado-em-dezembro/",
+          "title": "Segundo troço de alta velocidade deve ser adjudicado em Dezembro"
+        }
+      ]
+    },
+    {
+      "title": "Oliveira do Hospital start proef met gescheiden inzameling etensresten; ruim 600 aardbeibomen in Tábua",
+      "category": "Regio",
+      "lead": "In Oliveira do Hospital, zo'n 15 à 20 km van Meda de Mouros, staan de eerste containers voor voedselafval. In de eigen gemeente Tábua zijn meer dan 600 aardbeibomen (medronheiros) geplant.",
+      "body": [
+        "De Câmara Municipal van Oliveira do Hospital is een proefproject begonnen voor gescheiden inzameling van voedselresten (biorresíduos alimentares) in containers dicht bij huis (contentores de proximidade). Het project kan volgens berichten tot 150 gezinnen omvatten.",
+        "In de gemeente Tábua zijn meer dan 600 medronheiros geplant, meldt Correio da Beira Serra. Verdere details over locatie en initiatiefnemer staan niet in het bericht.",
+        "Ook in Oliveira do Hospital: met het programma 'mOHve-te Sénior' biedt de gemeente samen met 14 lokale organisaties beweegactiviteiten voor ouderen aan. De kerstverlichting gaat daar op 4 december aan, met een programma tot in januari."
+      ],
+      "context": "De medronheiro (Arbutus unedo, aardbeiboom) is een inheemse, relatief brandbestendige struik/boom die goed past in een permacultuur-quinta; van de vruchten wordt ook de brandewijn aguardente de medronho gestookt. Sinds 2024 zijn Portugese gemeenten verplicht bioafval gescheiden in te zamelen; veel gemeenten zijn daar nog mee bezig.",
+      "slug": "oliveira-do-hospital-start-proef-met-gescheiden-inzameling-e",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFZBdmRRWkJJSjBZTERtVnFCUW93MWFtOTNTYVJreS1lMkxGY1U2dlNjSGc3eEpwbzhVR0I4eUlkbXNJWHFLQncxUmVpUUkwNWJhbEU0Z3ktcHVNNlZ2MGIwVHR4cXlYMVBhUFJwWGc0Y2toVGdZNktLZnkxN09FN1p1UUdfcms4ODNwX3NjcUlxalBvSV90RE5oZEtzMmY3OTZUX05ZY2hSVE0waG9CZXZ6a1RPeU1LN010MFlkMzhEMUwwdWlKQQ?oc=5",
+          "title": "Oliveira do Hospital avança com projeto-piloto de recolha seletiva de biorresíduos alimentares - Seia Digital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVp4cmQ0YXM0VnJYX0FKV2dkUlZmeXA0VS1aVzhxaTh3cFh6Uk9JMnB2ZVlzQjhFSHVESVV4NV9kV29sVllsU01uRWtXVWFpNzRRalRsd293SjBqZEpCODN4aGZCRjVvQng1cHRZZThmMEl4dUNidVQ1VmhCcHhSVmVxY1lzMHdOcXF4enBEZzc3UDdkRnpMY2RJX0tHNEloSHRhQTBFdDNEM01BaEtJMThJc09ZU3dPZ3dtQkdIOUxIbW5jenozcEpmeHFlOEdkRklQbXRqdDU3cmpCUWZMSg?oc=5",
+          "title": "Oliveira do Hospital lança projeto-piloto de recolha de biorresíduos que pode abranger 150 famílias - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGV1RFo1OHF0WDlpbTNPRHQ2eXZrbFJIZDA1UEFyaV81ZmVsTHZjZkd6VkZ2LWRSOW5uOENsYW43dVJ0OUlHekd6SVBZVklXQTExaGdiU2ZmTjhwb3pmS21uT29wRy1WT2tlYUpNNTJaSTQ5QXBTaU9ScjRJUFA1NnVIbVYwUzZvRHl5Uk1zSE1BUnBKY0FKUTRZOW5Fa2VQaWZ2blZVN25zYXhFLU1nd2NndXV3ZFZiTThUeUFJc0JQTzhP?oc=5",
+          "title": "Oliveira do Hospital instala novos contentores para separar resíduos alimentares - Notícias ao Minuto"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaFY2YVBnZFlMWHRWSEs3SGZsN2dMU3UxXy0tWE4zS214WTV5TUJVVnJ4UGI3TW9yVHFwWlI4Z3gtNzYtcnNNZzhpYzI4bmd4LU9GVnI4em9tQl95SUNQN2lXaWtlVHVkYnNfb3FHaVJwLVVWODc5OHJKLUVSVnFwbC1nSWcwYVlKVGZmcHRpeE9qamlaRTQxZVBiaXBuWHRxYm9Gd2NoR19mcXRLQnFXU2piWFRrdERpM00zSmltTUtDakXSAcgBQVVfeXFMTm9FSUV5emduNGdoUXZJYlRvUHItQUg3Qm1kVjFLeFNweEFzZ0JIM3dnWUNMOTE1TUZPc1dPcU1GcEQ0a2dza25QQ2Z4QXNJX2VMUE8xdjhrRE9fWi15YzY4VTJyS2Y5M0ZqZjdUd3I4eWtiWFFqNGQ2b21aWW5aTVV3ZG1nVHVEU09HRTJwdUpaa3p2LVBVd2liUGt3ZmttcC1uVEFHVmRMaUlNM0tVdVY1NTM0ZDNaNzlBbUlYa1dKMFVXajJSRjU?oc=5",
+          "title": "Oliveira do Hospital instalou primeiros contentores para recolha de biorresíduos alimentares - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONkRIYWlrX2xLR0FJY1hFQzZVY0dKWXdnWkxkUlRneVFoUkRjLWdZaFFyRHpVNElRazR5YzlzQnN3TVEzcVpmMHY2LW5SQjlYcFFDWklfQXJQRXc4VWM3bU91SU9WeVBjUkloTGE3b3BGcWFqNWZoZGxQa2VBbHRDSHhHaS04WkFsOHRKNU1ONm9RWmpFeExEOHNhRnd4bFF6bDhqZnZucHI0am96OGZkZ0FZZnhMTWdNT1JoMUd5MHJKbjJfMDlQb3FCMGUzUGpJNkhnY1lBSUFqTTA3a25FcWp5SlJqS0ZoQmZReklxaWlTc3Ry?oc=5",
+          "title": "Oliveira do Hospital avança com projeto-piloto de recolha seletiva de biorresíduos alimentares em contentores de proximidade - Câmara Municipal de Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT19kRTFKTEtDdHRYalNiOXJoLVgxMGlodDJQX01yWjVWUFpVXzQ3bGFxbzJKdjRDaXZVRUp6YzVKMWFsMnZEbXNtMnR3MG51cEljaFItNEtzWU5qSjNEaDg2bVRMM2dGVHFaUzZraHp6X1c3ZmZPU1hKOERGY0ppTWFaczVVM3F4M0tvRWhHZmNoaC12WVZIMXJnRV9jMnJscUp4a3FXYXk1ZTRtazJXNWVFdXB4aWJ0QS1laFcxdWZCeGFKaVZpNjg1b3M?oc=5",
+          "title": "Novos contentores para recolha de resíduos alimentares chegam a Oliveira do Hospital - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR3V4c1ZYYms5V2I1WDN0MF9xYnhOOW5PN1pjajBfVjBlcXFTMG5ZQWF2SU44Yjl6WDEyaFJsMm5VQ1pzeGRTRkRRRkNlbmZ5dUF3dzFRcTFuRjk4MUNLUGtoR1o0VEVlWmZhLWZXYkg0RXY0N2FmS2M4YW5VWVVtQ3JySENFUlRKd2RIV3dDZjg0SGhzUGdQdzJGaGk5enlPT3ZwWTFtYndpS0lDTUpSUl9ELUdsVFk3ckJMZnRn0gHDAUFVX3lxTFBETUd6c0xCZEJuT2NqbjRBc05Uak50eUFZbzJ4RHJoYWJLbHU0ZlR6Mko4UHExT2Vfc3ZFSENkNDZ2VWMya0NBaGNuTUpfbWxZM0lLS0ZjQWdKYkdxTXdLS1U4eUtZVlNKUUtwV3ZHMDhZZktfQ2lRQTh4SG9BN2lLQWo0cXFTSWVyLXpxdWl0RWw4dnlHYlVNWTZGNjNSY1dNOXBBYmt3ZEhSOVlIdC03NHFaUUpDNFY0RWRBUG8wMTNlbw?oc=5",
+          "title": "Oliveira do Hospital reforça recolha seletiva de biorresíduos alimentares com novos contentores - Folha do Centro"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXRkNGN4TTZrZTV4WUJZSGFxRnpQdFpfeVNYOGZNVl9oVWJPWEFPaEN1S0dQNS1XbGlSTndzNF9TZEZ0czJXUkd5WVJfTF9tSDZ3QzZveXZnb0xFRll2ZHlYZ29zRkhkUXJ6T0s5bW1LTG8yWTl4QklHemJYOE00Sk5pRWdvTXFUUnJXOEJOdmhKUdIBlwFBVV95cUxPVW1NbUxvUmZfeW1STVJva3R3VG1TVnpmUU5PZ2pxamhFamhiQTVQNXRLU1Y5aWNUYVlaR1BuWTV0TzhobktpUmFKN0U5NGpMd3JteWNDaXVFX1lyQ0NvZXliUTlFM2Fmd3dnREh2WUwtUmlVVGljSTZFeW5JUHkyTWVSdlRqNTJ0WUg4cEs5RU1sQmRlcGtr?oc=5",
+          "title": "Mais de 600 medronheiros plantados no concelho de Tábua - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZHdndWxtc0d1aHBCTkFhWGRETm9YN3ozUGJ2NUZRQkFRdlZpM3M0Y1cxVTE2aDAxdDhkNmY1cjZaTnNFSXY0UXV2YTQza2szYUo0bmViRjV1VldXaV82emJSRkpHRW81UDFnTWV3UncxUEJLZGV0RFU2SzA5R1o0d3A5YVVDWXplQnEtQWh2NVNTMU85Y3k4TDhmM2REWXd1UF85RHNCVjFoN2dsRDEwY2xrLVE5cGJ2NnFfY0lNcXcyYzJHNWVEQ09n0gGeA0FVX3lxTFBaTUxqSm5sUE1OdUp5ZHJ6NWFqdHZtcjE5dDFnVi1fbFVHdE1sZnZEN1ZmdW5LbmZad3IyZlBZMjN4VGhpY21nRzdpb1V6S09scm0zWHNBUTBmc0o5bllwb1dKY0l6WTNoMkw1Tk1rdUV6N1dRbEpIdVotUDlvem9ldEo1T3k0ZDlPTklaNDFobjBISFlrU2lMdnlZSVZ2dGVlMlcxX2lLM0M5OUZwVHl0UlVaSjJ5ejViMDRmUVFXN21UczFtb2VKQ3ZnMW4tNTdYYmQ2SUlaTkRHOEl2dDdKTEt3OVI0U0xEZEFpUmhUaF92eDE5RmpGWGxiMV93TnQ5a0hqS3g4YjdNRTMtWU5uZmFiVXRlQ1ZSejE4cFdFSEMyUUV6WllIQk9LQU5iU3V5RzRWUFlGalRoR0REMlhRZ3VGSHJJMHNkb2VjbHBZdHhZeUw5b3p4SHBsRXpaeDYtNmEybFh5WDFRMkpUVl9ha2Zmd3VERmxmdUtkWWY1Y2xzTDJfX21xa2ZqenNObzNJTE1pVjdtZVlnVFB0UQ?oc=5",
+          "title": "Município de Oliveira do Hospital lança programa “mOHve-te Sénior” junto de 14 entidades do concelho - Rádio - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU053R3VwYmE2QU1fanBEaTcwb1BVZVlDT19NQVBrQUJLTU5nOHBUd20taWpxSlpuN0xRMFNHM1E1R3BkcGVFSlpKTmVnYlZzNE8yZlRPbzR1VkZBYld4QmVNYnZMN2VWMmRSYUdEVnBhS09ZZDF1UFJGNGllMHBHOTZXTkktc0pRREpzSWR0MDJSNTdJLTdWYVdKSVQwQWk3R2VlRkhRcEtoRTQ2Y0RPWWNmQ0hMeEJISFQ2SkxmWXlsQlFaa2Rkd19uSEZwTGM?oc=5",
+          "title": "Oliveira do Hospital lança programa de atividade física para a população sénior - Central Press"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFRlUmxDaGgwQmtUY1pLSUp6R3R1QlZyTEFYcGZvcEdrU2d0eW9vVHozWVBOdVlNTTE5SExHeTZFdWZHRVYzRVpxNlYwbUNMYWlva3l4bWZzOWZtd3FOYkVHdFZ0RVpYSmN1Yk5BV0dRdWd3QWJJbUVmN2xSRExJV0xKRmRhQkMya0s0aEZ5Mjl5OVNFSzFvZm1jcS1nVW41VnRrcWtIQmhSRU9pdEhYbjEzYlNRZE0wVGYxelM1ZG43QdIBxwFBVV95cUxQaVpoeHZOTlFGMkhjYUJHY0NGMU9DYVZxaDAxTlpHaHR2bXpiWkJrREhicXZlT0o0MFRGclJiVi1jN3ZxLTlsbGkzWVF5ai1aUzRXVWlkSnFEOWJ5SlEwNXZDUWJhVzBxTnlHQ0R4UFFmLUMxeXo0V3dWUjJNWkxrOWVrZ2xaLW90MUZ2RzlHYTFsRkZJTWRhX2ttaFlsZXhIeTRDT3loR0pMZjlmMVhOczlUWkpZdjZ1UTEyTnVXLU4yakJlZHJv?oc=5",
+          "title": "Oliveira do Hospital inaugura luzes de Natal a 4 de Dezembro e prepara programa até Janeiro - Correio da Beira Serra"
+        }
+      ]
+    },
+    {
+      "title": "Arganil: bouwaanvragen online en recorddeelname aan Desafio Picos do Açor",
+      "category": "Regio",
+      "lead": "De gemeente Arganil, op zo'n 15 à 20 km van Meda de Mouros, heeft een online platform gelanceerd voor bouw- en urbanismeprocedures. De trailwedstrijd Desafio Picos do Açor verwacht 1800 deelnemers.",
+      "body": [
+        "Via het nieuwe platform kunnen inwoners en bouwers urbanismeprocessen (zoals vergunningsaanvragen) digitaal indienen en volgen bij de Câmara Municipal van Arganil.",
+        "Het Desafio Picos do Açor, een loopevenement in de Serra do Açor, verwacht met 1800 atleten de grootste editie ooit.",
+        "De staatssecretaris voor Energie bezocht Arganil om honderd jaar elektriciteit in de gemeente te markeren. Verder viert de gemeentebibliotheek Miguel Torga haar dertigjarig bestaan en is de kerstmarkt van Arganil van 3 tot en met 6 december."
+      ],
+      "context": "Voor wie een quinta opbouwt is de Câmara Municipal het loket voor bouwvergunningen (licenciamento); Meda de Mouros valt onder Tábua, maar de buurgemeenten werken vaak met vergelijkbare systemen.",
+      "slug": "arganil-bouwaanvragen-online-en-recorddeelname-aan-desafio-p",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGpLNjFhUXNIVThEcnhHNFlCSUNYemU3UDNiUHRlamVOTDdIb1lHaGtIeHNCcG1TdVktZVk2c1NsUm5KNW9La3hDSkdQbmJnbnZ3bERQUTFJOFE3VGlXc0FFb2F3SlRtSkxlTTBBV3FoV3ZZYWhaaUNBUWFOM2NDSkJMVFBfRzN2RFBDcGlMM2NhT29PMUY1NXYyZFpBN3pVcHphZGFXUHRsV0hUcGdpVWZzQjJlZnhkbVBqOQ?oc=5",
+          "title": "Município de Arganil lança plataforma online para processos de urbanismo - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONDJ2VUk4SGVSYThlNV9BWEFZUGFvQUVpTFhDNmIxUEx0eEVER1BmWlFXLTJub2labmN0b2ExUkp1STZLb1hfQmYzNWRoXzJOQjlyajVOaUNUM2s2T2t1eVoyMERYTmJRQTlLeWo2YzRXNVZJX0ZJQjd1QTZ4alJ6S1YwSlluM3paTDJKX2dVQzN1ZkNlM285SnRyQld3WGhHXzMwektHRXhxdEFfdVNqTmZabzUyNHdnNlJWR3pjeGg?oc=5",
+          "title": "Arganil: Desafio Picos do Açor espera 1800 atletas na maior edição de sempre - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmdnNE04S19sb04yOGNWYlI4czZSaVlOMXI1WVpXWDRLdnVaQ25Hb1NSUF9jck5OQldlVEdlQ3JTTVo5QzJ5TzhWY2gzT1hVcmdxUjNiNVhqOVkyWWpDUVNtb2ZpaURzSEJWZW0waGxwQ3hvbVl1VmtIcHRBN2NRMTNBdGNnVDVKVzlrZWM3bmdLSnBxRWVOVHo5X0xBU1hBc2xvejRLUQ?oc=5",
+          "title": "Desafio Picos do Açor espera 1800 atletas na maior edição de sempre - Município de Arganil"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZC1lTEdHMGtsR2VWcmROYVp1cWdSUTNMNlFmR2dfX01Gck5pZVJpVEpEckYwTzl4Q3hmMW1vVUExdFVzdHF3V2pTVFRrTlNFb2xhNGowcjY3WEw0X1JkYlREa042MExoWEVrekhkcWVGQmhLUUtXUW9oZ01UX3BMQjVYaHpWLTlGZE9qYVI0clBrQjJfUV9jMjJ4UVNVcnQwOURkaGZON3lNMUEtV3BBV3Nn0gG3AUFVX3lxTE16MUNPZWY2MTJia2dzaGxKQ3QwNjdRZlk4OGpMNVMtNUwwcGZoWHlqdmY5MnRqZ2E1TzBJWjA2TU5WUTR4OTVGWnBpX1VpR3otZklNTFZXUVFwUWJQbnB1ZThEMlNiQkdhbkFYeS1qTG5sV09nR00xZDdkLUZLOUZ4VnNEcFYxVjdMVXhQcFdUMnNDdTkzSjc4cEFnY2c0QlM3TjhMalVOX213anU1b3E4cGU4ZkVRQQ?oc=5",
+          "title": "Secretário de Estado da Energia em Arganil para assinalar 100 anos de eletricidade - Rádio Boa Nova - - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLThmNlFid3VZQUl5bzhXQjZQSzRKOEd6RmNPY0Q1SGh5UVpWQTl5SkFWZTB5T0lqQlRsMk9Ualg1VWZfLTNLT2NQRTdvZEh6NHNHaGlfVERTQWM4QnktOU1obm1sTEJYaG15OTV3aEE1TGFlTjBOX3ZpTHJrWXMzTDBzc0pxYjBiamFhVGtKLVRwLTNJUlM4YlRER2ZZaHM2aW1XRmx0R0dlaVRRUnJFclRDRThlNnpXZ0t0ZlJKUm1Ra3hhQ3Z5b0c1U29yWXc?oc=5",
+          "title": "Biblioteca Municipal Miguel Torga – Arganil celebra 30 anos com a comunidade - Município de Arganil"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRHNOSnVqdUt6X0pCQ0NPQ1dwcTYwSlUzNVFyclBIbmwzSzVKcklORWFZUGJSQnpjOTkyVFA5djEzR012c3hjYUZNVm1MNWRua2Q1elo5Z1RoaGVxN09Wbk9KWlBWcGtIdnh5bC01VXA5ektIUS1rS2ZtUVoyaHJES0NPNktRa2ZuNm9Fd3pPWdIBlAFBVV95cUxOdl90VXk1OGwwQ0EtNk44TVZ1SUJvZ203aWE5WGFNWlpDUXhBMTF4OXpBNG5fbzIxelhlYnltSVNtcHQ5ekNNN2JHcmRUajFQVXZTcUNLNHBhQzlKUmtuaEYxbVVFYmt3NVIyZ044OE1IcUxPSzZVMWx0WHB4OFp6ZmoxaXY1S2ktXzRiRWQ2YWp3RElM?oc=5",
+          "title": "Mercado de Natal de Arganil decorre de 3 a 6 de dezembro - Rádio Boa Nova - Oliveira do Hospital - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjBINVpQdVJJM0dVUG9ORTlDVHdqMFVoTzBnd2pxRHZHNzllQmZWb2tDdzdtVEtHV3h3VXk5RldwUENsMHotLXNPT1J3aFdmeEFvcFdIdzJfX1NjQ1doenJPMncwZ2YxdHFucGJLOFpPYnFLR0R1alg5UkNoczFjWG5FWi0wVnZwTTNNNlpyZmZCQ3hfc2wzTm1yblBPRF9MalhvXzFn?oc=5",
+          "title": "Mercado de Natal de Arganil promete quatro dias de magia e animação - Município de Arganil"
+        }
+      ]
+    },
+    {
+      "title": "Abel Ferreira wint derde Copa Libertadores met Palmeiras",
+      "category": "Sport",
+      "lead": "De Portugese trainer Abel Ferreira heeft met het Braziliaanse Palmeiras voor de derde keer de Copa Libertadores gewonnen, het belangrijkste clubtoernooi van Zuid-Amerika.",
+      "body": [
+        "In de finale in Montevideo (Uruguay) won Palmeiras met 1-0 van het Argentijnse Estudiantes de La Plata, door een doelpunt van de Paraguayaan Ramón Sosa in de 52e minuut.",
+        "Het is Ferreira's twaalfde prijs met Palmeiras. Hij is daarmee de Portugese trainer met de op één na meeste titels in de grote continentale clubtoernooien.",
+        "President Seguro, de voetbalbond en de Liga feliciteerden hem. Ferreira zei na afloop dat hij om extra vakantie vraagt om in Lousada van een nieuwe auto te genieten."
+      ],
+      "context": "",
+      "slug": "abel-ferreira-wint-derde-copa-libertadores-met-palmeiras",
+      "sources": [
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/desporto/3091892/perfil-abel-ferreira-reconquista-america-do-sul-com-cabeca-fria-e-coracao-quente#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Abel Ferreira reconquista América do Sul com cabeça fria e coração quente"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/desporto/3091878/taca-libertadores-abel-ferreira-campeao-sul-americano-pela-terceira-vez-com-palmeiras#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Abel faz história e é o segundo treinador português com mais troféus"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/desporto/3091896/taca-libertadores-presidente-da-republica-destaca-trio-de-exitos-de-abel-ferreira#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Presidente da República destaca trio de êxitos de Abel Ferreira"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/desporto/3091897/proenca-felicita-abel-ferreira-em-nova-afirmacao-do-talento-portugues#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Proença felicita Abel Ferreira em nova \"afirmação do talento português\""
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXlBOW1ReWVPS1V3V0x5RUFJVFNjc1dQN1lSXzAzQllOU2t1M3NIY1NibGFJTjV0NXpGMklmSnp6WU9RRnd5R280ZUN0eHBJd0VhNkRhWHkzYk9iRVI3ZVAzXzFNUnJhWkRKUjBEOU1sazY0eG50bmtoVTdQQ0pwckx6c1ZZd054Y242WDZzZFN1blBKb0RPeXZFNVBaVFpvcGpYU092SE9PRndNWV9vZU9EVDRjWmpvOHJub1g4T3A?oc=5",
+          "title": "Abel Ferreira vai pedir mais férias: \"Comprei um carro e quero desfrutar em Lousada\" - Maisfutebol"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "o Orçamento do Estado",
+      "nl": "de rijksbegroting",
+      "example": "O Governo vai verificar as normas do Orçamento do Estado aprovadas pelo Parlamento."
+    },
+    {
+      "pt": "IVA zero",
+      "nl": "btw-vrij (0% btw)",
+      "example": "A proposta do IVA zero foi aprovada pelo PS e pelo Chega."
+    },
+    {
+      "pt": "os biorresíduos",
+      "nl": "bioafval, gft",
+      "example": "Oliveira do Hospital instalou contentores para biorresíduos alimentares."
+    },
+    {
+      "pt": "a recolha seletiva",
+      "nl": "gescheiden inzameling",
+      "example": "O município avança com a recolha seletiva de resíduos alimentares."
+    },
+    {
+      "pt": "o medronheiro",
+      "nl": "de aardbeiboom",
+      "example": "Foram plantados mais de 600 medronheiros no concelho de Tábua."
+    },
+    {
+      "pt": "eleições antecipadas",
+      "nl": "vervroegde verkiezingen",
+      "example": "Espanha vota hoje em legislativas antecipadas."
+    }
+  ]
+}
