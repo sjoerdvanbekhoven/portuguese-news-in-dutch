@@ -1,0 +1,345 @@
+{
+  "id": "2026-11-30-0626",
+  "generatedAt": "2026-11-30T06:26:42.602Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 224,
+  "intro": "De rechtse ommezwaai in Spanje domineert het nieuws: de Partido Popular wint de verkiezingen en kan met Vox een meerderheid vormen. In Portugal staken vandaag zorgmedewerkers en niet-onderwijzend schoolpersoneel. De regering heeft de belasting op brandstof opnieuw aangepast, en over de begroting voor 2027 blijft het onrustig. In de regio gaat het over compensatie voor de geplande stuwdam van Girabolhos en over de kerstmarkten in Arganil en omgeving.",
+  "articles": [
+    {
+      "title": "Spanje kiest rechts: PP wint, Vox wordt onmisbaar voor regering",
+      "category": "Internationaal",
+      "lead": "De conservatieve Partido Popular (PP) heeft de vervroegde Spaanse parlementsverkiezingen van zondag gewonnen. Samen met het radicaal-rechtse Vox heeft rechts een absolute meerderheid, waarmee na acht jaar een einde komt aan de regeringen van de socialist Pedro Sánchez.",
+      "body": [
+        "Zoals in de vorige editie verwacht, heeft het rechtse blok een ruime meerderheid behaald. Volgens RTP komt de PP op 132 zetels. Dat is geen meerderheid op eigen kracht, dus de partij heeft Vox nodig om te regeren. Vox groeit duidelijk en komt op meer dan 50 zetels. Volgens Observador haalt rechts in totaal 184 zetels. De opkomst wordt overal 'historisch' genoemd.",
+        "PP-leider Alberto Núñez Feijóo zei dat Spanje heeft gekozen voor 'een krachtige verandering' en gaat ervan uit dat hij premier wordt. Vox-leider Santiago Abascal sprak van 'missie volbracht'; zijn aanhangers riepen 'Sánchez de gevangenis in!'. Commentatoren verwachten dat Vox mogelijk in de regering komt. Dat zou voor het eerst sinds Franco zijn dat radicaal-rechts in Spanje meeregeert.",
+        "Sánchez erkende de nederlaag 'zonder verdenkingen of complottheorieën' en noemde het 'een trieste nacht voor het land'. Hij beloofde dat de socialisten terugkomen. Hij blijft parlementslid en leider van de PSOE. Links van de PSOE was het een zware nacht: Podemos haalde het parlement niet meer en Frente Amplio bleef steken op 13 zetels. De Catalaanse ERC won wel vier zetels.",
+        "De Portugese premier Luís Montenegro feliciteerde zijn 'vriend' Feijóo en wees op diens grondige kennis van Portugal. Ook António Costa (Europese Raad), Ursula von der Leyen en de Amerikaanse president Trump reageerden positief. Analisten verwachten onder meer snelle veranderingen in het beleid voor woningen en migratie."
+      ],
+      "context": "Feijóo was jarenlang regionaal leider van Galicië, de Spaanse regio die direct boven Noord-Portugal ligt. Vox is een radicaal-rechtse partij die vaak wordt vergeleken met het Portugese Chega. Wat er in Spanje gebeurt, raakt Portugal direct via handel, grensverkeer en de Europese politiek.",
+      "slug": "spanje-kiest-rechts-pp-wint-vox-wordt-onmisbaar-voor-regerin",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/a-hist-ria-do-dia/o-que-esperar-do-novo-governo-de-espanha/",
+          "title": "O que esperar do novo Governo de Espanha?"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/especiais/oito-anos-depois-o-sanchismo-foi-derrotado-nas-urnas-e-o-fim-de-sanchez-a-frente-do-psoe/",
+          "title": "Derrota eleitoral é o fim de Sánchez à frente do PSOE?"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/11/30/a-noite-de-pesadelo-que-varreu-o-podemos-do-mapa-e-deixou-a-esquerda-espanhola-em-minimos/",
+          "title": "A noite de pesadelo para a esquerda varreu o Podemos do mapa"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/especiais/na-senda-para-derrubar-sanchez-bloco-de-direita-conseguiu-supermaioria-historica-agora-pp-e-vox-terao-de-conviver-na-moncloa/",
+          "title": "Com supermaioria, PP e Vox terão de conviver na Moncloa"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/11/30/a-maioria-de-direita-a-queda-da-esquerda-e-o-reforco-dos-independentistas-o-novo-parlamento-espanhol/",
+          "title": "O novo Parlamento espanhol"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/5h-eleicoes-espanha-pp-conseguiu-132-mandatos-nao-tem-maioria_a1_1782453",
+          "title": "5h Eleições Espanha: PP conseguiu 132 mandatos, não tem maioria"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/mundo/direita-garante-maioria-nas-eleicoes-espanholas-e-pp-apresenta-feijoo-como-novo-primeiro-ministro_e1782338",
+          "title": "Direita garante maioria nas eleições espanholas e PP apresenta Feijóo como novo primeiro-ministro"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/mundo/pedro-sanchez-despede-se-do-governo-no-que-diz-ser-uma-noite-triste-para-o-pais_v1782436",
+          "title": "Pedro Sánchez despede-se do governo no que diz ser \"uma noite triste para o país\""
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/mundo/nunez-feijoo-falou-aos-apoiantes-o-pp-voltou-a-ganhar-as-eleicoes_v1782433",
+          "title": "Núñez Feijóo falou aos apoiantes: \"O PP voltou a ganhar as eleições\""
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/11/29/mundo/noticia/pp-vox-conseguem-maioria-espanha-vitoria-retumbante-ultima-hora-2196737",
+          "title": "PP e Vox conseguem maioria em Espanha, numa vitória retumbante à última hora"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3092199/pp-vence-eleicoes-em-espanha-mas-precisa-do-vox-para-formar-governo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "PP venceu, mas precisa do Vox para governo. Espanha virou à Direita"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3092190/ue-felicita-feijoo-pela-vitoria-nas-eleicoes-em-espanha#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Espanha. UE felicita Feijóo e destaca \"participação histórica\""
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3092182/vox-celebra-derrota-de-sanchez-e-avanca-para-governo-com-pp#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Vox celebra derrota de Sánchez e avança para governo com PP"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3092178/trump-celebra-derrota-de-sanchez-em-espanha-diz-ser-otima-noticia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Trump celebra derrota de Sánchez em Espanha, diz ser \"ótima notícia\""
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3092168/montenegro-felicita-feijoo-pela-vitoria-em-espanha#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Montenegro felicita \"amigo\" Feijóo pela vitória em Espanha"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3092174/sanchez-reconhece-vitoria-do-pp-e-afirma-socialistas-voltarao-a-governar#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Sánchez reconhece vitória do PP e afirma socialistas voltarão a governar"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeWJlYVFSaG9ZMktqVHJwd0E4N0tWSk5wZ2R1aHhXWHJhaXdVSmd4WWtkd1RILVprOUx4Y3dDVmJmV2RlYk5kWWZucUpDdFdGTWlpVjdaZmFXTUxSblV0T2lNWjNUYVcxX3IwY3dsLU9kdlhuY05vUWs2eEw4YzMzMk1WdS13WFNyS1pRSFl3Uk1ETUhxTmM3Z09yN0RZMExvaktrd1ZmeXN4Z2x1YVpIeTZLd2dOcTJiX1U5cEFSc1NpVjRHTXpWUzJRQmZDT29rSS1DaDhfSm5La3RnQTlCeGJFdmJ2VUd2bUNCWTZkMlBwRm9XU2Z6bE9LZFNLZHBLeTNydGFMdi1zZmFuQ2c?oc=5",
+          "title": "Espanha: Partido Popular consegue 32,2% dos votos e pode alcançar maioria absoluta em aliança com o Vox e a UPN - SIC Notícias"
+        }
+      ]
+    },
+    {
+      "title": "Landelijke staking in de zorg en bij niet-onderwijzend schoolpersoneel",
+      "category": "Samenleving",
+      "lead": "Medewerkers in de gezondheidszorg en niet-onderwijzend personeel van scholen staken vandaag 24 uur, in het hele land.",
+      "body": [
+        "De staking is uitgeroepen door vakbonden, waaronder het Sindicato Nacional dos Trabalhadores dos Serviços e de Entidades com Fins Públicos (Stts). Volgens deze bond houden zorgmedewerkers de nationale gezondheidsdienst SNS elke dag draaiende met diensten van 14 tot 16 uur. Ook zouden beoordelingen al jaren achterlopen en zouden de loopbanen hen achterstellen.",
+        "'Zonder antwoord van de regering is staken het enige middel dat overblijft', aldus de vakbond. Houd er vandaag rekening mee dat er in gezondheidscentra (centros de saúde), ziekenhuizen en scholen minder dienstverlening kan zijn."
+      ],
+      "context": "Het SNS (Serviço Nacional de Saúde) is de publieke gezondheidszorg in Portugal. Het 'niet-onderwijzend personeel' (pessoal não docente) zijn bijvoorbeeld conciërges, kantinepersoneel en administratief personeel op scholen.",
+      "slug": "landelijke-staking-in-de-zorg-en-bij-niet-onderwijzend-schoo",
+      "sources": [
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/pais/trabalhadores-da-saude-e-nao-docentes-estao-hoje-em-greve_n1782454",
+          "title": "Trabalhadores da saúde e não docentes estão hoje em greve"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3092224/trabalhadores-da-saude-e-nao-docentes-em-greve-nacional-hoje#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Trabalhadores da Saúde e não docentes em greve nacional hoje"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2474/",
+          "title": "4h. Trabalhadores da Saúde e não docentes em greve"
+        }
+      ]
+    },
+    {
+      "title": "Brandstof wordt goedkoper, maar minder dan verwacht door aanpassing brandstofaccijns",
+      "category": "Economie",
+      "lead": "Benzine en diesel worden vanaf maandag goedkoper. De regering heeft de brandstofaccijns (ISP) echter opnieuw verhoogd, waardoor de prijsdaling kleiner uitvalt.",
+      "body": [
+        "Volgens verschillende media dalen de prijzen van benzine en diesel deze week (30 november tot 6 december). Door een zogeheten 'fiscale rem' (travão fiscal) merken automobilisten minder van die daling bij het tanken.",
+        "Volgens de technologiesite Pplware heeft de regering opnieuw aan de ISP gesleuteld. Daardoor daalt diesel niet langer met de eerder verwachte 8,5 cent. Hoe groot de daling aan de pomp precies wordt, verschilt per pompstation."
+      ],
+      "context": "De ISP (Imposto sobre os Produtos Petrolíferos) is de Portugese accijns op brandstof. De regering past deze regelmatig aan: als de olieprijs daalt, gaat de belasting vaak deels omhoog, zodat de prijs aan de pomp minder hard zakt. In het binnenland, waar je bijna niet zonder auto kunt, merk je dat direct in je portemonnee.",
+      "slug": "brandstof-wordt-goedkoper-maar-minder-dan-verwacht-door-aanp",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMm1BRkNvMnhjcHpwRTljdkNIN083cThxLWFEa2NLREs3UXFIS2ZwVm91YU4tQ0FkVnQybG9YZlRhM1RjYWhubTBRQTJlaFM0ZGwyX29JMmJDOFVoY0p1aXFqSmN6cF8ycmZXbE1zc2ltOFh2YW94eThOSlQ2dVRRNE93Mk5CMUp3bF9GOUVXblpiZ2pzSnRsdEdLdzgybVJ0V25YNmh0VEpCMUNhVjdJRA?oc=5",
+          "title": "Combustíveis: Travão fiscal reduz alívio na hora de atestar a partir desta segunda-feira - Diário de Notícias"
+        }
+      ]
+    },
+    {
+      "title": "Begrotingsruzie gaat door; Chega wil pensioen op 65 in de grondwet",
+      "category": "Politiek",
+      "lead": "Het conflict over de begroting voor 2027 (OE2027) loopt door. PS-leider José Luís Carneiro verwijt premier Montenegro dat hij 'de Portugezen beledigt'. Deze week volgt een spoeddebat in het parlement.",
+      "body": [
+        "Dit is een vervolg op het verhaal uit de vorige editie. Premier Montenegro herhaalde dat de regering alle wijzigingen zal toetsen die PS en Chega samen door de begroting hebben gekregen. Volgens SAPO had de regering tegen bijna zes op de tien aangenomen wijzigingen gestemd.",
+        "PS-leider José Luís Carneiro zei dat de regering de Portugezen beledigt door sommige begrotingsregels niet uit te voeren en door niets te doen aan de stijgende kosten van levensonderhoud. Oud-minister Paulo Portas verweet de PS juist vier fouten rond de begroting. Volgens hem heeft de PS daardoor het gezag verloren om 'rode lijnen' te trekken. ECO meldt dat er deze week een spoeddebat over de begroting is.",
+        "Daarnaast heeft Chega zijn voorstel voor een grondwetsherziening aangevuld. De partij wil in de grondwet vastleggen dat iedereen op 65-jarige leeftijd, of na 40 jaar premie betalen, met volledig pensioen kan, zonder kortingen."
+      ],
+      "context": "Het Orçamento do Estado (OE) is de jaarlijkse rijksbegroting. Montenegro (PSD) leidt een minderheidsregering, en daarom kunnen PS (socialisten) en Chega (radicaal-rechts) samen wijzigingen doordrukken. Een grondwetswijziging vraagt een tweederdemeerderheid in de Assembleia da República, het Portugese parlement.",
+      "slug": "begrotingsruzie-gaat-door-chega-wil-pensioen-op-65-in-de-gro",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV2pXQ1g4NlR4SlZ6bHpyelhqRHhqbm5la3BPZllDQlg2YzdBSXlLLXVfbFRhX0NfeGVhejN1bW5RT0N6VGNYS0VFWWxtNXFybUhZMWF0V3F6Qm9yQ3ZaQ2VoX01XRW1zRXlsYjdpTnFaaGFqeFVrRDZsYVFTU2NsYlpDWENZMFgwYTRuQ2NLZjk0WjdjUFViV2s1TUJPdFkwN1FRRTg5aHJCSzlLaE9scXA2UWRXRE5WbHgwNVQyQk9Vdw?oc=5",
+          "title": "Montenegro diz que Governo vai analisar todas as normas aprovadas por PS e Chega no Orçamento - Diário de Notícias"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/lider-do-ps-acusa-primeiro-ministro-de-afrontar-os-portugueses/",
+          "title": "Líder do PS acusa primeiro-ministro de afrontar os portugueses"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPNi01VzBtTERkSlRxQ2tmVUtrcDJuaTRnYzl2VnRaZ0pCTmJtWTBLbnlubmo3V3Y2SXRJa2pMbnR3VVphRDBXRExyc2RlSEt6NDNJekRneW5iS2xZdktZelpkRUROblRXS1hXMzFGS3ByejJTUlBqakh2alhWRFZOaEx5VktqRnBWMDlPTEFFd05YZjhJR0cyMjJKVnJVZnBSaG9maDVTWVVqQlhQb1hCTDFqY0ZGVVNZZl9FaHhrWGFVRzVEN0lwTGJiMS1Delh6S0ZyQUp1aWM0bEVBYkhCODZNMGxpQkdrQ0E1VkVvbVQ3TkFHUHBWSHRWeXdiMEJLN2dkSzBEb1NPMHh2dTY0aUkzbE83OV9EWGdQeDhmRm9kRWFtQzdYNEVGbk0zdzJKVkhyQnR4UFZrdw?oc=5",
+          "title": "Paulo Portas acusa PS de quatro erros no Orçamento e diz que perdeu autoridade para traçar \"linhas vermelhas\" - CNN Portugal"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/",
+          "title": "ECO da Semana: Inflação, debate de urgência sobre OE2027 e emprego nos EUA"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/29/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/",
+          "title": "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma"
+        }
+      ]
+    },
+    {
+      "title": "Hoofd van Alqueva-irrigatiebedrijf EDIA overleden",
+      "category": "Landbouw",
+      "lead": "José Pedro Salema, sinds 2013 president van EDIA, het staatsbedrijf achter het irrigatiesysteem van het Alqueva-stuwmeer, is zondag op 53-jarige leeftijd overleden.",
+      "body": [
+        "Salema was landbouwingenieur en overleed na een langdurige ziekte, meldde het bedrijf aan persbureau Lusa.",
+        "Het ministerie van Landbouw en Zee zei dat hij 'een zeer belangrijke rol' heeft gespeeld bij de uitbreiding van de irrigatie (regadio) in de regio. Ook de PSD in het district Beja reageerde op zijn overlijden."
+      ],
+      "context": "Alqueva in de Alentejo is het grootste stuwmeer van West-Europa. Via EDIA (Empresa de Desenvolvimento e Infraestruturas do Alqueva) levert het irrigatiewater aan grote landbouwgebieden. In discussies over water en landbouw in Portugal is het een belangrijk voorbeeld.",
+      "slug": "hoofd-van-alqueva-irrigatiebedrijf-edia-overleden",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/29/morreu-o-presidente-da-edia-jose-pedro-salema-aos-53-anos/",
+          "title": "Morreu o presidente da EDIA, José Pedro Salema, aos 53 anos"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3092159/governo-lamenta-a-morte-do-presidente-da-edia-e-destaca-papel-relevante-no-projeto-de-alqueva#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Governo lamenta a morte do presidente da EDIA: \"Papel relevante\""
+        }
+      ]
+    },
+    {
+      "title": "Minister belooft compensatie voor gemeenten rond geplande stuwdam van Girabolhos",
+      "category": "Regio",
+      "lead": "De gemeenten die te maken krijgen met de geplande stuwdam van Girabolhos in de rivier de Mondego krijgen compensatie in de vorm van energievoordelen en betere wegen. Dat belooft de minister van Milieu en Energie.",
+      "body": [
+        "De minister zei dat er wordt bekeken welke voordelen of compensaties (contrapartidas) er komen. Daarbij gaat het onder meer om lagere elektriciteitstarieven voor de betrokken gemeenten. De burgemeesters vroegen vooral om betere bereikbaarheid. De gemeenten bepalen zelf mee hoe de compensatie eruitziet.",
+        "Girabolhos ligt in de bovenloop van de Mondego, ruwweg enkele tientallen kilometers ten noordoosten van Meda de Mouros. Het nieuwsbericht noemt geen bedragen en geen planning."
+      ],
+      "context": "De stuwdam van Girabolhos is al jaren gepland in de bovenloop van de Mondego, tussen Seia, Gouveia, Mangualde en Nelas. Zo'n dam heeft gevolgen voor het landschap, de waterhuishouding en de lokale economie in de Beira-regio.",
+      "slug": "minister-belooft-compensatie-voor-gemeenten-rond-geplande-st",
+      "sources": [
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/11/28/ministra-promete-contrapartidas-na-regiao-abrangida-pela-barragem-de-girabolhos/",
+          "title": "Ministra promete contrapartidas na região abrangida pela barragem de Girabolhos"
+        }
+      ]
+    },
+    {
+      "title": "Kerstmarkten en kerstverlichting in Arganil, Oliveira do Hospital en Góis",
+      "category": "Regio",
+      "lead": "In de buurgemeenten begint de kerstperiode. Arganil houdt van 3 tot 6 december een kerstmarkt, Oliveira do Hospital ontsteekt de kerstverlichting op 4 december en Góis heeft op 19 en 20 december een kleine kerstmarkt.",
+      "body": [
+        "Arganil, zo'n 15 à 20 kilometer van Meda de Mouros, belooft 'vier dagen magie en vermaak' op de kerstmarkt (Mercado de Natal) van 3 tot en met 6 december.",
+        "Oliveira do Hospital, aan de andere kant van Meda de Mouros, zet de kerstverlichting aan op 4 december. De gemeente heeft een programma met activiteiten tot in januari.",
+        "In Góis keert het Mercadinho de Natal terug in de Casa do Artista, op 19 en 20 december. Er is ambachtswerk te koop en er zijn streekproducten.",
+        "Verder kregen de vrijwillige brandweer van Arganil (Bombeiros de Arganil) een nieuw voertuig, dat bij hun verjaardag werd ingezegend. Arganil kreeg ook voor het tiende jaar op rij de milieuonderscheiding Bandeira Verde ECOXXI."
+      ],
+      "context": "In deze dorpen en stadjes zijn kerstmarkten belangrijke ontmoetingsplekken. Het is ook een goede gelegenheid om lokale producenten en ambachtslieden te leren kennen, wat handig kan zijn voor wie zelf een quinta opbouwt. De Bombeiros Voluntários zijn de vrijwillige brandweer, die in deze bosrijke streek ook de eerste hulp bij bosbranden en ambulancevervoer verzorgt.",
+      "slug": "kerstmarkten-en-kerstverlichting-in-arganil-oliveira-do-hosp",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdl90VXk1OGwwQ0EtNk44TVZ1SUJvZ203aWE5WGFNWlpDUXhBMTF4OXpBNG5fbzIxelhlYnltSVNtcHQ5ekNNN2JHcmRUajFQVXZTcUNLNHBhQzlKUmtuaEYxbVVFYmt3NVIyZ044OE1IcUxPSzZVMWx0WHB4OFp6ZmoxaXY1S2ktXzRiRWQ2YWp3RElM0gGUAUFVX3lxTE52X3RVeTU4bDBDQS02TjhNVnVJQm9nbTdpYTlYYU1aWkNReEExMXg5ekE0bl9vMjF6WGVieW1JU21wdDl6Q003YkdyZFRqMVBVdlNxQ0s0cGFDOUpSa25oRjFtVUVia3c1UjJnTjg4TUhxTE9LNlUxbHRYcHg4WnpmajFpdjVLaS1fNGJFZDZhandESUw?oc=5",
+          "title": "Mercado de Natal de Arganil decorre de 3 a 6 de dezembro - Rádio Boa Nova - Oliveira do Hospital - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZC1EUk1kOWVLZDRBcnc2UzBwcnhNY1FJa3V2eUQwX0R2UXRaUDdZd29tNXlsRlN3bjFHR3UxMGVuS2ctU2tSVTZGNnN6RTBlZVBOc08xWXlYLUF4ZlVBeWpWVHZNRHpRMGRPVGJZZERVYjM0MDFBZXkyVWEyc2w2WURZOW1Wb3NfLW5KTTlzaWJhbml0UDY5alVlRWNmS0EweGFxQURJRQ?oc=5",
+          "title": "Mercado de Natal de Arganil decorre de 3 a 6 de dezembro - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjBINVpQdVJJM0dVUG9ORTlDVHdqMFVoTzBnd2pxRHZHNzllQmZWb2tDdzdtVEtHV3h3VXk5RldwUENsMHotLXNPT1J3aFdmeEFvcFdIdzJfX1NjQ1doenJPMncwZ2YxdHFucGJLOFpPYnFLR0R1alg5UkNoczFjWG5FWi0wVnZwTTNNNlpyZmZCQ3hfc2wzTm1yblBPRF9MalhvXzFn?oc=5",
+          "title": "Mercado de Natal de Arganil promete quatro dias de magia e animação - Município de Arganil"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFRlUmxDaGgwQmtUY1pLSUp6R3R1QlZyTEFYcGZvcEdrU2d0eW9vVHozWVBOdVlNTTE5SExHeTZFdWZHRVYzRVpxNlYwbUNMYWlva3l4bWZzOWZtd3FOYkVHdFZ0RVpYSmN1Yk5BV0dRdWd3QWJJbUVmN2xSRExJV0xKRmRhQkMya0s0aEZ5Mjl5OVNFSzFvZm1jcS1nVW41VnRrcWtIQmhSRU9pdEhYbjEzYlNRZE0wVGYxelM1ZG43QdIBxwFBVV95cUxQaVpoeHZOTlFGMkhjYUJHY0NGMU9DYVZxaDAxTlpHaHR2bXpiWkJrREhicXZlT0o0MFRGclJiVi1jN3ZxLTlsbGkzWVF5ai1aUzRXVWlkSnFEOWJ5SlEwNXZDUWJhVzBxTnlHQ0R4UFFmLUMxeXo0V3dWUjJNWkxrOWVrZ2xaLW90MUZ2RzlHYTFsRkZJTWRhX2ttaFlsZXhIeTRDT3loR0pMZjlmMVhOczlUWkpZdjZ1UTEyTnVXLU4yakJlZHJv?oc=5",
+          "title": "Oliveira do Hospital inaugura luzes de Natal a 4 de Dezembro e prepara programa até Janeiro - Correio da Beira Serra"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/gois-prepara-dois-dias-de-compras-natalicias-com-artesanato-e-sabores-da-regiao/",
+          "title": "Góis prepara dois dias de compras natalícias com artesanato e sabores da região"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclZhSXdXYWpyd1JQTHBYWkRtdGR1b0paN2w3ZE54ZFlYTlJHY3lxbzhLdW9YQl9PT2hGNjJHYkdHMG5JSjRDTmc0MnlTbF8yQzJVZFBnMHl3LWxRT0pzdVI4d0RLV2JyT0dza0Y3TFR4MExsRjc1TlB2OWZtUmoydEFuLTFUMmliREVscVIySzZTd2xBcmpCZEFvQXNnWXdhd3Zzd1VB?oc=5",
+          "title": "Bombeiros de Arganil assinalam aniversário com bênção de nova viatura - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVkRhNWgxcG4xNGgtLUdmMlkxd2hYMWpqZkFMOE9JSWkwODR6Sk1uMTlTQTlxaGgtcUNmdTkzNXRrd0RadGhtUU0yVVBGeDBBRWRiMXl2MzE3T2ZqUExRTE5YVm5KMl9TZkFGWm5qRGtUTTdVQ2o4Y1NpbTFTMHFRTVo4TnBDNkdxamVTblM5cU5kekJvTTF1Ny1KWUVGeTYxNFVnSUJn?oc=5",
+          "title": "Arganil conquista Bandeira Verde ECOXXI pelo décimo ano consecutivo - Município de Arganil"
+        }
+      ]
+    },
+    {
+      "title": "Góis neemt begroting aan; nieuw SNS 24-loket in Cadafaz en Colmeal",
+      "category": "Regio",
+      "lead": "De gemeente Góis heeft een begroting van 15,4 miljoen euro voor 2027 aangenomen, met wegen en bereikbaarheid als belangrijkste prioriteit. In de bergdorpen Cadafaz en Colmeal is een nieuw SNS 24-loket geopend.",
+      "body": [
+        "De begroting van Góis is aangenomen door de PSD-meerderheid; de PS onthield zich van stemming. Ongeveer 1,67 miljoen euro gaat naar wegvervoer en bereikbaarheid.",
+        "Op vrijdag 27 november is een nieuw Balcão SNS 24 geopend in het gebouw van de samengevoegde freguesias Cadafaz en Colmeal, in de gemeente Góis. Góis ligt zo'n 35 à 40 kilometer van Meda de Mouros, aan de andere kant van de Serra do Açor."
+      ],
+      "context": "Een Balcão SNS 24 is een klein loket, vaak in het gebouw van een junta de freguesia (de lokale deelgemeente). Daar kunnen bewoners met hulp contact opnemen met de gezondheidsdienst, bijvoorbeeld voor een (video)consult of om recepten en afspraken te regelen. Dat is vooral handig in afgelegen dorpen zonder eigen gezondheidscentrum.",
+      "slug": "gois-neemt-begroting-aan-nieuw-sns-24-loket-in-cadafaz-en-co",
+      "sources": [
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/gois-aprova-orcamento-de-154-milhoes-para-2027/",
+          "title": "Góis aprova orçamento de 15,4 milhões para 2027"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/11/29/gois-aprova-orcamento-de-154-milhoes-para-2027-com-as-acessibilidades-no-topo-das-prioridades/",
+          "title": "Góis aprova orçamento de 15,4 milhões para 2027 com as acessibilidades no topo das prioridades"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/novo-balcao-sns-24-inaugurado-na-sede-da-uniao-das-freguesias-de-cadafaz-e-colmeal/",
+          "title": "Novo Balcão SNS 24 inaugurado na sede da União das Freguesias de Cadafaz e Colmeal"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "a greve",
+      "nl": "de staking",
+      "example": "Os trabalhadores da Saúde estão hoje em greve."
+    },
+    {
+      "pt": "atestar o depósito",
+      "nl": "voltanken",
+      "example": "O travão fiscal reduz o alívio na hora de atestar."
+    },
+    {
+      "pt": "o gasóleo",
+      "nl": "de diesel",
+      "example": "O gasóleo já não vai baixar 8,5 cêntimos."
+    },
+    {
+      "pt": "as contrapartidas",
+      "nl": "de compensatie / tegenprestaties",
+      "example": "Os concelhos terão contrapartidas energéticas e de acessibilidades."
+    },
+    {
+      "pt": "o orçamento",
+      "nl": "de begroting",
+      "example": "Góis aprova orçamento de 15,4 milhões para 2027."
+    },
+    {
+      "pt": "o Mercado de Natal",
+      "nl": "de kerstmarkt",
+      "example": "O Mercado de Natal de Arganil decorre de 3 a 6 de dezembro."
+    }
+  ]
+}
