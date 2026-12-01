@@ -1,0 +1,377 @@
+{
+  "id": "2026-12-01-0626",
+  "generatedAt": "2026-12-01T06:26:43.524Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 255,
+  "intro": "Het nieuws draait vandaag om geld voor 2027: pensioenen stijgen voor de meesten met 3,4%, maar de laagste pensioenen dreigen er netto op achteruit te gaan, en de stroom- en gasrekening bij Galp wordt duurder. Daarnaast laat de minister van Milieu het systeem voor zuiveringsslib doorlichten na illegale lozingen op landbouwgrond. Dicht bij huis plant Tábua honderden aardbeibomen en start Oliveira do Hospital met het apart inzamelen van etensresten.",
+  "articles": [
+    {
+      "title": "Pensioenen 2027: meeste stijgen 3,4%, maar laagste pensioenen dreigen erop achteruit te gaan",
+      "category": "Economie",
+      "lead": "De meeste pensioenen gaan in januari 2027 met 3,4% omhoog. Volgens Público dalen de jaarinkomsten van wie maximaal 420 euro pensioen krijgt, als de regering geen nieuwe bonus uitkeert.",
+      "body": [
+        "De meeste pensioenen stijgen in 2027 met 3,4%. Ook de sociale referentie-index IAS (Indexante dos Apoios Sociais), waaraan veel uitkeringen zijn gekoppeld, gaat omhoog, naar 555,39 euro. De maximale werkloosheidsuitkering (subsídio de desemprego) komt in 2027 op 1.388 euro.",
+        "Público rekende uit dat gepensioneerden met een pensioen tot 420 euro in 2027 op jaarbasis minder ontvangen dan in 2026, tenzij de regering opnieuw een extra bonus uitbetaalt. Bij de laagste pensioenen kan het verlies oplopen tot meer dan 1%.",
+        "Daarnaast keert de Ombudsvrouw (Provedora de Justiça) zich tegen de pensioenkas voor ambtenaren, de CGA. Die verlaagde al toegekende pensioenen en vraagt geld terug, met het argument dat het om het herstellen van fouten ging. Volgens de Ombudsvrouw gaat het niet om 'eenvoudige correcties van materiële fouten' en is de werkwijze van de CGA 'twijfelachtig'.",
+        "Intussen werkt Chega zijn pensioenplan verder uit. De partij wil de duurzaamheidsfactor van de sociale zekerheid herzien en de pensioenleeftijd in 2033 terugbrengen naar 65 jaar en zeven maanden. Chega schat de kosten op twee tot drie miljard euro per jaar en wil die betalen uit het overschot van het pensioenstelsel. Dit is een uitwerking van het voorstel dat in de vorige editie stond."
+      ],
+      "context": "De CGA (Caixa Geral de Aposentações) is de pensioenkas voor ambtenaren. De Provedora de Justiça is een onafhankelijke ombudsfunctionaris bij wie burgers klachten over de overheid kunnen indienen. De duurzaamheidsfactor (fator de sustentabilidade) koppelt de pensioenleeftijd aan de levensverwachting.",
+      "slug": "pensioenen-2027-meeste-stijgen-3-4-maar-laagste-pensioenen-d",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFhpUFlYRnhkUGpIOHJnd09nTDBMa0pjRDl5OU92SW5yMFB1RlcwVjFKWlJHakhWUGQ0d1NNakpVeGRhU2hPOG04UUFHUzVma0dwWG9FTXNEWVZkV0xMbnNydnI3NE0zOWwzN2N5cGZmb1dDc08xejluLThWYnpmZ1ljdHZLQXNrVHRKRDdGNnB4cFJQ?oc=5",
+          "title": "Maioria das pensões aumenta 3,4% em 2027 - Público"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/01/economia/noticia/bonus-rendimento-anual-reformados-pensoes-ate-420-euros-cai-2027-2196838",
+          "title": "Sem bónus, rendimento anual dos reformados com pensões até 420 euros cai em 2027"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-pensoes-provedora-de-justica-contesta-devolucao-de-dinheiro_a1_1782654",
+          "title": "3h Pensões: Provedora de Justiça contesta devolução de dinheiro"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/30/provedora-de-justica-contesta-decisao-da-cga-reducao-das-pensoes-nao-foi-simples-correcao-de-erros/",
+          "title": "Provedora de Justiça contesta decisão da CGA: redução das pensões não foi simples correção de erros"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/30/chega-quer-rever-fator-de-sustentabilidade-e-usar-saldo-da-seguranca-social-para-descer-idade-da-reforma/",
+          "title": "Chega quer rever fator de sustentabilidade e usar saldo da Segurança Social para descer idade da reforma"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2485/",
+          "title": "2h. IVA Zero. Ferro Rodrigues diz que PM foi errático"
+        }
+      ]
+    },
+    {
+      "title": "Minister laat systeem voor zuiveringsslib doorlichten na illegale lozingen op landbouwgrond",
+      "category": "Landbouw",
+      "lead": "De minister van Milieu wil het systeem voor de verwerking van slib uit rioolwaterzuiveringen (lamas de ETAR) laten doorlichten. In verschillende regio's is grond verontreinigd door illegale lozingen.",
+      "body": [
+        "De minister van Milieu kondigde in Brussel een audit aan van het systeem voor de verwerking van zuiveringsslib. Daarmee wil ze nagaan of het systeem hervormd moet worden. Volgens de minister is in meerdere regio's van het land grond verontreinigd door illegale lozingen.",
+        "Volgens Público weet men niet meer waar het slib heen moet, nu de GNR (de nationale gendarmerie) een illegaal netwerk heeft opgerold. Volgens de vakwebsite Agroportal gaat het om duizenden illegale lozingen, waarbij afval op landbouwgrond in verschillende delen van het land terechtkwam.",
+        "Volgens The Portugal News heeft de regering opdracht gegeven het water en de bodem in het hele land te onderzoeken. De regering richtte ook een nieuwe coördinatiegroep op voor het beheer van zuiveringsslib."
+      ],
+      "context": "Een ETAR (Estação de Tratamento de Águas Residuais) is een rioolwaterzuiveringsinstallatie. Het slib dat daarbij overblijft, mag onder strikte voorwaarden als meststof op landbouwgrond worden gebruikt. Voor wie zelf grond beheert of van plan is mest of compost aan te voeren, is het nuttig te weten waar materiaal vandaan komt.",
+      "slug": "minister-laat-systeem-voor-zuiveringsslib-doorlichten-na-ill",
+      "sources": [
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/economia/ministra-pede-auditoria-a-sistema-de-tratamento-de-lamas-de-etar_n1782618",
+          "title": "Ministra pede auditoria a sistema de tratamento de lamas de ETAR"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/30/ministra-do-ambiente-pede-auditoria-a-sistema-de-tratamento-de-lamas-de-etar/",
+          "title": "Ministra do Ambiente pede auditoria a sistema de tratamento de lamas de ETAR"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNekQtaUxkclBZRlFwanhldEItVDdKaEsyQVFvQnd3UXc2MGRUV2NiYllTbEVKbE1DdnVhRUJma1dJTEk1NDhLc3E5eGxyMmwxRVhFMUY1WWtxejBIaDRXQmF4UHZoRFRabXBRQ2pKZ19ySndhZ1dRNVBqNE5oWDhicTR0RzZXR1Y4cDhrMTZsRjNkYVVZWGRpQ1ZQQWFVMTBZaHhEb0dIcXA3TVlwS0pEWU9IblpZM0VBeThHRUpwX2pkQQ?oc=5",
+          "title": "Não há onde depositar as lamas de ETAR, após GNR ter desmantelado rede ilegal | Águas residuais - Público"
+        }
+      ]
+    },
+    {
+      "title": "Ruzie over 'IVA Zero': premier wil wet van het parlement niet uitvoeren",
+      "category": "Politiek",
+      "lead": "Premier Luís Montenegro krijgt kritiek omdat hij een wet van het parlement over 'IVA Zero' niet wil uitvoeren. Intussen zit de begroting voor 2027 nog vast en stijgt de regeringscoalitie AD in de peilingen.",
+      "body": [
+        "Oud-parlementsvoorzitter Ferro Rodrigues (PS) noemt de opstelling van premier Luís Montenegro rond IVA Zero 'grillig'. Volgens hem zou juist de premier als eerste de wetten van het parlement moeten naleven. Een ander commentaar luidde dat de premier niet kan zeggen dat hij een wet niet uitvoert zonder uit te leggen wat hij dan wél gaat doen. Oud-PSD-leider Rui Rio nam het daarentegen op voor de premier.",
+        "Ook over de staatsbegroting voor 2027 (Orçamento do Estado) is nog geen akkoord. PS-leider José Luís Carneiro krijgt kritiek uit de eigen partij. In een opiniestuk schrijft hij dat het mogelijk maken van een begroting niet betekent dat de oppositie afziet van verbeteringen of van controle op de regering.",
+        "Volgens de tracking poll van CNN stijgt de AD in de peilingen, terwijl de PS daalt maar nog wel op kop ligt.",
+        "President António José Seguro begint dinsdag aan zijn tweede 'Presidência Aberta', een rondreis die in het teken staat van sociale samenhang. Tot en met vrijdag bezoekt hij zeven districten en 17 gemeenten, van de kust tot het binnenland. Hij spreekt onder meer met burgemeesters, jonge boeren en ouderen, en ontmoet de premier in Montijo."
+      ],
+      "context": "IVA is de Portugese btw. 'IVA Zero' verwijst naar een nultarief voor btw op een mandje basisvoedingsmiddelen, zoals dat in 2023 al eens gold. De AD is de centrumrechtse coalitie rond Montenegro's PSD. De PS is de grootste oppositiepartij. Bij een 'Presidência Aberta' werkt de president enkele dagen in de regio's om aandacht te vragen voor een thema.",
+      "slug": "ruzie-over-iva-zero-premier-wil-wet-van-het-parlement-niet-u",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2485/",
+          "title": "2h. IVA Zero. Ferro Rodrigues diz que PM foi errático"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2475/",
+          "title": "4h. Seis mortos em ataque dos EUA nas Caraíbas"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVkNuSXlCSEJsaWVlX0xkTUQyZ2VmTnBWcEtYM3hjWThrVjlRNUFSVzFUeGxxVndDN1lKc05iQ3pBVzY1bnd0b0phaHZ4RnJfaDZVMlNkQW41SnVreFVid2YwbTRtVHUyNFdETEJFbUcwLVZ6N0hSeFFzVWdCc2FnbjFpNDlObEpSZDlKa0ZOeTBGaG1pWUJ3eU1ITV95X2dldHhseU9hVWI3cTRBbHNXcmFZbWZtS1hlSGRwS0VxeXhncnhQbnJTeW1fTnpjY2hlWEVCNkpfTWw5cFFVMkh5MWR0QVpvSXVWMi12OThSRVpmSXVxX21jcnNnZDQ?oc=5",
+          "title": "\"O primeiro-ministro não pode dizer que não cumpre uma lei do Parlamento sem explicar o que vai fazer a seguir\" - CNN Portugal"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX1ZjNFM1WGJ1N2lhWHN3V2NoeFJsZUd6OTkydktMV251d3N5Y1VKM1lLV2lTQUtlZnVvNUxhSE5mbVB1YlNzVzQ3Y25YT0xTS2p2S3Jpaks3RHB1YmhYTWZldkhJbzNGVDhBYnJBQ2dkdnhvUlgwOFRUS0JmZEFrZEhpSFZXdzI0SHpDM0loT3VmUmpFdWZMM2pkcjA2ZXduSFRiMG9RSnBkN3laM0RXSmkxWHZ5QU8ybGdSWVlYVTJlanRFVlRRRjdWTzZ1bmNhaWs2TXAwVmc3NVdSaEdGcW56cw?oc=5",
+          "title": "Carneiro entre críticas internas e impasse no OE - Observador"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/01/opiniao/opiniao/responsabilidade-estar-oposicao-2196809",
+          "title": "A responsabilidade de (ainda) estar na oposição"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3092723/sondagem-ad-sobe-nas-intencoes-de-voto-ps-cai-mas-segue-na-frente#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Sondagem: AD sobe nas intenções de voto, PS cai (mas segue na frente)"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/30/seguro-vai-passar-por-sete-distritos-em-presidencia-aberta-sobre-coesao-social/",
+          "title": "Seguro vai passar por sete distritos em Presidência Aberta sobre coesão social"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaXMtTjZNX3BwWmNvQ05TVWpfNUpvc1luS29renBfZk5fVzBzSG5CRXItaUpQNWdLRTNEUlFsZTIwRGxqeDZfdk9zeVNLOVhNdXM5MFkyRUNsWDhiODFHLUZ6ZVMwajNGMGZKd2QxTGF4SjYzUFpKb2FtVVNNS2pjaWhlUWpLWW5udS1QdXc0TjlvQWFpV0VQMXRHcmVkRjR6RDZwS2Y2R1BhUGttaE5RTThvQ0JyclVNUlRHYVFKaFNtaHdFV25xamd3SQ?oc=5",
+          "title": "Sete distritos, 17 concelhos, casas de apoio e uma aula a idosos: Seguro na estrada | António José Seguro - Público"
+        }
+      ]
+    },
+    {
+      "title": "Brandweerlieden hebben salaris over november en kerstgeld nog niet ontvangen",
+      "category": "Samenleving",
+      "lead": "Brandweerlieden melden dat hun salaris over november en hun kerstgeld (subsídio de Natal) niet zijn betaald.",
+      "body": [
+        "Volgens RTP hebben brandweerlieden het salaris over november en het kerstgeld nog niet ontvangen. Zij klagen over achterstanden in de betaling van hun loon.",
+        "De berichtgeving geeft geen details over hoeveel korpsen of brandweerlieden het gaat, of over de oorzaak."
+      ],
+      "context": "Een groot deel van de Portugese brandweer bestaat uit vrijwilligerskorpsen (bombeiros voluntários), vaak met een kern van betaalde krachten. De korpsen zijn verenigingen die afhankelijk zijn van overheidsgeld. Het subsídio de Natal is een wettelijke dertiende maand die vóór Kerstmis wordt uitbetaald.",
+      "slug": "brandweerlieden-hebben-salaris-over-november-en-kerstgeld-no",
+      "sources": [
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/5h-bombeiros-estao-sem-salarios-de-novembro-e-subsidios-de-natal_a1_1782661",
+          "title": "5h Bombeiros estão sem salários de Novembro e subsídios de Natal"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/00h-bombeiros-denunciam-atrasos-nos-salarios_a1_1782649",
+          "title": "00h Bombeiros denunciam atrasos nos salários"
+        }
+      ]
+    },
+    {
+      "title": "Galp verhoogt in 2027 de rekening voor stroom en gas",
+      "category": "Economie",
+      "lead": "Energiebedrijf Galp verwacht dat de maandelijkse stroomrekening begin 2027 gemiddeld 4,4 euro hoger uitvalt en de gasrekening 2,9 euro. Intussen loopt het overschot op de staatsbegroting verder op.",
+      "body": [
+        "Galp verwacht begin 2027 gemiddelde stijgingen van 4,4 euro per maand op de elektriciteitsrekening en 2,9 euro per maand op de aardgasrekening, in de belangrijkste verbruikscategorieën. Klanten met het combinatiepakket 'Combina' houden voorlopig hun huidige prijzen.",
+        "Volgens de begrotingsdienst Entidade Orçamental steeg het overschot van de staat tot en met oktober naar 4.401 miljoen euro. Dat is 254,1 miljoen euro meer dan in dezelfde periode vorig jaar."
+      ],
+      "context": "Galp is een van de grote energieleveranciers in Portugal. Wie elders een contract heeft, bijvoorbeeld bij EDP, kan de komende weken ook prijsberichten van die leverancier verwachten. Overstappen van leverancier is in Portugal kosteloos.",
+      "slug": "galp-verhoogt-in-2027-de-rekening-voor-stroom-en-gas",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/30/galp-aumenta-em-media-fatura-mensal-da-luz-em-44-euros-e-do-gas-em-29-euros-em-2027/",
+          "title": "Galp aumenta em média fatura mensal da luz em 4,4 euros e do gás em 2,9 euros em 2027"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/30/excedente-aumenta-para-44-mil-milhoes-ate-outubro/",
+          "title": "Excedente aumenta para 4,4 mil milhões até outubro"
+        }
+      ]
+    },
+    {
+      "title": "Geheime dienst waarschuwt voor golf van cyberaanvallen met AI-tool 'ARTEX'",
+      "category": "Samenleving",
+      "lead": "De binnenlandse veiligheidsdienst SIS verwacht de komende zes maanden een sterke toename van cyberaanvallen op Portugal. Daarbij wordt het AI-programma ARTEX gebruikt.",
+      "body": [
+        "De SIS (Serviço de Informações de Segurança) heeft een waarschuwing uitgegeven over ARTEX. Dat is een programma met kunstmatige intelligentie dat steeds vaker wordt gebruikt om computeraanvallen te automatiseren. Volgens de dienst is het 'zeer waarschijnlijk' dat de dreiging tegen het Portugese digitale netwerk en dat van bondgenoten de komende zes maanden flink toeneemt.",
+        "Volgens RTP worden bedrijven en burgers opgeroepen alert te zijn. Ook Canada meldde een cyberaanval met behulp van AI op overheidssystemen."
+      ],
+      "context": "Voor particulieren betekent dit vooral: extra voorzichtig zijn met verdachte e-mails, sms'jes en betaalverzoeken, bijvoorbeeld berichten die zich voordoen als de Finanças, de CTT of een bank.",
+      "slug": "geheime-dienst-waarschuwt-voor-golf-van-cyberaanvallen-met-a",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/11/30/secretas-alertam-para-vaga-de-ciberataques-com-recurso-a-nova-ferramenta-de-ia/",
+          "title": "Secretas alertam para vaga de ciberataques com recurso a nova ferramenta de IA"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/pais/empresas-e-cidadaos-devem-estar-atentos-a-novo-aumento-de-ciberataques_v1782626",
+          "title": "Empresas e cidadãos devem estar atentos a novo aumento de ciberataques"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/mundo/artex-a-ferramenta-de-ia-usada-em-ciberataques-que-esta-a-gerar-preocupacao_n1782643",
+          "title": "Artex. A ferramenta de IA usada em ciberataques que está a gerar preocupação"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/tech/3092764/canada-deteta-ciberataque-com-ia-contra-sistemas-governamentais#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Canadá deteta ciberataque com IA contra sistemas governamentais"
+        }
+      ]
+    },
+    {
+      "title": "Tábua plant ruim 600 aardbeibomen, Oliveira do Hospital start inzameling van etensresten",
+      "category": "Regio",
+      "lead": "In de gemeente Tábua zijn meer dan 600 aardbeibomen (medronheiros) geplant. In het naburige Oliveira do Hospital loopt een proef met aparte containers voor etensresten.",
+      "body": [
+        "In de gemeente Tábua, waar ook Meda de Mouros onder valt, zijn meer dan 600 medronheiros geplant. Dat meldt de Correio da Beira Serra. De bron geeft geen verdere details over de locaties of de initiatiefnemers.",
+        "Oliveira do Hospital, op zo'n 15 à 20 kilometer van Meda de Mouros, is begonnen met een proefproject voor het apart inzamelen van voedselresten (biorresíduos). Daarvoor staan containers in de buurt van woningen. De eerste containers zijn al geplaatst en het project kan zo'n 150 gezinnen bereiken.",
+        "Verder zijn veertien bedrijven uit Oliveira do Hospital uitgeroepen tot 'PME Excelência 2025', een onderscheiding voor financieel gezonde kleine en middelgrote ondernemingen."
+      ],
+      "context": "De medronheiro (Arbutus unedo, aardbeiboom) is een inheemse struik of boom die relatief goed bestand is tegen brand. Van de vruchten wordt de bekende medronho-brandewijn gestookt. Het is een interessante soort voor permacultuur en voor brandwerende beplanting. Sinds 2024 moeten Portugese gemeenten bioafval apart inzamelen of thuiscompostering stimuleren.",
+      "slug": "tabua-plant-ruim-600-aardbeibomen-oliveira-do-hospital-start",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXRkNGN4TTZrZTV4WUJZSGFxRnpQdFpfeVNYOGZNVl9oVWJPWEFPaEN1S0dQNS1XbGlSTndzNF9TZEZ0czJXUkd5WVJfTF9tSDZ3QzZveXZnb0xFRll2ZHlYZ29zRkhkUXJ6T0s5bW1LTG8yWTl4QklHemJYOE00Sk5pRWdvTXFUUnJXOEJOdmhKUdIBlwFBVV95cUxPVW1NbUxvUmZfeW1STVJva3R3VG1TVnpmUU5PZ2pxamhFamhiQTVQNXRLU1Y5aWNUYVlaR1BuWTV0TzhobktpUmFKN0U5NGpMd3JteWNDaXVFX1lyQ0NvZXliUTlFM2Fmd3dnREh2WUwtUmlVVGljSTZFeW5JUHkyTWVSdlRqNTJ0WUg4cEs5RU1sQmRlcGtr?oc=5",
+          "title": "Mais de 600 medronheiros plantados no concelho de Tábua - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFZBdmRRWkJJSjBZTERtVnFCUW93MWFtOTNTYVJreS1lMkxGY1U2dlNjSGc3eEpwbzhVR0I4eUlkbXNJWHFLQncxUmVpUUkwNWJhbEU0Z3ktcHVNNlZ2MGIwVHR4cXlYMVBhUFJwWGc0Y2toVGdZNktLZnkxN09FN1p1UUdfcms4ODNwX3NjcUlxalBvSV90RE5oZEtzMmY3OTZUX05ZY2hSVE0waG9CZXZ6a1RPeU1LN010MFlkMzhEMUwwdWlKQQ?oc=5",
+          "title": "Oliveira do Hospital avança com projeto-piloto de recolha seletiva de biorresíduos alimentares - Seia Digital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVp4cmQ0YXM0VnJYX0FKV2dkUlZmeXA0VS1aVzhxaTh3cFh6Uk9JMnB2ZVlzQjhFSHVESVV4NV9kV29sVllsU01uRWtXVWFpNzRRalRsd293SjBqZEpCODN4aGZCRjVvQng1cHRZZThmMEl4dUNidVQ1VmhCcHhSVmVxY1lzMHdOcXF4enBEZzc3UDdkRnpMY2RJX0tHNEloSHRhQTBFdDNEM01BaEtJMThJc09ZU3dPZ3dtQkdIOUxIbW5jenozcEpmeHFlOEdkRklQbXRqdDU3cmpCUWZMSg?oc=5",
+          "title": "Oliveira do Hospital lança projeto-piloto de recolha de biorresíduos que pode abranger 150 famílias - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGV1RFo1OHF0WDlpbTNPRHQ2eXZrbFJIZDA1UEFyaV81ZmVsTHZjZkd6VkZ2LWRSOW5uOENsYW43dVJ0OUlHekd6SVBZVklXQTExaGdiU2ZmTjhwb3pmS21uT29wRy1WT2tlYUpNNTJaSTQ5QXBTaU9ScjRJUFA1NnVIbVYwUzZvRHl5Uk1zSE1BUnBKY0FKUTRZOW5Fa2VQaWZ2blZVN25zYXhFLU1nd2NndXV3ZFZiTThUeUFJc0JQTzhP?oc=5",
+          "title": "Oliveira do Hospital instala novos contentores para separar resíduos alimentares - Notícias ao Minuto"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaFY2YVBnZFlMWHRWSEs3SGZsN2dMU3UxXy0tWE4zS214WTV5TUJVVnJ4UGI3TW9yVHFwWlI4Z3gtNzYtcnNNZzhpYzI4bmd4LU9GVnI4em9tQl95SUNQN2lXaWtlVHVkYnNfb3FHaVJwLVVWODc5OHJKLUVSVnFwbC1nSWcwYVlKVGZmcHRpeE9qamlaRTQxZVBiaXBuWHRxYm9Gd2NoR19mcXRLQnFXU2piWFRrdERpM00zSmltTUtDakXSAcgBQVVfeXFMTm9FSUV5emduNGdoUXZJYlRvUHItQUg3Qm1kVjFLeFNweEFzZ0JIM3dnWUNMOTE1TUZPc1dPcU1GcEQ0a2dza25QQ2Z4QXNJX2VMUE8xdjhrRE9fWi15YzY4VTJyS2Y5M0ZqZjdUd3I4eWtiWFFqNGQ2b21aWW5aTVV3ZG1nVHVEU09HRTJwdUpaa3p2LVBVd2liUGt3ZmttcC1uVEFHVmRMaUlNM0tVdVY1NTM0ZDNaNzlBbUlYa1dKMFVXajJSRjU?oc=5",
+          "title": "Oliveira do Hospital instalou primeiros contentores para recolha de biorresíduos alimentares - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONkRIYWlrX2xLR0FJY1hFQzZVY0dKWXdnWkxkUlRneVFoUkRjLWdZaFFyRHpVNElRazR5YzlzQnN3TVEzcVpmMHY2LW5SQjlYcFFDWklfQXJQRXc4VWM3bU91SU9WeVBjUkloTGE3b3BGcWFqNWZoZGxQa2VBbHRDSHhHaS04WkFsOHRKNU1ONm9RWmpFeExEOHNhRnd4bFF6bDhqZnZucHI0am96OGZkZ0FZZnhMTWdNT1JoMUd5MHJKbjJfMDlQb3FCMGUzUGpJNkhnY1lBSUFqTTA3a25FcWp5SlJqS0ZoQmZReklxaWlTc3Ry?oc=5",
+          "title": "Oliveira do Hospital avança com projeto-piloto de recolha seletiva de biorresíduos alimentares em contentores de proximidade - Câmara Municipal de Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT19kRTFKTEtDdHRYalNiOXJoLVgxMGlodDJQX01yWjVWUFpVXzQ3bGFxbzJKdjRDaXZVRUp6YzVKMWFsMnZEbXNtMnR3MG51cEljaFItNEtzWU5qSjNEaDg2bVRMM2dGVHFaUzZraHp6X1c3ZmZPU1hKOERGY0ppTWFaczVVM3F4M0tvRWhHZmNoaC12WVZIMXJnRV9jMnJscUp4a3FXYXk1ZTRtazJXNWVFdXB4aWJ0QS1laFcxdWZCeGFKaVZpNjg1b3M?oc=5",
+          "title": "Novos contentores para recolha de resíduos alimentares chegam a Oliveira do Hospital - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmtTbk8zMUpjTUtWTlAzandiZnItcmwzZUJiVlNhRnpRVnlKZXJEVVo0SmFBdlJQcFkwZ2FVQW1fSnBieDB6eFVMT2E4QjJyYXlXMWZYX1BtcmhYZzBJQjlURGJ3Q3JYUDFudlpqS1VLU25BVlBkaDJ3OGJiOUwzaUhoaFRKckJ2bnhwRHJJM29waHJTWHdPOVZTa1Z6M1J0dmNlWjczSElxaUnSAbABQVVfeXFMUGpOb1RVai1IZUYxYzNYbDNKYkppYmJPYnpKcmNSTFA4NmU5Q0trT21LQW4tVmpQVU1KN0RlVFdtelRCN3kxTWdQckV2cG5kRjh0Z2RVbkVOTmhHYmNpTFU3VFZkMTJwa1JKcWM3a3NjUThpRW5kbUdKaHB4U0Y2UWFYclFHSTN1SDBscEtpYjFMaVdlamd2UmZwOEhMSGtFdkZLcDRVMEJFM25PRE1Hczk?oc=5",
+          "title": "Oliveira do Hospital tem 14 empresas distinguidas como PME Excelência 2025 - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHBDR09TRFc3cHZMQ1BYYWx1Y0lzdWtnZkxZNHlOeU40UnVITUp5bUdkNUhIQWxnaWhOZmhCaktUZHFqYVZqelFVMmVMYWZ3Q2V0UjdodzhvSGtSWkplelQ3R1ZjRFQyTkpaUkxZN3UwM2JJaGM2eGdkZXNEUi1zb1hvV25jT3NpZzFpbXhQOXByekXSAfQCQVVfeXFMUG5qWndyN3BRZENvUE9NTXFIMmR4QjJtZXFiRE5LWTZvSnJmSG5ZWk15OUFFNFl2SzhhRHBJQXZOUlpSck1MeVRScl83RmNYZ3FIb1NBQURqdUNiTkJDR1NhMTNCazhwU2RKWXhkMzdBaDJJeFMtOFR4cXlpVDRtSWp4UnVGWGJGamY4R3FubDZ5dEltc0lZeWlyUzh1YTk1UGxBNmxtMEQ1YTJEZVZwN09FZDlKWjBFeVZmNGVRcFZPeUxkQXhRQ1I1VnBoaTZIUWRrVHl0d1VxUGhlYWctR3dvVThVUmx0dV9kazQxOXdueTY1dV9pYmRyNU9OeHphbkY3MDZXVmNJdUExaWgwWTcxV0JrSmJvVWMwV0ZhZkNaMHBiMlZoXzlRcFVqQXQwdWtKeExhaGNZVk9wNzd3MmlyQjVCVXVhbHE3bGtHZmdlRVJ4YjZsbGNPUEVJRmtaU1hUZ2dVandtN2FzRWZPdng2S292?oc=5",
+          "title": "14 empresas de Oliveira do Hospital são PME Excelência 2025 - Rádio Boa Nova - Oliveira do Hospital - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbGhVRVhSQ0JXWGJvNlAxRTdEejV0Ukt5dXlKN2gyRWlnVjlGOG1zWEVoa1Z5Y3F2RkdSeTFlMThGSzAzTld3cXNqcmMwbDRGWG8zeHo4a3BFRGhvRGpGSDlCeGtad0ZyV2lEa015bDJFaW1iaDFXREpjbWJXMVg4cHJhVkd0T3lQa3cydVN1cVpmc2hNWVlyeVpLZ0ZGV0ExTUhPZm9QX0NnYjA?oc=5",
+          "title": "14 empresas de Oliveira do Hospital são PME Excelência 2025 - SAPO"
+        }
+      ]
+    },
+    {
+      "title": "Arganil sluit viering van 100 jaar elektriciteit af met staatssecretaris van Energie",
+      "category": "Regio",
+      "lead": "Arganil, op zo'n 15 kilometer van Meda de Mouros, heeft de herdenking afgesloten van de komst van elektriciteit naar de gemeente, honderd jaar geleden. Daarbij was de staatssecretaris van Energie aanwezig.",
+      "body": [
+        "De gemeente Arganil sloot de vieringen rond honderd jaar elektriciteit af met een debat over de toekomst van energie. De staatssecretaris van Energie was bij de slotbijeenkomst aanwezig.",
+        "Arganil kreeg daarnaast voor het tiende jaar op rij de 'Bandeira Verde ECOXXI', een onderscheiding voor duurzaam gemeentebeleid. De vrijwillige brandweer van Arganil vierde haar verjaardag met de inzegening van een nieuw voertuig.",
+        "De Desafio Picos do Açor, een sportevenement in de Serra do Açor, verwacht 1.800 deelnemers, het grootste aantal ooit. In Oliveira do Hospital zijn de inschrijvingen geopend voor standhouders op het Festa do Queijo Serra da Estrela, het feest rond de bekende kaas uit de streek."
+      ],
+      "context": "De Serra do Açor is het berggebied direct ten oosten van Meda de Mouros. ECOXXI is een programma van de milieuorganisatie ABAAE dat gemeenten beoordeelt op duurzaamheid.",
+      "slug": "arganil-sluit-viering-van-100-jaar-elektriciteit-af-met-staa",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0tER1JPOFFNanQxQ244UTNXOEhJdXJZTEtFNW1fY1NwYlM3RkljZnhrUHVfN1l5eWg1STB4OWgzbUZOQ1RBcDVFTG05aWJNbTA2cTRaUW53TzQtSl9meGJocUZSQmZjbUJDanhxX1FoaDljMGRWQW9TQ29NUnJCeVBHYWc4eUhMN21pbll1WUt3bEtYWXlOWWhhaHY1cVFkQUVF?oc=5",
+          "title": "Arganil celebra 100 anos de eletricidade e debate o futuro da energia - Diário do Distrito"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1NrYk84STRtSk9YcFlEdnVzRG1VTFl0d3A2d1MtTDU0RUdSOGh4dnVrWk9vNGhxTmlfd3BaejllR2dFb0lZd0tmZjBZa1lRTXl0SzNTREQ4QlRRSDlOUzN0T2RDblRLR0U3elhlQnc3QVR3NUIxamZ6V3YwUHF5QkxqTDdYSTM3RjFERnFOQS05MzJpbUpNRXl1TkZXNXA3OVU5MlBWZE5lN2lPRG8tMnZZT0h6ZmNScHlwcmI4QkZ4TVpuSzdkVzJ0b0tsYTZPdlFsaEVuM3FFT1dFam5YZGhyS05adVdDUGdvUHNWQkotVWV2d1hVLTlFUmFWMWx40gGGAkFVX3lxTE5WVDJFMkxRcVRXSGdVemVHdDY4eDVia212VlZGX2RCdUQ2cjFDVDVBeDRUWmYwU1VfN2pQejZsTVRTektJQ2RZLVpXM2cwTjBteklwVVN6cDhLMEhDVm5TemQyTmIzLUZLdE5GbnloWFFrd3BhQ3ZKVWdSRUxkV0k4VTF0M0FHa2pXLWxHOEk4ak14TjRQQUFFeTRQR093V2YzZV9tckgyMGtNc3pvc1FmaGhwbVN4R0NmMC1xVC0yZFc4RFJzMEVzNUlGT1ZIcm51eU1ZekExSUpHc1lhalJ4ajRhbHl4aFAyWElxTW1JX1MwRjN3VUl5VjRzc1ZRTHBZSWgwQ1E?oc=5",
+          "title": "Secretário de Estado da Energia participa em Arganil no encerramento das comemorações dos 100 anos da chegada da electricidade ao concelho - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZC1lTEdHMGtsR2VWcmROYVp1cWdSUTNMNlFmR2dfX01Gck5pZVJpVEpEckYwTzl4Q3hmMW1vVUExdFVzdHF3V2pTVFRrTlNFb2xhNGowcjY3WEw0X1JkYlREa042MExoWEVrekhkcWVGQmhLUUtXUW9oZ01UX3BMQjVYaHpWLTlGZE9qYVI0clBrQjJfUV9jMjJ4UVNVcnQwOURkaGZON3lNMUEtV3BBV3Nn0gG3AUFVX3lxTE16MUNPZWY2MTJia2dzaGxKQ3QwNjdRZlk4OGpMNVMtNUwwcGZoWHlqdmY5MnRqZ2E1TzBJWjA2TU5WUTR4OTVGWnBpX1VpR3otZklNTFZXUVFwUWJQbnB1ZThEMlNiQkdhbkFYeS1qTG5sV09nR00xZDdkLUZLOUZ4VnNEcFYxVjdMVXhQcFdUMnNDdTkzSjc4cEFnY2c0QlM3TjhMalVOX213anU1b3E4cGU4ZkVRQQ?oc=5",
+          "title": "Secretário de Estado da Energia em Arganil para assinalar 100 anos de eletricidade - Rádio Boa Nova - - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVkRhNWgxcG4xNGgtLUdmMlkxd2hYMWpqZkFMOE9JSWkwODR6Sk1uMTlTQTlxaGgtcUNmdTkzNXRrd0RadGhtUU0yVVBGeDBBRWRiMXl2MzE3T2ZqUExRTE5YVm5KMl9TZkFGWm5qRGtUTTdVQ2o4Y1NpbTFTMHFRTVo4TnBDNkdxamVTblM5cU5kekJvTTF1Ny1KWUVGeTYxNFVnSUJn?oc=5",
+          "title": "Arganil conquista Bandeira Verde ECOXXI pelo décimo ano consecutivo - Município de Arganil"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclZhSXdXYWpyd1JQTHBYWkRtdGR1b0paN2w3ZE54ZFlYTlJHY3lxbzhLdW9YQl9PT2hGNjJHYkdHMG5JSjRDTmc0MnlTbF8yQzJVZFBnMHl3LWxRT0pzdVI4d0RLV2JyT0dza0Y3TFR4MExsRjc1TlB2OWZtUmoydEFuLTFUMmliREVscVIySzZTd2xBcmpCZEFvQXNnWXdhd3Zzd1VB?oc=5",
+          "title": "Bombeiros de Arganil assinalam aniversário com bênção de nova viatura - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONDJ2VUk4SGVSYThlNV9BWEFZUGFvQUVpTFhDNmIxUEx0eEVER1BmWlFXLTJub2labmN0b2ExUkp1STZLb1hfQmYzNWRoXzJOQjlyajVOaUNUM2s2T2t1eVoyMERYTmJRQTlLeWo2YzRXNVZJX0ZJQjd1QTZ4alJ6S1YwSlluM3paTDJKX2dVQzN1ZkNlM285SnRyQld3WGhHXzMwektHRXhxdEFfdVNqTmZabzUyNHdnNlJWR3pjeGg?oc=5",
+          "title": "Arganil: Desafio Picos do Açor espera 1800 atletas na maior edição de sempre - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmdnNE04S19sb04yOGNWYlI4czZSaVlOMXI1WVpXWDRLdnVaQ25Hb1NSUF9jck5OQldlVEdlQ3JTTVo5QzJ5TzhWY2gzT1hVcmdxUjNiNVhqOVkyWWpDUVNtb2ZpaURzSEJWZW0waGxwQ3hvbVl1VmtIcHRBN2NRMTNBdGNnVDVKVzlrZWM3bmdLSnBxRWVOVHo5X0xBU1hBc2xvejRLUQ?oc=5",
+          "title": "Desafio Picos do Açor espera 1800 atletas na maior edição de sempre - Município de Arganil"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZWEtTy1VMW5LVXBuRFgyYV8xSXlJZ3Y2QVE5ZnVuWlhFNGowMjI3aHFDTFdScmdKNWhtLWRkZmlBZXhtTFZmRWlOd0lGVGNNcVdoZk1SVUZrTXc3OHJwMnczNVNGeEdCY01aZEtBbG1JS2s0YVBLaGVhcjlwQTB4TmNsSVBfVGxpc1dkUVMzQjNVQjA2Q2lwek8zdERjbVowaXVGYWxKdEVjOGRyelY4SmR6c3ZwcE5oajNfRmJneGRKM2dD0gHKAUFVX3lxTE1COVh6TG1wZFhSX05qbnZjeGRoYTFMbER1RkNkUXh2UFllSDd2MzBrWFRPaklIa19nZVptQ0hfaEJtVmsyU3I0WDR3ampzdFp2QmZoUGViQi1NdXdxVjhQM1JrR0hTbENUSl8tdmFwQlljZkVtWW9JZ0s5SElJeVJjdEFPQkF3ZkxjNU56MjBCUXVHejNMbzBnMmo4THdzUW9JWWR3SkdPMFVBeTBfelhnbUlRQnFWTzBBRTJVM3pHMjdnVVMxbFpieFE?oc=5",
+          "title": "Festa do Queijo Serra da Estrela de Oliveira do Hospital com inscrições abertas para expositores - Rádio Boa - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNGQ0QmFScGRTT2J2UHhCNGhqY1dyMGJFVlRhdGM1RXlMelNQajhmT3VpQVpVU25hQkJiVmt3d3FFZTVLSjJRd2hTN0JNN1A5ay1sM2ZURXhwU0JfeVVMeG5sU2VJY2dDdUU1U19SdXRJZjdGRk5DaVMyOWpkbHBlUHFzeF8zUmFScHJfaWJoemxjNW9IQTZTNTZha2hMNkxiRFdOWXRIaEJXWWtha2dTdUMwZXNkdXduX2RLQmhOUHhZSDNYTm0zQXhfaDV4MmZnbEFfVkdLQm4zM3Ew?oc=5",
+          "title": "Festa do Queijo Serra da Estrela de Oliveira do Hospital com inscrições abertas para expositores - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbXQ3aHNFaW9UblFxc1dSSWZPNjIwU183WkZsbWhMQ1dOQU81UThKNjJtY09rWjZnTnJ4UUJKT2lCSXZKajQxcFNvTUxPMmxQOEpmYlFYOW5CYXppc1pZaXhNLWgteTZCa2Q5aG5zT0RzMWV4eTdEckVya1FNUWg1UmxLcWpnUVFaaDY0QkFSUWFBdUJBYzV1SEZkLWpGemNOVGthWjNLdUVkRUdmbDBEVnY2WldDaC0xVVNad3RVazNzRFlyc3c?oc=5",
+          "title": "Festa do Queijo Serra da Estrela com inscrições abertas para expositores - Central Press"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "lamas de ETAR",
+      "nl": "zuiveringsslib (uit een rioolwaterzuivering)",
+      "example": "A ministra pediu uma auditoria ao sistema de tratamento das lamas de ETAR."
+    },
+    {
+      "pt": "a idade da reforma",
+      "nl": "de pensioenleeftijd",
+      "example": "O Chega quer descer a idade da reforma para 65 anos e sete meses."
+    },
+    {
+      "pt": "a fatura da luz",
+      "nl": "de stroomrekening",
+      "example": "A Galp aumenta em média a fatura mensal da luz em 4,4 euros."
+    },
+    {
+      "pt": "o subsídio de Natal",
+      "nl": "het kerstgeld (dertiende maand)",
+      "example": "Os bombeiros estão sem salários de novembro e subsídios de Natal."
+    },
+    {
+      "pt": "os biorresíduos",
+      "nl": "het bioafval / de etensresten",
+      "example": "Oliveira do Hospital instala contentores para a recolha de biorresíduos alimentares."
+    },
+    {
+      "pt": "o medronheiro",
+      "nl": "de aardbeiboom",
+      "example": "Foram plantados mais de 600 medronheiros no concelho de Tábua."
+    }
+  ]
+}
