@@ -1,0 +1,339 @@
+{
+  "id": "2026-12-02-0626",
+  "generatedAt": "2026-12-02T06:26:34.342Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 230,
+  "intro": "Het nieuws van vandaag draait om geld en de begroting: ambtenaren leggen 24 uur het werk neer voor hogere lonen, en in het parlement worden belastingmaatregelen uitgeruild. President Seguro reist het land rond met aandacht voor armoede. In de eigen omgeving keurde de gemeente Tábua haar begroting voor 2027 unaniem goed, en de regio maakt zich op voor de kerstperiode.",
+  "articles": [
+    {
+      "title": "Ambtenaren 24 uur in staking voor hogere lonen",
+      "category": "Samenleving",
+      "lead": "Werknemers van de Portugese overheid (função pública) staken vandaag, woensdag 2 december, een etmaal lang. Zij eisen loonsverhogingen.",
+      "body": [
+        "Medewerkers van de openbare dienst houden vandaag een staking van 24 uur. Volgens de berichtgeving is de belangrijkste eis een loonsverhoging.",
+        "Bij zo'n landelijke staking kunnen overheidsdiensten, zoals gemeenteloketten, scholen, ziekenhuizen en belastingkantoren, minder of niet bereikbaar zijn. De bronnen geven geen overzicht van welke diensten precies dicht zijn.",
+        "Wie vandaag een afspraak heeft bij een overheidsinstelling, doet er goed aan vooraf te controleren of die doorgaat."
+      ],
+      "context": "In Portugal geldt bij stakingen in essentiële sectoren zoals de zorg een wettelijke minimumdienstverlening (serviços mínimos). De vakbonden voeren de actie in de periode waarin de staatsbegroting voor 2027 in het parlement wordt behandeld.",
+      "slug": "ambtenaren-24-uur-in-staking-voor-hogere-lonen",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1588/",
+          "title": "5h. Administração pública em greve por 24 horas"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3093081/trabalhadores-da-administracao-publica-fazem-hoje-greve-de-24-horas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Trabalhadores da Função Pública fazem greve de 24h. Com que pode contar?"
+        }
+      ]
+    },
+    {
+      "title": "President Seguro vraagt voorrang voor armoedebestrijding tijdens 'Open Presidentschap'",
+      "category": "Politiek",
+      "lead": "President António José Seguro is begonnen aan zijn tweede 'Presidência Aberta', een rondreis waarbij hij naar burgers luistert. Hij wil dat de bestrijding van armoede prioriteit krijgt en waarschuwt de politiek tegen partijgekibbel.",
+      "body": [
+        "Op 1 december sprak Seguro in Lisabon met mensen die het hardst door armoede en sociale uitsluiting worden getroffen. Hij vroeg om voorrang voor de bestrijding van armoede. Hij prees lokale oplossingen: 'Deze voorbeelden moeten geen uitzonderingen zijn, maar de regel.'",
+        "In Seixal noemde hij een herhuisvestingsproject een 'goed voorbeeld' dat hij in het hele land nagevolgd wil zien. 'Armoede is geen noodlot', zei hij volgens de berichtgeving.",
+        "Bij de herdenking van de Portugese onafhankelijkheid op 1 december riep Seguro de politieke partijen op om 'aan het land te denken' en geen energie te verspillen aan 'partijpolitieke spelletjes'. Hij zei niet te willen meedoen aan 'politiek gekonkel' (trica política).",
+        "Vandaag, op de tweede dag van de rondreis, ontmoet de president premier Luís Montenegro in Montijo. Namens de regering pleitte minister van Parlementaire Zaken Carlos Abreu Amorim gisteren voor respect voor de scheiding der machten."
+      ],
+      "context": "De president van Portugal heeft vooral een controlerende rol. Hij kan wetten tegenhouden met een veto of ze laten toetsen door het Constitutioneel Hof, en hij kan het parlement ontbinden. De 'Presidência Aberta' is een traditie die president Mário Soares begon: de president reist enkele dagen door het land om problemen ter plaatse te bekijken. De opmerkingen over partijpolitiek vallen midden in de ruzie tussen regering en parlement over de begroting en 'IVA Zero'.",
+      "slug": "president-seguro-vraagt-voorrang-voor-armoedebestrijding-tij",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2476/",
+          "title": "4h. Seguro rejeita contribuir para \"trica política\""
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2463/",
+          "title": "1h. Seleção feminina perde frente à Islândia por 2-1"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3093079/seguro-reune-se-hoje-com-primeiro-ministro-no-2-dia-de-presidencia-aberta#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Seguro reúne-se com primeiro-ministro no 2.º dia de Presidência Aberta"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnlVbkx5RExQdWJPdU12dTJ0LW9iN3E0ZkxIVm04aktTRnJPSkVTLVFVTkdsNVdhREl0cDNLZTFlZnR0aXY4RUdhQ21PZFhGUE9LajAzejJITC1Td0hIczF0Nno3dGdEMm1EQzFLNkU3M2Roc3BBa3dfQVJHR2o3d3BwYkk4VFV2dG8yYXBLbFhUMjNsaTlOVVZVX21Pdm8zM1VQNkMwTDc3RmItMTB0WEFxOFNZcVp6b19lRFJ1N3VZSTgtQ0Y5UmJESXBlMzg?oc=5",
+          "title": "Presidência Aberta. Seguro quer ver \"bom exemplo\" de realojamento no Seixal replicado pelo país - RTP"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUUxET2ZjSWVMVl9vZkJtN2JsUHNvLVNxQkJDbWZ6blViaFVpNnJ2Rlh1SkhnWm9BckNOaGFYYzJ0YlFUT3BCTWtiVFF3Q0lHd0hsc2NIMnNsM09kM0JvdFVEOWJEZ2lyVmJTcXBNTmd1OFFwcVd4V1l0bW5CRTVfN09MTjdSekJxVkNwSDVzaE1HTVhHdVBzREo2WlpBSVhwZTljV05TS1REYy1qcUNlTkNUbU8tdEw5al9BbUI5NHJTSkhoekhaRk1B?oc=5",
+          "title": "Acima de “qualquer jogo partidário”, Seguro apela à classe política: “Pensem no país” - Público"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/estes-exemplos-nao-devem-ser-excecoes-devem-ser-regras-presidente-da-republica-pede-prioridade-no-combate-a-pobreza/",
+          "title": "“Estes exemplos não devem ser exceções, devem ser regras”: Presidente da República pede prioridade no combate à pobreza"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/01/ministro-abreu-amorim-pede-respeito-pela-separacao-de-poderes-contra-o-cinismo/",
+          "title": "Ministro Abreu Amorim pede respeito pela separação de poderes contra o cinismo"
+        }
+      ]
+    },
+    {
+      "title": "Begrotingsonderhandelingen: btw-nul op huur betaald, discussie over kerstgeld van gepensioneerden en verzekeringen",
+      "category": "Economie",
+      "lead": "In de detailbehandeling van de begroting voor 2027 vallen besluiten die huishoudens raken. Ook speelt er een discussie over de belasting op het kerstgeld van gepensioneerden en over een hogere heffing op verzekeringen.",
+      "body": [
+        "Over 'IVA Zero' is nieuwe informatie bekend. Volgens een opiniestuk in Observador stelde de PS een tijdelijk btw-nultarief van drie maanden voor, en maakte Chega dat mogelijk. Het nultarief wordt betaald door de inkomstenbelasting (IRS) op huurinkomsten te verhogen van 10% naar 25%. Vorige editie schreven we dat de premier deze wet niet wil uitvoeren.",
+        "De Linkse Blok-partij (BE) zet de regering onder druk over de IRS die wordt ingehouden op het kerstgeld (subsídio de Natal). Gepensioneerden die hun pensioen van de Segurança Social krijgen, ontvangen dat kerstgeld in december en niet in november. Daardoor profiteren zij niet van de tijdelijke korting van 50% op de inhouding aan de bron. Het ministerie van Financiën weigert een compensatieregeling, ook al uitte de Ombudsvrouw (Provedora de Justiça) haar zorgen.",
+        "De PS stelt verder voor om de heffing op verzekeringen voor de ambulancedienst INEM te verhogen van 2,5% naar 4%. De toezichthouder op verzekeraars (ASF) zegt dat er geen wettelijk kader is om te controleren of verzekeraars die verhoging doorberekenen aan klanten.",
+        "Los daarvan verwacht een adviesbureau dat de kosten van zorgverzekeringen in Portugal in 2027 met 7,5% stijgen. Dat is ongeveer drie keer zo hard als de inflatie, maar minder dan de geschatte 10% voor 2026."
+      ],
+      "context": "IVA is de Portugese btw. IRS is de inkomstenbelasting; een deel ervan wordt maandelijks ingehouden op loon en pensioen (retenção na fonte). In Portugal krijgen werknemers en gepensioneerden naast hun gewone uitkering ook vakantiegeld en kerstgeld. Wie een woning verhuurt, krijgt te maken met de hogere IRS op huurinkomsten.",
+      "slug": "begrotingsonderhandelingen-btw-nul-op-huur-betaald-discussie",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/opiniao/nao-e-epoca-da-sardinha-mas-o-iva-e-zero/",
+          "title": "Não é época da sardinha, mas o IVA é zero"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/01/be-pressiona-governo-a-alagar-desconto-do-irs-ao-subsidio-de-natal-dos-pensionistas-da-seguranca-social/",
+          "title": "BE pressiona Governo a “alagar” desconto do IRS ao subsídio de Natal dos pensionistas da Segurança Social"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/01/asf-sem-lei-para-fiscalizar-se-seguradoras-repercutem-subida-da-taxa-do-inem-nos-premios/",
+          "title": "ASF sem lei para fiscalizar se seguradoras repercutem subida da taxa do INEM nos seguros"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/01/custos-dos-seguros-de-saude-em-portugal-vao-crescer-75-em-2027-tres-vezes-acima-da-inflacao/",
+          "title": "Custos dos seguros de saúde em Portugal vão crescer 7,5% em 2027, três vezes acima da inflação"
+        }
+      ]
+    },
+    {
+      "title": "Banken moeten slachtoffers van 'nepbankmedewerker'-oplichting volledig terugbetalen",
+      "category": "Samenleving",
+      "lead": "Banken worden verplicht om al het geld terug te betalen aan klanten die zijn opgelicht door criminelen die zich voordoen als medewerker van hun bank.",
+      "body": [
+        "Dat meldt CNN Portugal. Het gaat om de bekende vorm van fraude waarbij oplichters bellen of berichten sturen namens de bank en slachtoffers zo overhalen om geld over te maken of inloggegevens af te geven.",
+        "De bron geeft geen details over wanneer de regel ingaat of onder welke voorwaarden. Wie slachtoffer wordt, doet er goed aan de bank direct te waarschuwen en aangifte te doen."
+      ],
+      "context": "Oplichting via telefoon, sms of WhatsApp (burla) komt in Portugal veel voor. Vaak doen de oplichters zich voor als de bank, de belastingdienst (Finanças) of een familielid.",
+      "slug": "banken-moeten-slachtoffers-van-nepbankmedewerker-oplichting-",
+      "sources": [
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOa2t2VUY4ZURhelJJbHRleXVYc1RiMFlLR0ZvUE16Z0F4aVF4T0VZdkJXNkdmWWVRc1RLeHZzc2hQYTJjM1ZNZFlVa05JZFJ4Y1loMGZLZDZFNW0ybEZFbTlvZ010UGV3N05fcXh0eEpLT3RxWkp4NnBBSTF3MWVCcElnNmtyTTgtVm9RenNhWEM1MnpBR3NCY3JIbkJpdy1uMndXTDVzRFU5ek5nSVlwbWJ5X1dHRFhoWVNHZTIyQk1HOEQwaWVwOWpCYV9fdlVEZmFwQU5zQk8yNGFtc0pfVHhGQzBTTmNsSlNGdVhac3ZfR09keElfNGFSZEtmWXBwRlV6SkRuWXo3enBrOUFuUXk0UXM?oc=5",
+          "title": "Bancos vão ser obrigados a devolver todo o dinheiro às vítimas de burlas que se fazem passar por funcionários - CNN Portugal"
+        }
+      ]
+    },
+    {
+      "title": "Spanje: Feijóo wil na verkiezingswinst 'stabiele regering'",
+      "category": "Internationaal",
+      "lead": "Alberto Núñez Feijóo, leider van de conservatieve Partido Popular (PP), won zondag de Spaanse verkiezingen. Hij wil een regering die 'kan regeren' en niet alleen 'tot elke prijs overleeft'.",
+      "body": [
+        "Volgens Feijóo is het zijn opdracht om 'de collectieve hoop om te zetten in een stabiele regering'. Over een mogelijke samenwerking met de radicaal-rechtse partij Vox zegt hij voorlopig niets.",
+        "Na de uitslag gingen in 18 Spaanse steden mensen de straat op tegen de opmars van radicaal-rechts. De verkiezingen betekenen het einde van de regering van socialist Pedro Sánchez.",
+        "Portugese commentatoren verwachten dat de nieuwe Spaanse koers ook gevolgen heeft voor Portugal. Sommigen zien in Feijóo, die uit het aan Portugal grenzende Galicië komt, een bondgenoot voor premier Montenegro in Europa."
+      ],
+      "context": "Spanje is de belangrijkste handelspartner van Portugal. De PP is een zusterpartij van de Portugese PSD van premier Montenegro. Vox is de Spaanse tegenhanger van Chega.",
+      "slug": "spanje-feijoo-wil-na-verkiezingswinst-stabiele-regering",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/01/feijoo-quer-governo-estavel-para-governar-e-nao-para-aguentar-a-qualquer-custo/",
+          "title": "Feijóo quer “governo estável para governar” e não para “aguentar a qualquer custo”"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE1FcXQ0dnRmSGE5M1NncEtaaFV3S2dVOUM1Y19iRkZWNjhfNU5UczRXeWszdGRZcjlFeGozNWNKVlBpcUZkeHdyYm5WRGZCUWJOU25RRGhZNl82U21FcDMzWFJVYmJkdlhickI5STMzemY5T2dIMjZ4cHljdmQyc080YjRma1ZsNWpwQ0htYTNwSTJoaHpIZFByWGZRcm4zUEFLNjd6cTNwNG4wNFd2Nw?oc=5",
+          "title": "Pedro Sánchez: ascensão e queda do último grande bastião da esquerda europeia - Euronews.com"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2486/",
+          "title": "2h. Espanha. Feijoó quer \"governo estável para governar\""
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/opiniao/feijoo-e-montenegro-da-cooperacao-transfronteirica-a-ambicao-europeia/",
+          "title": "Feijóo, o nosso aliado ibérico na ambição europeia."
+        }
+      ]
+    },
+    {
+      "title": "Tábua keurt begroting van 36,7 miljoen euro voor 2027 unaniem goed",
+      "category": "Regio",
+      "lead": "Het gemeentebestuur van Tábua heeft unaniem ingestemd met het voorstel voor de begroting voor 2027 van 36,7 miljoen euro. Daarnaast hebben twee bedrijven uit Tábua en veertien uit Oliveira do Hospital het predicaat 'PME Excelência 2025' gekregen.",
+      "body": [
+        "De Câmara Municipal van Tábua, de gemeente waar Meda de Mouros onder valt, keurde het begrotingsvoorstel zonder tegenstemmen goed. De bron noemt geen details over hoe het geld wordt besteed.",
+        "In de hele regio worden deze weken gemeentebegrotingen vastgesteld, onder meer in Lousã (41,5 miljoen), Miranda do Corvo (26,8 miljoen) en Pombal (77,46 miljoen, de grootste begroting ooit voor die gemeente).",
+        "Twee bedrijven uit Tábua kregen het label 'PME Excelência 2025' voor goed presterende mkb-bedrijven. In buurgemeente Oliveira do Hospital, op zo'n 15 kilometer van Meda de Mouros, ging het om veertien bedrijven."
+      ],
+      "context": "De Câmara Municipal is het dagelijks bestuur van de gemeente (vergelijkbaar met burgemeester en wethouders). Een begroting moet daarna nog worden goedgekeurd door de Assembleia Municipal, de gemeenteraad. 'PME Excelência' is een jaarlijks keurmerk van het overheidsagentschap IAPMEI en de banken voor financieel sterke kleine en middelgrote bedrijven.",
+      "slug": "tabua-keurt-begroting-van-36-7-miljoen-euro-voor-2027-unanie",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzRYaVhMZTBMOFVoeEw3ZWtWZWpOd1p6cGRlWktuai1PLUFrUU9sNVFiOUFJRmJoVkZ3TXBOTmxqZ09rWFQzd3hoQ204R2xCeDBWVTZJeU1rRFFpY3U0TE9SVlN3ZzMwVGlBOVd5WWNYUEhKcVBCOUlyRmxqRzNTdEZKN1E2bHZvcENjcV9DUXlxYjdlSmRISDZmUjBIR0dzb2RtSWpSLWRrLVZ3d3dMbEl3TmFBYkZnX1czcVhDNVpWYXpnY3UxcThhd3BfZC1fal95V2JjeHhHcW8?oc=5",
+          "title": "Câmara de Tábua aprova por unanimidade proposta de orçamento de 36,7 milhões de euros para 2027 - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3B0bVBHMUtlR2N4dTk4dUVwS0tEdlQ0WnY0ejNyamFRZkE2MzFmZzNVRmMyVmVkTW5YR2l5d0xkdTRGbTRzUW9CM3FFS3RkRlhPeHY2eTJfUGtWYl90VjRfNlVkWHlIazFPZktRU09FVERnT0REcGtyNFB2TUJ2Qm8zOXpGc2FXN0JoOVJ30gGTAUFVX3lxTE13UDhGb0FqTDIwbGFVc3pGZjVHQ2M2X2laaUhyeFdRY1pNRGtVQTN3aEtBUk5abTE1MWg5TVFVeUdXX2RGelY3aXZ4WHBXbWg1LWUzQ0gxVXFscEZwS29FX2tET1pPUWViYm5oV0YxZExEdkE4cVprOGdHTUlfQVNDVENjTjNkMmpIOHdHYnFzcmNaRQ?oc=5",
+          "title": "Duas empresas de Tábua distinguidas PME Excelência 2025 - Rádio Boa Nova - Oliveira do Hospital - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDRRWDdUdlNId0Y3Y05mUHZydFM5TDBzb2FmbjZMNWhwQ2N5Q1NHVXRYUXhyZnkxN1VyMm5lV0NMVXJWT19KRWVwRVQzZ1Z6dWxlcWZXU1gtVENialpkci1tWnFOemVuRDExN3lHZnVhOG5NQ2FHdUI5MThkMVdSeElWX21hQnNoaFFVWG52VTEyblpsVGthRGZFUzItbG84VlVZQVNId1BqRk1ReHfSAbMBQVVfeXFMT1NnemJJRUh1d3VrbXFwd2t4RWk1Y1NZT015cWtjUldFMGRTaHlqek9ITkhOVDZNbDRkLVE1UV8wRHRJMmJGUFZsWHJrWENxdGs5NHhYQVVhdUtpVng0ODZDZ0JvdjVlZFZWTndoVElFSVlsYk5YQzdTdXI0RkNqZ0JnbDJFZF9HUWI2UnkzREc4cks1OWJQM3RqVFdjU0t0T1p0OV9tVzdPUTViR3ZJWmdCYUk?oc=5",
+          "title": "Distinguidas 14 empresas de Oliveira do Hospital com o estatuto PME Excelência 2025 - Folha do Centro"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSmtTbk8zMUpjTUtWTlAzandiZnItcmwzZUJiVlNhRnpRVnlKZXJEVVo0SmFBdlJQcFkwZ2FVQW1fSnBieDB6eFVMT2E4QjJyYXlXMWZYX1BtcmhYZzBJQjlURGJ3Q3JYUDFudlpqS1VLU25BVlBkaDJ3OGJiOUwzaUhoaFRKckJ2bnhwRHJJM29waHJTWHdPOVZTa1Z6M1J0dmNlWjczSElxaUnSAbABQVVfeXFMUGpOb1RVai1IZUYxYzNYbDNKYkppYmJPYnpKcmNSTFA4NmU5Q0trT21LQW4tVmpQVU1KN0RlVFdtelRCN3kxTWdQckV2cG5kRjh0Z2RVbkVOTmhHYmNpTFU3VFZkMTJwa1JKcWM3a3NjUThpRW5kbUdKaHB4U0Y2UWFYclFHSTN1SDBscEtpYjFMaVdlamd2UmZwOEhMSGtFdkZLcDRVMEJFM25PRE1Hczk?oc=5",
+          "title": "Oliveira do Hospital tem 14 empresas distinguidas como PME Excelência 2025 - Correio da Beira Serra"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/11/30/camara-da-lousa-aprova-orcamento-de-415-milhoes-de-euros-para-2027/",
+          "title": "Câmara da Lousã aprova orçamento de 41,5 milhões de euros para 2027"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/assembleia-municipal-de-miranda-do-corvo-aprova-orcamento-de-268-me-para-2027/",
+          "title": "Assembleia Municipal de Miranda do Corvo aprova orçamento de 26,8 ME para 2027"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/01/pombal-aprova-orcamento-de-7746-milhoes-de-euros-para-2027/",
+          "title": "Pombal aprova orçamento de 77,46 milhões de euros para 2027"
+        }
+      ]
+    },
+    {
+      "title": "Kerst in de buurt: markt in Arganil, lichtjes in Oliveira do Hospital, inschrijving Kaasfeest open",
+      "category": "Regio",
+      "lead": "Arganil houdt van 3 tot en met 6 december een kerstmarkt in het centrum. Oliveira do Hospital zet op 4 december de kerstverlichting aan, en kaasmakers kunnen zich inschrijven voor het Kaasfeest.",
+      "body": [
+        "De gemeente Arganil, op zo'n 15 tot 20 kilometer van Meda de Mouros, organiseert vier dagen lang een kerstmarkt (Mercado de Natal) in het centrum van het stadje. Volgens de organisatie is er een nieuwigheid in de straten waaraan iedereen kan meedoen.",
+        "Oliveira do Hospital ontsteekt op 4 december de kerstverlichting en heeft een programma tot in januari.",
+        "Voor de Festa do Queijo Serra da Estrela in Oliveira do Hospital, volgens de organisatie het grootste kaasfeest, is de inschrijving voor producenten en standhouders geopend. De datum van het feest staat niet in de berichten.",
+        "Arganil kreeg verder voor het tiende jaar op rij de groene vlag ECOXXI, een keurmerk voor duurzaam gemeentebeleid."
+      ],
+      "context": "Queijo Serra da Estrela is een beschermde schapenkaas uit de streek rond de Serra da Estrela, waar Oliveira do Hospital onder valt. Het kaasfeest is een belangrijke afzetmarkt voor kleine producenten en kan interessant zijn voor wie zelf iets met zuivel of streekproducten wil doen.",
+      "slug": "kerst-in-de-buurt-markt-in-arganil-lichtjes-in-oliveira-do-h",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRERpQTRySDQ3Vk1WUHNxUS1JRXJiTzVuSV9uMDBlc2xCa2ZBRzdkbHQ5S2phOUYwRlZlZzFwR0w3ejFNWnNZRDJKeDlKWHlubmt1anlWdVBiR1puOVdUQTl2bUVMSWUtUUgyRExzMFl3XzJCalZGSll6ZDkwTHE1b2dKN0tYelc2MzJ6TUlHYjFKMms?oc=5",
+          "title": "Mercado de Natal anima centro da vila de Arganil - Diário de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONnI4UDhVak9xbXhrckMwX2pNQTJjWGhZd3pwdkJOSndMMWFhME9qNVI2SXoxeFAtcXdFUnM3VXFXaEwwVTJtM3dPZEt3d0llUS05Q0g1eVNrd1Q4V01MT2tLclFjTkJxdVljSW5PYXJXVmVwSmNIanRyTkRzb1NpTXBmSy1DUzhnT2R0V0d5d01UU1JJS0lXRHV5MzlaUDUzVUJxQmU0d3NUQXJnNWZHS1VHMEthUQ?oc=5",
+          "title": "Mercado de Natal de Arganil promete quatro dias de magia e animação - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQll0TU1mRkpKQzlwdUotQk1oSG1LaHhPaTJGTkNyYU9KRHBEaE43ZzM4bC1Jdm50SzJEcUlsZTZCRktpcW5JdDZBMHRfRnktUEJ1cFd4N3JSUDdLSS1XQ2haTDRvTUtNZU9wQktXeV9UWEk1eE4zVDRQbmpoVU9VYzFqeXpTYS1mSG1fZUo1YTBOMGU2Ym43WG8xQmdBX2VFVDdyWUZXZzVJR1pjTVVINNIBtgFBVV95cUxPZEtXQl9MLTg2OERJb2JKNWt6bVFveERLMmxxVGVXTjRjYjBMcUhIQWVxVEVJeWZsR3JTWi1LQXVUMUx2dUZCZk5abi1OUHNabWNvZnoyVjh2X3B2RXNLLTFrb2pIU2tXcmpxcjFiMTRtbkZsZHpJWWVIZEVLZEZZTE5DdTZYUXBiVE93SHhEM0U3YjFFME5qU0tGdk94ZUVyUEVmdUc3R2NQODNMN1J1ZW5qOXBlQQ?oc=5",
+          "title": "Município de Arganil prepara quatro dias de Mercado de Natal no centro da vila - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRk0yZGdwQ0xoNmNqc1BJdEFsRFFiMXFtZU80SGVZN0U5bDBrSlg0b2lfN2VmbGZRUmM1VS1ydEJFemZBRm9qR1ExUzNMRHpuZzhral9GX0p4eVFIZGE2b2FhUHE4WktEQjFtWURoVERjYzVmLXptTTJyMXhnMUphWXF2SzE1clJacERyVmxRX2U1ZEFZTkZfeGhvcktKMDBYNTlSSVBoejF4WUFmd1J3bjRsWk9GQjZId1hvVU5pTHNtbG5YT0VyUkZrNlRPb1Zja25vT3hVQmdOSk1DMVNtVllobDk?oc=5",
+          "title": "A magia do Natal vai invadir Arganil durante quatro dias: há uma grande novidade nas ruas onde todos podem participar - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZC1EUk1kOWVLZDRBcnc2UzBwcnhNY1FJa3V2eUQwX0R2UXRaUDdZd29tNXlsRlN3bjFHR3UxMGVuS2ctU2tSVTZGNnN6RTBlZVBOc08xWXlYLUF4ZlVBeWpWVHZNRHpRMGRPVGJZZERVYjM0MDFBZXkyVWEyc2w2WURZOW1Wb3NfLW5KTTlzaWJhbml0UDY5alVlRWNmS0EweGFxQURJRQ?oc=5",
+          "title": "Mercado de Natal de Arganil decorre de 3 a 6 de dezembro - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFRlUmxDaGgwQmtUY1pLSUp6R3R1QlZyTEFYcGZvcEdrU2d0eW9vVHozWVBOdVlNTTE5SExHeTZFdWZHRVYzRVpxNlYwbUNMYWlva3l4bWZzOWZtd3FOYkVHdFZ0RVpYSmN1Yk5BV0dRdWd3QWJJbUVmN2xSRExJV0xKRmRhQkMya0s0aEZ5Mjl5OVNFSzFvZm1jcS1nVW41VnRrcWtIQmhSRU9pdEhYbjEzYlNRZE0wVGYxelM1ZG43QdIBxwFBVV95cUxQaVpoeHZOTlFGMkhjYUJHY0NGMU9DYVZxaDAxTlpHaHR2bXpiWkJrREhicXZlT0o0MFRGclJiVi1jN3ZxLTlsbGkzWVF5ai1aUzRXVWlkSnFEOWJ5SlEwNXZDUWJhVzBxTnlHQ0R4UFFmLUMxeXo0V3dWUjJNWkxrOWVrZ2xaLW90MUZ2RzlHYTFsRkZJTWRhX2ttaFlsZXhIeTRDT3loR0pMZjlmMVhOczlUWkpZdjZ1UTEyTnVXLU4yakJlZHJv?oc=5",
+          "title": "Oliveira do Hospital inaugura luzes de Natal a 4 de Dezembro e prepara programa até Janeiro - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYmVSeV85NndSQ2hNOTI1RWdpOGlJRkZCNXRzZWdVWnYxSUFfUUdKdjdxOGM2MkJCWllnNDJpVFNyTlhDclJwOHJXZENncm9vYnNZYXU3b1I4NXhwY2JaeEFDVXo4WENqRENCTFdlc1lNeWJ3dzhSb1RNVmtNSnZBNnZoZEJKSzlabHc0?oc=5",
+          "title": "Oliveira do Hospital acolhe a maior Festa do Queijo - Diário do Distrito"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSU5ZeVBHdlFpWDRmd1g0WkVwNzRLWFFaZFNXQWRkQU5PY2JadE1mX09zbk9FcVFiM2tvQVd0UEpDWEx3WC1BV3E4RzBMZF9vQjRsSFBaYTd4TFN0MkNaWDZlcllHaXgtN2JjWUxMakN6Zk5vVmV2bEtTSDJLaDhiaFpBX1E4TUhFRVRGOFZ2MklUNTMxdy1QdlhPNXVLZW43OFRiQ1pEbW50elZHT1ZVag?oc=5",
+          "title": "Produtores já podem garantir lugar na Festa do Queijo de Oliveira do Hospital - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZWEtTy1VMW5LVXBuRFgyYV8xSXlJZ3Y2QVE5ZnVuWlhFNGowMjI3aHFDTFdScmdKNWhtLWRkZmlBZXhtTFZmRWlOd0lGVGNNcVdoZk1SVUZrTXc3OHJwMnczNVNGeEdCY01aZEtBbG1JS2s0YVBLaGVhcjlwQTB4TmNsSVBfVGxpc1dkUVMzQjNVQjA2Q2lwek8zdERjbVowaXVGYWxKdEVjOGRyelY4SmR6c3ZwcE5oajNfRmJneGRKM2dD0gGmA0FVX3lxTE5VUEU4Znd1YlhrQVhYVkdWd3dOWHJOemhSbzdQLW4xSE5FMzJmMml1ckluNVZ5QTZBaFBiNVNnTC1LcUtxTm5HTDVMMVI2aTdFSXhlUWxPSTl4dlI1UkNTNUdDYWc3bWVpZkRCQ3dlNjBRQUZDbGdTU3lYUkdvSVdlWkI0bXF1MEdRblNEWlNsUDZ6RC1IUkxmWTFFYkdRVXQxN2t5N2tCMDJRQkgwMGtDWjRmVjNJUWlKZ3ludzhNVXp2WEtqd1Myc25UdlIzYXczUE9zSnpWN1BZaFdXSG1NQklxcVFtZ3I2aWx0YkY2ZktidmFsRV9Pc0htTnUtdUdjcktHenphY2t1NHV4c2JHVlJXbVFhYUlHLXlKMVg4cWZnc19BNlRNVlhFcTVic0FQZEt2UU93OTVpeXk5eHpWZzJGZ3dyME9PU3VPUDJfdHdjUTRsZzkzOVVPMHdGNklWcGJJQmZDd2U1NDVrUGcwYzdhNC1KcE9DMGhqdE10TElJd0NBclRtS3RuN2ZBSEJfRnVNbFJiRTVzdk5YMkVQUERlRHJB?oc=5",
+          "title": "Festa do Queijo Serra da Estrela de Oliveira do Hospital com inscrições abertas para expositores - Rádio Boa - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNGQ0QmFScGRTT2J2UHhCNGhqY1dyMGJFVlRhdGM1RXlMelNQajhmT3VpQVpVU25hQkJiVmt3d3FFZTVLSjJRd2hTN0JNN1A5ay1sM2ZURXhwU0JfeVVMeG5sU2VJY2dDdUU1U19SdXRJZjdGRk5DaVMyOWpkbHBlUHFzeF8zUmFScHJfaWJoemxjNW9IQTZTNTZha2hMNkxiRFdOWXRIaEJXWWtha2dTdUMwZXNkdXduX2RLQmhOUHhZSDNYTm0zQXhfaDV4MmZnbEFfVkdLQm4zM3Ew?oc=5",
+          "title": "Festa do Queijo Serra da Estrela de Oliveira do Hospital com inscrições abertas para expositores - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXNabVk0T0I3X2ZpRTVub3R3MW9UWEZwNXlVeU5tamlCcUliWm1VQWxXWklzZVJYVkIwcXRTaHNkWjZ0S0tURGl6Ny0yZVhIQnpQTFB5WjhNb0VOMVg0UWpEbVFCYS15WUVBTnZKZjM2clJvWURhYTM2ZU1QOTFFSFMzWTZLNEJ0ckEtMzhkRTdGV0Z5VzZmeVRlcm50bzdMMHo4amJiYUFQN0tDZV96aG1XYVJwUQ?oc=5",
+          "title": "Arganil conquista Bandeira Verde ECOXXI pelo décimo ano consecutivo - SAPO"
+        }
+      ]
+    },
+    {
+      "title": "Portugal lijkt te ontsnappen aan poolkou in Europa",
+      "category": "Klimaat & Natuur",
+      "lead": "In de eerste week van december trekt intens koude lucht over een groot deel van Europa, maar Portugal ontsnapt volgens de verwachtingen aan het ergste.",
+      "body": [
+        "Dat meldt Notícias de Coimbra. Verschillende Europese landen krijgen te maken met strenge kou, terwijl Portugal naar verwachting buiten de zwaarste kou blijft.",
+        "Het bericht geeft geen precieze temperaturen voor het binnenland. Voor actuele waarschuwingen is het weerinstituut IPMA de beste bron."
+      ],
+      "context": "Ook zonder extreme kou kan het in de Serra do Açor 's nachts vriezen. Veel Portugese huizen zijn slecht geïsoleerd. IPMA (Instituto Português do Mar e da Atmosfera) geeft de officiële weerswaarschuwingen per district.",
+      "slug": "portugal-lijkt-te-ontsnappen-aan-poolkou-in-europa",
+      "sources": [
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/frio-polar-vai-congelar-varios-paises-da-europa-portugal-escapa-ao-pior/",
+          "title": "Frio polar vai congelar vários países da Europa. Portugal escapa ao pior?"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "greve",
+      "nl": "staking",
+      "example": "A administração pública está em greve por 24 horas."
+    },
+    {
+      "pt": "orçamento",
+      "nl": "begroting",
+      "example": "A Câmara de Tábua aprovou o orçamento para 2027."
+    },
+    {
+      "pt": "burla",
+      "nl": "oplichting, fraude",
+      "example": "Os bancos vão devolver o dinheiro às vítimas de burlas."
+    },
+    {
+      "pt": "subsídio de Natal",
+      "nl": "kerstgeld (dertiende maand)",
+      "example": "Os pensionistas recebem o subsídio de Natal em dezembro."
+    },
+    {
+      "pt": "retenção na fonte",
+      "nl": "inhouding aan de bron (voorheffing)",
+      "example": "O desconto de 50% na retenção na fonte não chega a todos."
+    },
+    {
+      "pt": "Mercado de Natal",
+      "nl": "kerstmarkt",
+      "example": "O Mercado de Natal de Arganil decorre de 3 a 6 de dezembro."
+    }
+  ]
+}
