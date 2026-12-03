@@ -1,0 +1,357 @@
+{
+  "id": "2026-12-03-0626",
+  "generatedAt": "2026-12-03T06:26:42.403Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 263,
+  "intro": "De begroting voor 2027 blijft de politiek beheersen: president Seguro beslist pas over een eventuele toetsing door het Constitutioneel Hof als het budget op zijn bureau ligt, terwijl de oppositie de regering onder druk zet over de btw-nul. Daarnaast spelen een acute crisis rond zuiveringsslib, late griepvaccins in apotheken en een discussie over de pensioenleeftijd. In de buurt investeert Sonae Arauco fors in Oliveira do Hospital en sluit Arganil een eeuw elektriciteit af.",
+  "articles": [
+    {
+      "title": "Begroting 2027: president wacht met besluit, strijd over btw-nul gaat door",
+      "category": "Politiek",
+      "lead": "President António José Seguro wil pas beslissen of hij de begroting voor 2027 laat toetsen door het Constitutioneel Hof wanneer hij het definitieve decreet ontvangt. In het parlement wordt intussen gedebatteerd over de weigering van de regering om door de oppositie aangenomen maatregelen uit te voeren.",
+      "body": [
+        "Tijdens een bezoek aan Vila Velha de Ródão (district Castelo Branco) werd Seguro gevraagd of hij een preventieve of latere toetsing van de grondwettigheid van sommige begrotingsregels zal aanvragen. Zijn antwoord: 'Quando chegar o Orçamento a Belém, decido' – als de begroting in Belém (de presidentiële zetel) aankomt, beslis ik.",
+        "Kern van het conflict is dat de oppositie tijdens de artikelsgewijze behandeling maatregelen heeft aangenomen, waaronder een btw-nul (IVA Zero), die de regering niet wil uitvoeren. Het parlement debatteert hierover.",
+        "De fractieleiders van de drie grootste partijen kwamen op RTP aan het woord. Eurico Brilhante Dias (PS) zegt dat zijn partij de btw-nul niet opgeeft en dat de regering 'geen rechter in eigen zaak' mag zijn. Pedro Pinto (Chega) beschuldigt de regering van kwade trouw. Hugo Soares (PSD) verdedigt het kabinet: de regering 'kan niet door het parlement worden gedwongen wetgeving te maken'. Volgens Soares hebben PS en Chega met elkaar overlegd.",
+        "Chega-leider André Ventura zei in een interview met CNN Portugal dat de regering 'een janboel wil veroorzaken'."
+      ],
+      "context": "De minderheidsregering van premier Luís Montenegro (PSD) heeft geen eigen meerderheid; PS en Chega kunnen samen maatregelen in de begroting forceren. De president kan het Constitutioneel Hof (Tribunal Constitucional) vragen wetten te toetsen voordat hij ze afkondigt. IVA is de Portugese btw.",
+      "slug": "begroting-2027-president-wacht-met-besluit-strijd-over-btw-n",
+      "sources": [
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/4h-parlamento-debate-recusa-do-governo-em-aplicar-medidas-aprovadas-pela-oposicao-no-oe_a1_1783052",
+          "title": "4h Parlamento debate recusa do Governo em aplicar medidas aprovadas pela oposição no OE"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-oe-no-tc-partidos-aguardam-decisao-de-seguro_a1_1783034",
+          "title": "23h OE no TC. Partidos aguardam decisão de Seguro"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/economia/oe2027-ps-garante-que-nao-vai-desistir-da-medida-do-iva-zero_n1783024",
+          "title": "OE2027. PS garante que não vai desistir da medida do IVA zero"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/economia/presidente-da-republica-remete-decisao-sobre-orcamento-para-quando-receber-o-decreto_n1782999",
+          "title": "Presidente da República remete decisão sobre Orçamento para quando receber o decreto"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/02/enviar-orcamento-para-o-tribunal-constitucional-quando-chegar-a-belem-decido/",
+          "title": "Enviar Orçamento para o Tribunal Constitucional? “Quando chegar a Belém, decido”"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/1h-ps-garante-que-nao-vai-desistir-do-iva-zero/",
+          "title": "1h. PS garante que não vai desistir do IVA Zero"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2489/",
+          "title": "00h. IVA Zero. Hugo Soares diz que PS e Chega conversaram"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMElsTE5ZYWtPc3VUbHhBT1NjWmJJRmhzSS1KcFlrS0JsQjNpX1hOcjBiUGFDYjY1eUxxS0pxcWpHTTktTklVOUROVGlkVDVlRXBNajlXeFZvYVNIeDUzcDJGVWlsMWFDOXE1VUlfQWlSU0FpM05uSEp2cDVTbGxkRWdlOUlwZ1I4VkxwNnBXOF8yNTV4T1N6ZG8zVExRYWdLa19Kc2h5d1FGSTZUQWxyY0VqM3pjd3dxcWZCeldGWlNjYTZKUzl2VzZGaXd2aGNSVkJaZGVfaVFkXzAxRnlFejBxd2I0Tkk?oc=5",
+          "title": "\"O Governo está interessado em promover uma trapalhada\". A entrevista a André Ventura na íntegra - CNN Portugal"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/quando-chegar-a-belem-eu-decido-antonio-jose-seguro-adia-decisao-sobre-o-orcamento-do-estado/",
+          "title": "“Quando chegar a Belém, eu decido”: António José Seguro adia decisão sobre o Orçamento do Estado"
+        }
+      ]
+    },
+    {
+      "title": "Seguro in het binnenland: jongeren vasthouden kan, 'werkende armen onaanvaardbaar'",
+      "category": "Politiek",
+      "lead": "In het kader van zijn 'Open Presidentschap' bezocht president Seguro Vila Velha de Ródão om te laten zien dat jongeren in het binnenland te houden zijn als privé-investeringen en goed overheidsbeleid samengaan.",
+      "body": [
+        "Seguro noemde het onaanvaardbaar dat er in Portugal mensen zijn die werken en toch arm blijven. Hij pleit voor hogere productiviteit om welvaart te creëren en lonen en pensioenen te verbeteren.",
+        "Volgens Expresso reizen negen leden van de regering met de president mee. Seguro benadrukt dat deze dagen bedoeld zijn om de echte problemen van gezinnen te laten horen, en wil nu nog geen besluiten nemen. Hij keert zich tegen politiek 'gekibbel' (trica) en vraagt aandacht voor goede oplossingen.",
+        "Premier Montenegro zei 'belangrijke dingen' te zien in de toespraak van de president, die opnieuw opriep tot akkoorden tussen partijen."
+      ],
+      "context": "Tijdens een 'Presidência Aberta' verplaatst de president zich een aantal dagen door het land om aandacht te vragen voor een thema; dit keer armoede. Vila Velha de Ródão ligt in het binnenland bij de Taag, in het district Castelo Branco.",
+      "slug": "seguro-in-het-binnenland-jongeren-vasthouden-kan-werkende-ar",
+      "sources": [
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/pais/seguro-visitou-vila-velha-de-rodao-para-mostrar-que-e-possivel-fixar-jovens-no-interior_n1783032",
+          "title": "Seguro visitou Vila Velha de Ródão para mostrar que é possível fixar jovens no interior"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/seguro-considera-inaceitavel-haver-trabalhadores-pobres-e-defende-aumento-da-produtividade/",
+          "title": "Seguro considera inaceitável haver trabalhadores pobres e defende aumento da produtividade"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkZickM5em9MbGdLeEVURUV0UHpwUDhOSXcyZkNKdGRLeWNWaEx4bHVRWXc0SVJaSEpxUUZhVndoNGpNU3kyQW8zaVcyNXVUTVZBZWR4aVprZ1pCLTVTNFZPbTRleUxSTmZwOS1xU2haU1JNalZoWkJidTIxT0hubEZzdk5JNVc0cUwzWGNLUkZFMjFEWHNoWGJQTlZYdm0y?oc=5",
+          "title": "Nove membros do Governo na estrada com o Presidente - Expresso"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNkFZYjRCcWl3c3U5eUNaRWE3Rks1OUhueVRyMVpoUVRtUklEcnRPVjRtX01MeGZ5Q1dSdWxoUnQtRU4yQm9WZmJJd0hrSDVRT0hFYVNSekdJRGRWVUZnNFFNRHZFcEFsM2FaSGJ4SEtFNnJjdkIzUURudzdMN0ZuZlRVMjdjcUk2YjN4SXA1X1N4OTdnempXMUswQ0t4cnBjeVkzZnkwX01hMC1NUVVNMGdOWXB1d3pqSFU3N3lTUGpNdDdtY2hEbWhvb3VaRXhMcUUwYjlJdHdGLXM?oc=5",
+          "title": "Montenegro nota \"coisas importantes\" no discurso de Seguro e presidente volta a pedir entendimentos - RTP"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/2h-presidencia-aberta-seguro-rejeita-deliberar-ja-sobre-oe/",
+          "title": "2h. Presidência Aberta. Seguro rejeita deliberar já sobre..."
+        }
+      ]
+    },
+    {
+      "title": "Minister wijst Chega-voorstel voor pensioen op 65 af",
+      "category": "Economie",
+      "lead": "Chega wil de pensioenleeftijd verlagen naar 65 jaar, maar minister van Arbeid Maria do Rosário Palma Ramalho wijst dat af. Volgens berekeningen van deskundigen zou het het pensioenstelsel ruïneren.",
+      "body": [
+        "Chega bracht de verlaging van de pensioenleeftijd (idade da reforma) naar 65 jaar in het debat. Experts die naar de kosten keken, waarschuwen dat die weg naar de ondergang van het systeem leidt. De minister van Arbeid verwierp het voorstel.",
+        "Dezelfde minister kondigde na een overleg met sociale partners (Concertação Social) aan dat werkgevers negen maanden extra krijgen om de ongeveer 434 miljoen euro op te halen die nog in het Fundo de Compensação do Trabalho staat.",
+        "Elders in het pensioendossier: volgens Público heeft de helft van de gepensioneerden die door een rekenfout te veel kregen van de Caixa Geral de Aposentações (CGA), het pensioenfonds voor ambtenaren, het geld al terugbetaald."
+      ],
+      "context": "Chega is de rechts-populistische partij van André Ventura, inmiddels een van de drie grootste partijen. De Portugese pensioenleeftijd ligt boven de 66 jaar en is gekoppeld aan de levensverwachting.",
+      "slug": "minister-wijst-chega-voorstel-voor-pensioen-op-65-af",
+      "sources": [
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/opiniao/martin-figueiredo-e-ana-gouveia/idade-da-reforma-atirada-para-cima-da-mesa-pelo-chega_1783019",
+          "title": "Idade da reforma atirada para cima da mesa pelo Chega"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/3h-pelo-menos-24-mortos-em-ataques-russos-na-ucrania/",
+          "title": "3h. Pelo menos 24 mortos em ataques russos na Ucrânia"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/02/governo-da-mais-nove-meses-para-empresas-resgatarem-verbas-do-fundo-de-compensacao-do-trabalho/",
+          "title": "Governo dá mais nove meses para empresas resgatarem verbas do Fundo de Compensação do Trabalho"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM1BQQlAyLWMySm41WjNlMWVfYzFvUm1qVFlLSmJrV3NKdVo5ZU9qbVdlZDkxTnFLN3E0OEFkM2x4dHk1clNsdjlDRjE1aVBkTVJ6TjlVS1lKSC1XTC13ZlF5eDYxUGFnX2pZTEtzYWhVS1RmRER1RnowdWRJUm1qQmxQbW5WQkpBaVFiNXBpeFFCWXB1eDBvd1R5X1VVS01OTF9kSUNfdE12UjBXcUZrX2Q1ZVo0ZjhZeGNlOHBSb253d28?oc=5",
+          "title": "Metade dos reformados afectados por corte nas pensões já devolveu o dinheiro à CGA | Caixa Geral de Aposentações - Público"
+        }
+      ]
+    },
+    {
+      "title": "Crisis rond zuiveringsslib: minister kondigt noodmaatregelen aan",
+      "category": "Klimaat & Natuur",
+      "lead": "Portugal heeft geen goede manier meer om het slib uit rioolwaterzuiveringen (ETAR) te verwerken. Minister van Milieu Maria da Graça Carvalho spreekt van een 'ernstige situatie' en kondigt drie noodoplossingen aan.",
+      "body": [
+        "Volgens TSF kan het land het slib (lamas) van de waterzuiveringsinstallaties momenteel niet verwerken; alleen de installatie van Alcântara in Lissabon produceert al 100 ton per dag.",
+        "De minister erkent dat het 'een ernstige situatie' is en presenteerde drie noodoplossingen. Er komt een nieuwe operationele coördinatiegroep voor het beheer van het slib, en de minister heeft een audit gevraagd van het verwerkingssysteem."
+      ],
+      "context": "ETAR (Estação de Tratamento de Águas Residuais) is een rioolwaterzuiveringsinstallatie. Zuiveringsslib wordt in Portugal onder meer als meststof op landbouwgrond gebruikt, wat het onderwerp relevant maakt voor boeren en grondeigenaren.",
+      "slug": "crisis-rond-zuiveringsslib-minister-kondigt-noodmaatregelen-",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQNUVyNkRHSjV2cmxTWTVwT0dxa09sTjdrbVRxbWNmWjRCdXpIa3UzdzBndWpXdE84NzlDOHVhRHZRTDVmR0xsRjVaN3J2VlM4WGozSjNFZjdLeGN4Zm5uZnpJYl9DNUpHcm1JZ25IaEk3NDJhcDF0T3VJenVYTndRZUI1Rm1hZ0ZfZEtqQy1DZXpKQkdvbm9ZM1VYbkFjTThpSklrcmpXUjNRZGdYeEdhNHVweGEyT3h3MkZ1bDBuY0xNcFVGdVNBVFc3cW1NZTh3NV9HYTVCdFc4MGpON0R3UWFrOXpjdWlwTzZfazMwZUpTVWNnX2wxU21mMEIwWTJDbG5GQWZ1dklQQQ?oc=5",
+          "title": "“É uma situação grave”, admite ministra do Ambiente e anuncia três soluções de emergência para responder à crise das lamas das ETAR - Expresso"
+        }
+      ]
+    },
+    {
+      "title": "Apotheken krijgen na twee maanden eindelijk griepvaccins",
+      "category": "Samenleving",
+      "lead": "Na twee maanden wachten ontvangen apotheken voorraad griepvaccins. Er zijn al ruim 2,2 miljoen mensen gevaccineerd, maar dat blijft onder het doel van de WHO.",
+      "body": [
+        "De vaccinatiecampagne tegen griep heeft volgens Diário de Notícias inmiddels meer dan 2,2 miljoen mensen bereikt, maar haalt de streefwaarde van de Wereldgezondheidsorganisatie niet.",
+        "Apotheken, die de afgelopen twee maanden zonder voorraad zaten, krijgen nu vaccins geleverd. Bepaalde groepen kunnen zich gratis laten vaccineren.",
+        "Ook goed om te weten: het nieuwe subsidiestelsel voor het vervangen van huishoudelijke apparaten (SIED) is dinsdag gestart, maar consumenten zullen er nog even op moeten wachten. Winkels moeten zich eerst inschrijven bij de beheerders Electrão en ERP Portugal, aldus de milieuminister."
+      ],
+      "context": "In Portugal kunnen ouderen en risicogroepen zich gratis tegen griep laten vaccineren, bij het gezondheidscentrum (centro de saúde) of bij deelnemende apotheken.",
+      "slug": "apotheken-krijgen-na-twee-maanden-eindelijk-griepvaccins",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTTZvX1Z4QkhkejBMRHpkRFA3YnpoVGZDQmJic3N5UXRMNWNkaXROMTRSeHZXRW5FZTNiN09yVGd1YU8yRHVnMV8xMUx6TVdrRFpXcjlGSS0zMWtqU3FEZ1NheW0xeTNjcWl3ZjVoV0F4X1J0Y3k1em56emE0Nm5LRWhkakthRURjVXRSejRYZzdIOFZReDRRNUs2bC14WTItTktkUEVfTE1MQU9XZVRRS2poRzYxMExkNXJzZ1NNRUl2S2dkTmVzU3gzMWc5WS03ZlhSSGRrdG5IbGFyblh6ZHZqVXh3Zw?oc=5",
+          "title": "Ao fim de dois meses de espera, farmácias vão receber stock de vacinas contra a gripe - SIC Notícias"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/02/troca-de-eletrodomesticos-incentivos-diretos-vao-demorar-ate-chegar-aos-consumidores/",
+          "title": "Troca de eletrodomésticos. Incentivos diretos vão demorar até chegar aos consumidores"
+        }
+      ]
+    },
+    {
+      "title": "Sonae Arauco investeert 11 miljoen in fabriek Oliveira do Hospital",
+      "category": "Regio",
+      "lead": "Spaanplaatproducent Sonae Arauco investeert 11 miljoen euro in zijn vestiging in Oliveira do Hospital, zo'n twintig kilometer van Meda de Mouros, en haalt daar een record aan gerecycled hout.",
+      "body": [
+        "De investering is bedoeld om de recycling van hout in de fabriek te versterken. De vestiging gebruikt inmiddels 86 procent gerecycled hout in haar spaanplaten, een record voor het bedrijf.",
+        "Volgens Correio da Beira Serra gaat ruim een miljoen euro van de investering naar het beperken van stof en lawaai, een punt dat voor omwonenden van belang is."
+      ],
+      "context": "Sonae Arauco, een joint venture van het Portugese Sonae en het Chileense Arauco, maakt houtplaten. De fabriek in Oliveira do Hospital is een van de grote werkgevers in de streek en een afnemer van hout uit de omgeving.",
+      "slug": "sonae-arauco-investeert-11-miljoen-in-fabriek-oliveira-do-ho",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkFvTjMwR2c0U2hseHNhSTRtQVFnZmpSdDBVb0k1RXNncGNQQm5HaEdmZE5NaFUyYnhuWWNwTVNPUW02cVhxWi05Q1ZiQjlKM1lnVjFEM3JhWnhYRWZpejZYbWYzOGI5bDdsZjRablRxOVJ5X01ROWoxWVhYUFhxUVkzckY5TmRSYXkxd0pYaHBIN2ZBdHlBdzRDYzE0ZDNNb0R3dW5RcTdSaWVXUTlaVk1WT3pleGdMd2dRRVFrRGg?oc=5",
+          "title": "Sonae Arauco investe 11 milhões em Oliveira do Hospital para reforçar reciclagem de madeira - ECO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQy1BdGlMTHVCRkdZaWtuV0tRMFhGYmM5NTZxWlV1clVQWW5lX2tHRjFHYzlETU9xX2JFTEsxS0xDeURJYkM1VTRVWUdyb1Exb1BMekZwRjlDYVdQTkhISVhBUl9oTkxzX3lwcUVqZWZQOEZWbDFNYlg5STMycXdxdS1qWmJoOF9fcVAxcmVyTVZIVGY2bklONlZiT2w0Z0VjSGZMeExnZE13czZVS1BWTzRTa2RIdmx0OFVBSHQ1aXNHQUd6S0swY29aRXh4NnJHSDctWVlGNk9WendjbDRtZGlKV0JVZw?oc=5",
+          "title": "Sonae Arauco investe 11 milhões em Oliveira do Hospital e atinge recorde de incorporação de madeira reciclada - Jornal Económico"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFVfZ0M1R0tBOTJUSy1rclQtRlF0TkdNQ0lCLWdXaFkwcHFSeWxXVnhxRlNYTG9jNTZWZ3ZpMkRMcnZEdkhVbkE4TGNPNHZrY002eXFteGRkclk1elZYWjR2OWpGczZVRXlzOVVaUFIwZ0lJdjk3d3dka2JtcU50SEFoM2phUS05SS1yVkc3NEJSNjlyWGlBdTJNOXZldGdURW9kVnFNMnZiR2N2MlpBcUEzb0zSAa8BQVVfeXFMTWtsbDR0bkR3UURYN1VwNEZMQUJJQmNFcDhScXI4N2NtSTZ2V0ZjN1FHalhhN3llc3FYTHNubVpOejV6bnJqNVp5X3psNklfM2stMmRaNGQ5TkdSZjRsTTZtdnhwOFh1WDE3dFRXczFhMHo1bER4M3BWMXVCQWctUlljVEF2TzBGdGtDN3p0Sm1uOTY3MHZyNE90R0xsNGFkUm5zdHdXVll4al9FdTY4TQ?oc=5",
+          "title": "Sonae Arauco investe 11 milhões em Oliveira do Hospital - Jornal de Negócios"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSDhEM0ZXOXA2ZUFUUFVSQmE5cG5SLVVNb1ZkOG9yRUxCbGF5eVlUdlh6WkZfb0RqaGN4eDFlZndlcmkzWFNvakt2SXUxa1ZQNGFCREsyQTRQTWhZYVRBdllwTVRGOG53UFNLVE1Qb2ZMSU8wZHJRNVlTODZBX3NfN0h0UXZ0YV9aRHdIamhIb3B0eHdJUXJMa1JVS0MwajNWMVhJR0tQU2lqVmdsYlZHS0JoeEhkeE4wQ3dNbGkxNjc?oc=5",
+          "title": "Sonae Arauco atinge recorde de 86% de incorporação de madeira reciclada em Oliveira do Hospital - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQazkxRFhRYnhOOVYyZXdZcUY0TnV6Q2ZJWE1sa04yM2M3MVMwTHZxMUd1eVhDcGtJVGNBSTBmMmlvS25CRUx1d0NNcS1yYk12QmE4UGctMXllX014NEJZeXRmYXpaNmxvRHptZWtMbUlWLTVDYk5acEFMMzlLXzg1cHZDaFpMcDBfajZZOXZxbl8yMDd2c2ctOUh2THduS05IN2pHZVBqTjdmeEhmZEY2QVZWazRCMThEcWUyQ0pRRThHWjdJcGU2VkctQnJLX3ZvelE?oc=5",
+          "title": "Esta fábrica de Oliveira do Hospital conseguiu um resultado inédito na utilização de madeira reciclada - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ3dsWTkzLVRzaDVOS0ZYUzdEcnl0OFllMW5rUjBBaFdVTkx0MEhlRjdCSGl2dEZocnJyMFlFMzlqRWY5VnVMMFREZHVjOFpLaUF1TGtjdGxiR015T2NlOFJSQUFsVEJrcXhSYXp1YThjRHR0dlZVS29vbmt5T2RFZkt1bmctNzg2YW02THVyVzhENXFTWVdiWU5KRU4teTVOUlNlYUdBNUVFRDN5R2NSNGFLZnZldHZPZExhSEZHcDRYN2wwdmllb2tmOEtmcHRyWnpYdzR3MEpRWWvSAeABQVVfeXFMUFUxUDFhNGt5aHIyaVpXWUdKUHFocXlmakJWT1oxMkpTQ3Fxb1FsYko2bHFsQmc5Mld0LTRKQlFoZDEtdG5OVkF6OGxpQmFuVnczWXY0SE9mMUd3YnhmanI2UFlkR2tFanN6cGFNSjdjQ0RITUYwMXkzSGI2cDFNZXpHcVlXQkhCUldhU09xYTFnTHBfdVc5ZGs4RmVEQUVaTWZzbEkzYUl6bE9vbHpQUWQ4WDFlWmtpVUlHMExiZE1oajNmV2FHeVdZRzBzMEM1WTk0OEpXWXFaYUsyaTZKMUI?oc=5",
+          "title": "Sonae Arauco está a investir mais de um milhão de euros no controlo de poeiras e ruído em Oliveira do Hospital - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlNqNU8zb3NnWFV4cVA0a24zNHpZc0pMVjJCWkpLTkRmUThja0VLeElBMzBaYWFXZTU3LXg1d21IMTktemNZdERFdTN1OE8yaGx3Tzk5VS1GMHlYbGlsYU9RWUFYZ2loT0VRVlRDd2dMTGM4R0FNMjA3YXdVMEdMTGVSSUhaTEYyV21BdkM3V1Zkdl9kSDdmZnZ0RkFlMmRGMTM0cXJLZmZQeXgwS0dJZDFCME8wMHNhcUlhQkMtYUlVMWN4NzRr0gHHAUFVX3lxTE8yU2o1TzNvc2dYVXhxUDRrbjM0ellzSkxWMkJaSktORGZROGNrRUt4SUEzMFphYVdlNTcteDV3bUgxOS16Y1l0REV1M3U4TzJobHdPOTlVLUYweVhsaWxhT1FZQVhnaWhPRVFWVEN3Z0xMYzhHQU0yMDdhd1UwR0xMZVJJSFpMRjJXbUF2QzdXVmR2X2RIN2ZmdnRGQWUyZEYxMzRxcktmZlB5eDBLR0lkMUIwTzAwc2FxSWFCQy1hSVUxY3g3NGs?oc=5",
+          "title": "Sonae Arauco atinge recorde de 86% de incorporação de madeira reciclada em Oliveira do Hospital - Rádio Boa - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVDh1ZUEtSGpIZk5lQXduMmwxN0NpYVlXTWhEZVYwM0VsMVRISmg2b0cxOUJlV0k1elBXNlpJX1J5eU1TWlhoLS0tQ1VSWi1uNENDbkVZSjduWXVsY21aWm9YdklsS2VCS1RNeXNSX2dJeWhkQWJRZ2RlbjlWWnVtTklUVnU5TW02ZzhRSG9LOEpSUWM2ODc4QVgtUE04NnFpSTdHaHhlRWk4QUdEa3QzeGRJc0U1S1VSUVVKNTFyZy1iTkE?oc=5",
+          "title": "Sonae Arauco atinge 86% de madeira reciclada nos painéis de aglomerado em Oliveira do Hospital - Jornal CONSTRUIR"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWZ6QVFabkU0VktsR1cyV20ydC1KOWpjNnV0em5yRUlBaDF6MnVqYm5oME5KYThZVXc3N3dmY0J0RG1RRW1wZGJVZDNCYnZISW84ZGltNVM0bTdUdWhOaVFMdWRMTDBlbWplQ3RhLXZvVjJXTU5sU0tyZjdpMGQwbkwyXy05NFgyTU4zRjNWdGQ5ejhDM09kd0wzbkkyTlRiN2xmVGFzMnNYNjlhMlB5a1ZvcHFaM0NfcWRr?oc=5",
+          "title": "Sonae Arauco investe 11 milhões de euros na unidade industrial de Oliveira do Hospital - Executive Digest"
+        }
+      ]
+    },
+    {
+      "title": "Arganil: begroting van 48,2 miljoen en afsluiting honderd jaar elektriciteit",
+      "category": "Regio",
+      "lead": "De gemeente Arganil, op ongeveer vijftien kilometer van Meda de Mouros, presenteert een begroting van 48,2 miljoen euro voor 2027 en sloot de viering van honderd jaar elektriciteit af met de staatssecretaris van Energie.",
+      "body": [
+        "Volgens Correio da Beira Serra voorziet de begroting van Arganil voor 2027 in 48,2 miljoen euro.",
+        "De staatssecretaris van Energie was in Arganil voor het slot van de herdenking van honderd jaar elektriciteit in de gemeente, waarbij ook over de toekomst van energie werd gedebatteerd.",
+        "Arganil kreeg bovendien voor het tiende jaar op rij de 'Bandeira Verde ECOXXI', een onderscheiding voor duurzaam gemeentebeleid."
+      ],
+      "context": "De Câmara Municipal is het gemeentebestuur. ECOXXI is een programma van de milieuorganisatie ABAE dat gemeenten beoordeelt op duurzaamheid.",
+      "slug": "arganil-begroting-van-48-2-miljoen-en-afsluiting-honderd-jaa",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSklHMldRMHFCNVpLUC11Tm5QbWJhbXZGdVhzNkJmQkZpMkc5dHMwNGpHUHFpU3NRWXd6bmtsZUZ3UU55UlJCcE42RmJhQjZoYnhFQlZSTFlrRGxlMVMxbjg0UFFLZnR0elpZN2ZrRThqR0tqdUN4NmdRZWVkVVIwRHZ6U0NVMnUxRnlvZjBZTGY3NHRW0gGaAUFVX3lxTE01S0Z2dnZhNVNpOTNwVFY3dlNuVHhpWXM2bDU4bWYzSkZXcTRtSEY2N0lrczFDandIVVRCZjJiVXlSZlQtNkxtUk5xMXlQamRmWTkzVGZKdDZsMHFTX0hsQ3FpZEY1UnZUV3IzbXVhblpma0M0Y2JhbVloYmtjaFZYcWhRcXFqMEJZSUpVMFZ2SkUycUNodGU1TEE?oc=5",
+          "title": "Orçamento de Arganil prevê 48,2 milhões de euros para 2027 - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQWlIYkZtdTdJbzhoY3FMZWhWdWtmcEl2YU1wem5YV3kwWk1wUG5mbDNMcFg0VXlfUWZDUXZPNGNnUS0wdGhsMTVHR2RPWGtZQXRGN2Y5djNVV2ZYcThqeWdYMDJ0NnFvQlB4UF9pZkVYYWJDaVlNeTUzd1o0SXJBMFZKNE52YllBbWt6NVNjeV9jUTBha1c4ZmdtRTFVZVh3bjhxYkhLY3VlVlpfSV9felcxNzjSAboBQVVfeXFMT2NvUWR3SFV1RE13a2daam03cklMTmxpYXgzdWt4NXNOT2FhUUdMd3VtMEV4aWphQUlMRnlXajA4RjFQUEJ0bms2NXNyeGFhZ2xKV1VTUmVaNFJLSEgtaF94bVFJaTZsS3JONDRYUE4xRkZHeUh3MTRvMzNDZzI3Ul9HRFh2VFkzeV9FdUxFVkR3ZGlVc21TSjItMmZ6c2E4WWFXMFpSZnpVZ3VQM1E0RnJYdXhXbjhyc0lR?oc=5",
+          "title": "Secretário de Estado da Energia em Arganil para assinalar 100 anos de eletricidade - Rádio Boa Nova - - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDhTTHNlcmc0V2I1NFY5dm5zOHhtNHFLaGNoSy15X0Vvc2o5SWk0ZjdRSFFqVENhNURFQXJPX1JzcWZ4RXNaWXRSV3pIZmo1YTUwX3ZIdGVGdHdEbmpRYXZNOEZ5bTUzQzJZbEp3YUZKdmI1N2lMYjBDT2xCTlVxOWxvS0UtM0g4bnFCT2hRaHB2REJCNFhYeUZJSWp5VzhNUzg2VVZhSnRyVjMwdzVOUk5n0gGyAUFVX3lxTE9sOFNMc2VyZzRXYjU0Vjl2bnM4eG00cUtoY2hLLXlfRW9zajlJaTRmN1FIUWpUQ2E1REVBck9fUnNxZnhFc1pZdFJXekhmajVhNTBfdkh0ZUZ0d0RualFhdk04RnltNTNDMllsSndhRkp2YjU3aUxiMENPbEJOVXE5bG9LRS0zSDhucUJPaFFocHZEQkI0WFh5RklJanlXOE1TODZVVmFKdHJWMzB3NU5STmc?oc=5",
+          "title": "Secretário de Estado da Energia em Arganil para assinalar 100 anos de eletricidade - CentroTV"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0tER1JPOFFNanQxQ244UTNXOEhJdXJZTEtFNW1fY1NwYlM3RkljZnhrUHVfN1l5eWg1STB4OWgzbUZOQ1RBcDVFTG05aWJNbTA2cTRaUW53TzQtSl9meGJocUZSQmZjbUJDanhxX1FoaDljMGRWQW9TQ29NUnJCeVBHYWc4eUhMN21pbll1WUt3bEtYWXlOWWhhaHY1cVFkQUVF?oc=5",
+          "title": "Arganil celebra 100 anos de eletricidade e debate o futuro da energia - Diário do Distrito"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1NrYk84STRtSk9YcFlEdnVzRG1VTFl0d3A2d1MtTDU0RUdSOGh4dnVrWk9vNGhxTmlfd3BaejllR2dFb0lZd0tmZjBZa1lRTXl0SzNTREQ4QlRRSDlOUzN0T2RDblRLR0U3elhlQnc3QVR3NUIxamZ6V3YwUHF5QkxqTDdYSTM3RjFERnFOQS05MzJpbUpNRXl1TkZXNXA3OVU5MlBWZE5lN2lPRG8tMnZZT0h6ZmNScHlwcmI4QkZ4TVpuSzdkVzJ0b0tsYTZPdlFsaEVuM3FFT1dFam5YZGhyS05adVdDUGdvUHNWQkotVWV2d1hVLTlFUmFWMWx40gGGAkFVX3lxTE5WVDJFMkxRcVRXSGdVemVHdDY4eDVia212VlZGX2RCdUQ2cjFDVDVBeDRUWmYwU1VfN2pQejZsTVRTektJQ2RZLVpXM2cwTjBteklwVVN6cDhLMEhDVm5TemQyTmIzLUZLdE5GbnloWFFrd3BhQ3ZKVWdSRUxkV0k4VTF0M0FHa2pXLWxHOEk4ak14TjRQQUFFeTRQR093V2YzZV9tckgyMGtNc3pvc1FmaGhwbVN4R0NmMC1xVC0yZFc4RFJzMEVzNUlGT1ZIcm51eU1ZekExSUpHc1lhalJ4ajRhbHl4aFAyWElxTW1JX1MwRjN3VUl5VjRzc1ZRTHBZSWgwQ1E?oc=5",
+          "title": "Secretário de Estado da Energia participa em Arganil no encerramento das comemorações dos 100 anos da chegada da electricidade ao concelho - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHlJUTMwcVdoc2pwNlQzX0tMd3JvUkt0RjJ5MWtDYTFHT05CZHVObVBkVGx0Qmt2akpBLWtIUEZNQ0VpUkswdUx2ajJGaUxQWTAwbldrMDM0SklfbWQ0MGMxRUVsSlltMC1VUjBqemRVUVMyS0dnNGVkZUdWZXV4OXhkUmNsZDQ?oc=5",
+          "title": "Arganil conquista bandeira verde pelo décimo ano - Diário do Distrito"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXNabVk0T0I3X2ZpRTVub3R3MW9UWEZwNXlVeU5tamlCcUliWm1VQWxXWklzZVJYVkIwcXRTaHNkWjZ0S0tURGl6Ny0yZVhIQnpQTFB5WjhNb0VOMVg0UWpEbVFCYS15WUVBTnZKZjM2clJvWURhYTM2ZU1QOTFFSFMzWTZLNEJ0ckEtMzhkRTdGV0Z5VzZmeVRlcm50bzdMMHo4amJiYUFQN0tDZV96aG1XYVJwUQ?oc=5",
+          "title": "Arganil conquista Bandeira Verde ECOXXI pelo décimo ano consecutivo - SAPO"
+        }
+      ]
+    },
+    {
+      "title": "Brandweer en bosbeheer: nieuwe voertuigen, training en digitale 'tweeling' tegen bosbranden",
+      "category": "Klimaat & Natuur",
+      "lead": "In Coimbra is een digitaal model gepresenteerd dat het gedrag van bosbranden kan simuleren. Het ICNF levert nieuwe voertuigen aan bosbrandploegen en ook de brandweer in de omgeving breidt uit.",
+      "body": [
+        "Het project ForestSphere, gepresenteerd in Coimbra, heeft een 'digitale tweeling' ontwikkeld waarmee het verloop van een brand kan worden gesimuleerd en voorspeld, als hulpmiddel bij beslissingen tijdens de bestrijding. Het werd tussen december 2025 en augustus ontwikkeld door een consortium en gefinancierd door het ministerie van Bestuurlijke Modernisering.",
+        "Het natuur- en bosinstituut ICNF heeft vijftien voertuigen overgedragen aan teams van sapadores florestais (bosbrandpreventieploegen).",
+        "Dichter bij huis: de vrijwillige brandweer van Arganil vierde haar verjaardag met de inzegening van een nieuw voertuig, en negen brandweerlieden uit Oliveira do Hospital volgden een training voor redding in wildwater en bij overstromingen."
+      ],
+      "context": "Sapadores florestais zijn professionele ploegen die het hele jaar bos onderhouden, brandgangen aanleggen en bij beginnende branden ingrijpen. De Serra do Açor en omgeving werden in 2017 en later zwaar getroffen door bosbranden.",
+      "slug": "brandweer-en-bosbeheer-nieuwe-voertuigen-training-en-digital",
+      "sources": [
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/02/projecto-em-coimbra-cria-gemeo-digital-para-apoio-a-decisao-no-combate-a-fogos/",
+          "title": "Projecto em Coimbra cria gémeo digital para apoio à decisão no combate a fogos"
+        },
+        {
+          "name": "Google Nieuws Coimbra",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2dzU0RrYmg3a3B3SXBDV2hWQkkwSHVMc1VNRUJycXpJMVJZalpvbEV0VS1xZDRMT3Bsa2ItYTlsTkJXSVZSZlVtWUg4cXhKWUJBbnZsVGpPS3lEYk9IS052OG52X1lGal95UDZybkFTcm5ZMkRfOUo4SldHdWFDRkIxQnhLbFV2ZjRCVzZ5NVJNTi1fTkNB?oc=5",
+          "title": "ICNF entrega 15 viaturas a equipas de sapadores florestais - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclZhSXdXYWpyd1JQTHBYWkRtdGR1b0paN2w3ZE54ZFlYTlJHY3lxbzhLdW9YQl9PT2hGNjJHYkdHMG5JSjRDTmc0MnlTbF8yQzJVZFBnMHl3LWxRT0pzdVI4d0RLV2JyT0dza0Y3TFR4MExsRjc1TlB2OWZtUmoydEFuLTFUMmliREVscVIySzZTd2xBcmpCZEFvQXNnWXdhd3Zzd1VB?oc=5",
+          "title": "Bombeiros de Arganil assinalam aniversário com bênção de nova viatura - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSnRaakFKaDk1ZjFsc25pX3dUY2V5eFlOSXlIMHZjVDRUeEpRT2lCcDBkZUhJSXJUVmZiRnlkWFB0dTJwVVU1NE5lOFZXMjd3dF9fQUZkd01fc1R0akJteU02UWVNN29aS1p4NzlxTjR0REprSW5xMXlGUnlQMkRNVWlZVUwzM2dkVmVPWGRrVVpKaEs3RVhjTXhFb3JDbjgycng0akc2UGpPTHR5R3NJUGNmWWlscU1aMUo4d2ZJbFB5TmZac2ZtajhSYk7SAdIBQVVfeXFMT1FZSkZFeUFLSmpwbFpOYUVFbDM4ZldQN3p2S0h3ZkNqMU9DWFZMVm9mVC0zWHJpSEVsaHhibjFvS0tKdkdJYTFWeUlDelptSDRVd04zS3Q1ZklDblZkZkhUYlIxMWFvcGphRkVKdXBjRWRXUXNVM3VPOEdPLWduYjlEVkZMU1ZvUGw4M0NxOVl0RHJDbzh2V2VDN0hrczVUcWNkVlRMbWstbzljSXQ1ZlB6U21QeUdoNUQ5bEVkY2FzX0ctYm8zbVM3VS1Mczk0dmFR?oc=5",
+          "title": "Nove bombeiros de Oliveira do Hospital receberam formação para resgate em águas bravas e inundações - Correio da Beira Serra"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "o Orçamento do Estado",
+      "nl": "de rijksbegroting",
+      "example": "O Presidente decide sobre o Orçamento do Estado quando receber o decreto."
+    },
+    {
+      "pt": "a idade da reforma",
+      "nl": "de pensioenleeftijd",
+      "example": "O Chega quer baixar a idade da reforma para 65 anos."
+    },
+    {
+      "pt": "a vacina contra a gripe",
+      "nl": "het griepvaccin",
+      "example": "As farmácias vão receber stock de vacinas contra a gripe."
+    },
+    {
+      "pt": "as lamas",
+      "nl": "het slib",
+      "example": "Portugal está sem forma de tratar as lamas das ETAR."
+    },
+    {
+      "pt": "os sapadores florestais",
+      "nl": "de bosbrandpreventieploegen",
+      "example": "O ICNF entrega 15 viaturas a equipas de sapadores florestais."
+    },
+    {
+      "pt": "a viatura",
+      "nl": "het (dienst)voertuig",
+      "example": "Os bombeiros de Arganil benzeram uma nova viatura."
+    }
+  ]
+}
