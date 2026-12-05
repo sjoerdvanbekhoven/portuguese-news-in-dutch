@@ -1,0 +1,327 @@
+{
+  "id": "2026-12-05-0626",
+  "generatedAt": "2026-12-05T06:26:42.119Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 252,
+  "intro": "De begroting voor 2027 blijft de politiek beheersen: de parlementsvoorzitter weigert nieuwe voorstellen voor btw-nul op een voedselpakket in behandeling te nemen, en president Seguro houdt in het midden of hij de begroting door het Constitutioneel Hof laat toetsen. Verder stijgen de brandstofprijzen maandag ondanks extra belastingkorting, en krijgt de slibaffaire een vervolg met een audit en onthullingen over boeren. In de buurt: de spoedpost van Arganil zat een dag zonder arts en een dorp bij Oliveira do Hospital zit al ruim een week zonder telefoon en internet.",
+  "articles": [
+    {
+      "title": "Begroting 2027: parlementsvoorzitter houdt btw-nulvoorstellen van Chega en BE tegen",
+      "category": "Politiek",
+      "lead": "Parlementsvoorzitter Aguiar-Branco heeft wetsvoorstellen van Chega en Bloco de Esquerda over btw-nul op het voedselpakket niet toegelaten. President Seguro laat nog altijd niet los of hij de begroting preventief laat toetsen.",
+      "body": [
+        "José Pedro Aguiar-Branco, voorzitter van het parlement (Assembleia da República), heeft geweigerd de wetsvoorstellen van Chega en Bloco de Esquerda (BE) over btw-nul (IVA zero) op een basispakket levensmiddelen (cabaz alimentar) toe te laten tot behandeling. Daarmee wordt een nieuwe route om het btw-nul-idee buiten de begroting om door te drukken voorlopig afgesloten.",
+        "In een commentaar in Observador wordt de begroting omschreven als een begroting waarin de staat meer dan ooit int, en die door PS en Chega is herschreven met drie maanden btw-nul, betaald met duurdere huren. Belastingexpert Paula Franco stelt dat het verlaagde IRS-tarief van 10 procent op huurinkomsten in 2027 afloopt. Op de markt van Coimbra zijn handelaren verdeeld over het nut van btw-nul.",
+        "De onafhankelijke begrotingsdienst van het parlement (UTAO) verwacht pas in juni 2027 een eindrapport te kunnen leveren over de financiële gevolgen van alle wijzigingen die in de begroting zijn aangebracht.",
+        "President António José Seguro sloot vrijdag zijn ‘Presidência Aberta’ over sociale samenhang af. Hij handhaaft het ‘taboe’ over een mogelijk verzoek om preventieve toetsing van de begroting: ‘Hoe sneller die aankomt, hoe sneller ik hem kan beoordelen.’ Hij vroeg de regering om ‘samenwerking’, sprak van ‘sociale ontrafeling’ die hij in het land had gezien en kondigde voor volgend jaar een Presidência Aberta over het creëren van welvaart aan. Premier Montenegro noemde alles wat over hun gesprekken wordt gezegd ‘speculatie’; Seguro spreekt van een ‘perfecte relatie’.",
+        "Seguro’s rondreis kreeg een vervelend randje toen bleek dat spoorbedrijf CP een trein had laten uitvallen om zijn reis in de Alentejo vlekkeloos te laten verlopen. Seguro zegt verrast te zijn en ‘niets bijzonders’ te hebben gevraagd."
+      ],
+      "context": "De Portugese president kan een wet vóór ondertekening laten toetsen door het Constitutioneel Hof (fiscalização preventiva). Seguro (oud-PS-leider) is sinds begin 2026 president; Luís Montenegro (PSD) leidt een minderheidsregering die voor de begroting afhankelijk is van PS of Chega. Btw-nul op basisvoedsel werd al in de vorige editie besproken.",
+      "slug": "begroting-2027-parlementsvoorzitter-houdt-btw-nulvoorstellen",
+      "sources": [
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNTmR6aWR0LU40SDd5azlYUUhycjU3UUYwUzVvOWIyRDdDOE9mR2NQNnEydWVSb0lHNGFnSHFRSktYcC1nR3FQbTZMcU4xU2JxTURRdWRGTnNLMXNqZDBWTDd3RUh0aTJocDZTQXh0d094d2o2REtTck5oYmlLa0dhMjNQYWJpUTJPRFp4X2JfVkpZSkhpWU1reU5ySHB2Rjl5MjJLcnV6UTdoMHljMzFUdVJpNTdOZVJKUHVoWjdhNkUwMThfU0V2U0ZYa2FjTGR6d2Q3NUFjcDVORFdDUElvQ25fYndVcmtsSC1FS2RHcEFsdGxqb2pqZ3JCWXozSWhueGVrLWs4d2k4R0tPZVd2eXZhb0pEZlVienc?oc=5",
+          "title": "Aguiar-Branco rejeita admissão dos projetos do Chega e BE sobre IVA zero no cabaz alimentar - CNN Portugal"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/opiniao/iva-zero-em-marco-renda-cara-em-abril/",
+          "title": "IVA zero em março, renda cara em abril"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/economia/3094899/paula-franco-diz-que-irs-de-10-sobre-rendas-acaba-em-2027#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Paula Franco diz que IRS de 10% sobre rendas acaba em 2027"
+        },
+        {
+          "name": "Google Nieuws Coimbra",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWlR5VmpTUWJNRWI0bFF2MjNHYkZ5WDZKemVhZkI2MmZiWWFMN3pzbXVDWXh4TVB6NTAyenRoWmJROU5Pcm9Ed2hXOWdmbUNTdlFycHh0eEJQWFhEbHdLb2JGVTBvdDZTY2tiWE1zRVRLbFpjNU4tWERvbDdiQzhpcHI0alZ2V2tlM3pLWGJjei1rdnRja1NiX1BGNlJUdmtOMGZWMHJMb0gzYVhGS2dTNGF5NUhqaXU5cHfSAb8BQVVfeXFMT3J4aGczRFdITGVoWk1PLWJUSklVbXZWeDZnNnJLQ2dzVlNkZUtuUUI5dWJwZVc5OW1tS2NZYnpJdkJvYVplbjFJdkhvaHBmNFU2dHEteVpDZ1I4eWgxVEtKMklDRFNBVEtHZFdUdkx5MUpuMjlMSkpxbXpXS1JHT24tNFIxNmUzNVVaMFU4bkhyX2IxMUR1Y3BmYjJaeG82enQya2kxNFZOX3VBdEpTYmEwNGpjVnhpbTVQcVFXYTg?oc=5",
+          "title": "IVA zero: sim ou não? No mercado de Coimbra os comerciantes dividem-se - Renascença"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/04/oe2027-utao-preve-so-ter-em-junho-avaliacao-de-impacto-de-todas-as-propostas-de-alteracao/",
+          "title": "OE2027. UTAO prevê só ter em junho avaliação de impacto de todas as alterações"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/04/politica/noticia/presidencia-aberta-termina-seguro-pedir-colaboracao-governo-2197271",
+          "title": "Presidência Aberta termina com Seguro a pedir “a colaboração” do Governo"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/04/seguro-anuncia-presidencia-aberta-dedicada-a-criacao-de-riqueza-no-proximo-ano/",
+          "title": "Seguro anuncia Presidência Aberta dedicada à criação de riqueza no próximo ano"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeHJqcFhoTHFTR0x0cUJWSi1DVnB2UlIwTHgtYUtmZV8ycjF5ZURMLTR2U1ZETzNwa0F6U25JeFRMVGd0VU9Gb3V4cF9LMDZRdFVvc2E5dDlLWmh1Mkg1NzVaN01kZDJoVEtFQmFnUjZNLUxXOFM3ODg5NzBOVnZMdmRxR09uRU1Ob3l2LUtwLTE2QVpFQm9NblJQZTY3NnZONm5BTmRjenZRYVUzVXhHSFdrZTlGSTduTi1qanpDZ3hZcXUxaVE4UzNKRGFNN2o5eXdlMi1zRDhnRkhQTVh1dg?oc=5",
+          "title": "Presidência Aberta. Seguro diz ter testemunhado no terreno \"deslaço social\" e pede convergência política - RTP"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkRveXFGSURSajdhSEdHUzY2ZXFnTjlwb21DTzRzeG8tS3I1VTdnT0twV3hKMkRkMEkzb3JFTnhfRGY0eDhyT1hlalVFa0dKRGdOSXRxYmFoc1VIQUJ2T1FMYmF6Z1lfRGx5UU5vQVhiV3ZCM1hJMnFDdkl6ZnFPRHFDX0t1ZWM5eWt3b2RHWFdxSk5ubTMxTEhwb0h6N3F5bzRrQm9tTDVkWFdOWjVHWmNiVS1Yb1M1M0otaGk5TjUwNXlDRkdr?oc=5",
+          "title": "Montenegro diz que tudo o que se disser sobre reuniões com PR “é apenas especulação” - RTP"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxObzl6aThJRFlIZlRZNjZPU29OWVpwalNpN1pvTlVqbGpzSzNjemwtU1pxYlZ5ZTF0aC1tMUZkcUZSbXRDVHhJZVNsRXlHcEZ2c2U4b2RuWTJfQTgwOW9QMlJBTC1uby1iYXQyZWNLem9GbVNuM2pCU3RWWFVqRTZ3UzhOUV9scEtpdEZvdUZWN0dmVkdRX1FHVDNWZExrRzlwMF9WVEhWX1lnUHRnbmRRU21ReHhlWXRNcnUySU9TNWFvckJ5TUJxNjlVSHVHalg2N0h3XzVNbkRFaUw5eFJLRUFtMmVBMHZTa0x4SVJvUm82enZtd19RTUtUUElIZHBtSVZXUUk2MXhzSUY2Z29GeE5pS3V4azA?oc=5",
+          "title": "Seguro garante que tem \"perfeita relação\" com primeiro-ministro e não revela conversas - CNN Portugal"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2NzWGxoZy0wcFNwTWp3OFB5bHp2YjE2NXoxRXM0OW5rbnZXM3FRTnI0YlhRbkE1NUNKczc3RWdYcXZvZWZQS2JsckNyd0ZOR25XcXVQSlU5cU1MTWpYR1dvZnlSOTFhNU56LVBlWURhVkFGZzdiVUJDQ1FsYWhhS0VBNEpodk5qVG1PM3U3RGVIRHUzMjQzWURHSkk3OHBBc2UtQkZNemhiNkNBcElLTVB3cU5sV3lN?oc=5",
+          "title": "“Fui surpreendido”: Presidente garante que não pediu “nada de especial” à CP - Público"
+        }
+      ]
+    },
+    {
+      "title": "Slibaffaire: regering laat rioolslib auditen, boerenorganisatie CAP zou van giftig slib geweten hebben",
+      "category": "Landbouw",
+      "lead": "Na het vertrek van de verantwoordelijke voor afval bij milieuagentschap APA laat de regering een audit doen naar zuiveringsslib. Minister van Milieu wil een aparte inspectiedienst voor het milieu.",
+      "body": [
+        "Nieuwe ontwikkeling in de slibcrisis uit de vorige editie: de regering heeft opdracht gegeven tot een audit naar slib uit rioolwaterzuiveringsinstallaties (lamas de ETAR) dat als meststof op landbouwgrond terechtkwam.",
+        "De minister van Milieu wil ‘een ASAE voor het milieu’: een nieuwe autoriteit die toezicht houdt op de afvalsector. Zij zegt dat het vertrek van de hoogste verantwoordelijke voor afval bij de APA de weg vrijmaakt voor een ‘nieuwe koers’.",
+        "Volgens berichtgeving wist de grote boerenorganisatie CAP dat giftig slib als meststof aan boeren werd aangeboden, en kregen sommige boeren zelfs betaald om het af te nemen."
+      ],
+      "context": "APA (Agência Portuguesa do Ambiente) is het nationale milieuagentschap. ASAE is de Portugese voedsel- en warenautoriteit. CAP (Confederação dos Agricultores de Portugal) is de grootste landbouworganisatie. Voor wie zelf grond beheert of compost/mest aankoopt, is de herkomst van organisch materiaal dus een punt van aandacht.",
+      "slug": "slibaffaire-regering-laat-rioolslib-auditen-boerenorganisati",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSTZRQUEwMUpoa3o3aXpzMlZwblpsOXhWU0FqaEpkdlhrcjh6bXZ1bklWSHVzY2RGeHBHNFlWeW9IZGc1OVhpR3AzemNjTmRZamxKVUE1Qmx2MFlEZ0YwLVNkVXFpRlZfQU1ndjlTUkZRekpHdy1mSUc1NnVnT1FQZWpCcnVPSUdfMjh0bUdfSExpUzdXZWd6S1ZwMGhadjh4Z3QtcmdMU1B5OGlsWURwU3hnSFhfcmU0RE92WXJNZnVybThrcVpNdDl4VmFjMTlBX01XeWlOM0pXYzhOMU1SMHhmcWI2RFNFR3ZKV3BWTHZWcU5rSURn?oc=5",
+          "title": "Ministra quer “uma ASAE para o Ambiente” e diz que saída de responsável máxima abre caminho a “novo rumo” nos resíduos - Expresso"
+        }
+      ]
+    },
+    {
+      "title": "Brandstof maandag duurder ondanks extra belastingkorting",
+      "category": "Economie",
+      "lead": "De regering verhoogt de korting op de brandstofaccijns (ISP), maar diesel en benzine worden vanaf maandag toch duurder.",
+      "body": [
+        "Via een besluit in het staatsblad (Diário da República) verhoogt de regering de korting op de brandstofbelasting ISP met 0,43 cent per liter diesel en 0,66 cent per liter benzine. Dat gebeurt omdat volgende week een prijsstijging wordt verwacht.",
+        "Volgens RTP stijgt diesel (gasóleo) maandag met ongeveer 0,5 cent en benzine met ongeveer 3,5 cent per liter. CNN Portugal meldt dat de stijging iets hoger uitvalt dan eerder verwacht."
+      ],
+      "context": "ISP (Imposto sobre os Produtos Petrolíferos) is de accijns op brandstof. Brandstofprijzen in Portugal veranderen op maandag; de autoclub ACP publiceert wekelijks een prognose.",
+      "slug": "brandstof-maandag-duurder-ondanks-extra-belastingkorting",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/04/governo-aumenta-desconto-sobre-isp-do-gasoleo-e-gasolina-com-perspetiva-de-subida-dos-precos/",
+          "title": "Governo aumenta desconto sobre ISP do gasóleo e gasolina com perspetiva de subida dos preços"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVHVyX3FJSmFkcktpVGVUMmRsLXhNWUF0SEgtZkNZb1dQLTNwa2cybnNYR1VTUjZld3ZvTWRpTnRCd1FWZXJCRXhhWDVISFpKeTN0VGNjMWpZSUdCVjhsTTlGVEV6S0txdWFzaGtkT3JGcHZ4NFQ5ZzdfV0M5eDR1bjEwZjdmMUtCb0pvdlR5elZxY3RrbU5TdUs2T2g3NUh6dHpsbFJ1TkJOd1F2X2NCc1JJWmVRLVNuYnMwbTdpWHpic1c5bC1tQkRXTTNlNWF1U1RVVnZPb0RIQnRFZzhJTmpmSUt3TW12bU9QTUxMWHFJbnFuQld4UEtRRFJhaXd0Z0E?oc=5",
+          "title": "Afinal, preço dos combustíveis ainda vai subir um pouco mais do que se esperava - CNN Portugal"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSTZRQUEwMUpoa3o3aXpzMlZwblpsOXhWU0FqaEpkdlhrcjh6bXZ1bklWSHVzY2RGeHBHNFlWeW9IZGc1OVhpR3AzemNjTmRZamxKVUE1Qmx2MFlEZ0YwLVNkVXFpRlZfQU1ndjlTUkZRekpHdy1mSUc1NnVnT1FQZWpCcnVPSUdfMjh0bUdfSExpUzdXZWd6S1ZwMGhadjh4Z3QtcmdMU1B5OGlsWURwU3hnSFhfcmU0RE92WXJNZnVybThrcVpNdDl4VmFjMTlBX01XeWlOM0pXYzhOMU1SMHhmcWI2RFNFR3ZKV3BWTHZWcU5rSURn?oc=5",
+          "title": "Ministra quer “uma ASAE para o Ambiente” e diz que saída de responsável máxima abre caminho a “novo rumo” nos resíduos - Expresso"
+        }
+      ]
+    },
+    {
+      "title": "Ambtenaren krijgen 2,3 procent erbij, vakbond dreigt met meer stakingen",
+      "category": "Economie",
+      "lead": "De regering weigert verdere loonsverhoging voor ambtenaren: in 2027 stijgen de salarissen met 2,3 procent.",
+      "body": [
+        "Na overleg met de vakbonden houdt de regering vast aan een loonsverhoging van 2,3 procent voor de publieke sector (função pública) in 2027.",
+        "De vakbondsfederatie Frente Comum kondigt ‘meer stakingen’ aan en spreekt van ‘intensivering van de strijd’. Een andere federatie (Sindical) tekent wel een aanvulling op het akkoord; Fesap wil toezeggingen over versnelde carrièrestappen."
+      ],
+      "context": "Stakingen in de publieke sector raken vaak scholen, gezondheidscentra en gemeentelijke diensten, ook in het binnenland.",
+      "slug": "ambtenaren-krijgen-2-3-procent-erbij-vakbond-dreigt-met-meer",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHhRaHJiTV9BMUNZcWFjYkN4N0MyOXFuRUxXZV9qZzBxZF92STBIdkZtYzY4bHFnS0tMWm5UZXN3X2VhQmVqMWJXZWxjUnZYeThBbVd5dG5Zc3hrTmt4U2dBdFZUY0dOeG42bU4tRElDcDkwb2l6b1JJbjNKQjBpak1RV1Z3dVJjQUxHWFdpTWNWQ2pKVjB0YjZWQi1rWW9VZE1YMGtyOUlJeUxv?oc=5",
+          "title": "Governo recusa novos aumentos na Função Pública. Atualização salarial será de 2,3% em 2027 - Diário de Notícias"
+        }
+      ]
+    },
+    {
+      "title": "Een op de vijf gemeentelijke huurwoningen heeft onderhoud nodig",
+      "category": "Samenleving",
+      "lead": "De Nationale Ombudsman telt ruim 18.500 gemeentelijke woningen die opgeknapt moeten worden, waarvan de meeste bewoond zijn.",
+      "body": [
+        "Uit een inventarisatie van de Ombudsman (Provedoria de Justiça) blijkt dat 18.549 gemeentelijke woningen (fogos) onderhoud nodig hebben, 21,5 procent van het door gemeenten opgegeven bestand. Daarvan zijn er 14.449 bewoond en 2.266 leeg.",
+        "Het rapport noemt lekkages, schimmel en kapotte liften en doet 19 aanbevelingen aan de regering, de gemeenten en het woninginstituut IHRU, waaronder het inzetten van noodmaatregelen.",
+        "Huisvesting blijft het thema van het jaar: ‘Habitação’ werd door uitgeverij Porto Editora verkozen tot Woord van het Jaar 2026."
+      ],
+      "context": "IHRU (Instituto da Habitação e da Reabilitação Urbana) is het nationale instituut voor volkshuisvesting.",
+      "slug": "een-op-de-vijf-gemeentelijke-huurwoningen-heeft-onderhoud-no",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/12/05/provedoria-de-justica-pede-ao-governo-concretizacao-de-fundo-de-emergencia-e-bolsa-de-alojamento-temporario/",
+          "title": "Habitação. Provedoria pede uso de medidas de emergência"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/04/um-em-cada-cinco-fogos-de-habitacao-municipal-precisam-de-obras/",
+          "title": "Um em cada cinco fogos de habitação municipal precisa de obras"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/e-a-palavra-do-ano-e-2/",
+          "title": "E a palavra do ano é…"
+        }
+      ]
+    },
+    {
+      "title": "Griepvaccinatie: 2,27 miljoen ingeënt, oudste ouderen blijven achter",
+      "category": "Samenleving",
+      "lead": "Ruim 2,2 miljoen mensen zijn tegen griep gevaccineerd, maar een deel van de 85-plussers heeft nog geen griep- of covidprik gehad. Apotheken krijgen na twee maanden wachten eindelijk voorraad.",
+      "body": [
+        "Volgens de cijfers zijn 2,27 miljoen mensen gevaccineerd tegen griep. Bij ouderen blijft de dekking achter: er zijn 85-plussers die nog geen griep- of covidvaccin hebben gekregen, al is volgens de ‘vacinómetro’ meer dan 70 procent van die groep wel tegen griep ingeënt.",
+        "Apotheken krijgen na twee maanden wachten voorraad griepvaccins. Bepaalde groepen kunnen zich gratis laten vaccineren, bij het gezondheidscentrum of de apotheek."
+      ],
+      "context": "Gratis vaccinatie loopt via de nationale gezondheidsdienst SNS; informatie via het gezondheidscentrum (centro de saúde) of de lijn SNS 24 (808 24 24 24).",
+      "slug": "griepvaccinatie-2-27-miljoen-ingeent-oudste-ouderen-blijven-",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSXZYQ2dhUldGczNvYlNScm1BZDVNWWpOdlE5TlFHaGpyUG4tN0g3Nk5PLUJ4TktxcFZPQnBtNWc5Rk55Q3c4b1o4M3VrcDh1ODVydUhMejNjXzVsN3NFM1dRYVJnY1lyS05JdTVDTC1xbndqNFU4SXhmVnY5SWttbVJsb0xYNE5NMFNnMlBSMFJmYjFCd1JRTjdZTFMzcDhMREYyVkI0S2d6MUZoTG1xRV9VOUlKbjZLMWowSE1XUWFHR3lLdUk5OHhpRTI?oc=5",
+          "title": "Há idosos com mais de 85 anos que ainda não foram vacinados contra a gripe nem covid - SAPO"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWlxaXJqd1o4RlVwX2F1SzNSM3FMVFdOZHZ4NjJzNi0zVUZ4ZWpqY29lQy1RelYwTXhQbEw0Y1Y1NlZyM2FYMlB0R3JOTGZxMVRsZG5vdHJaUTNMN2MwUXlfUk52QWZoVmlac2tQb21fa210X0JSRWVVeU92U1VqcjUxR3ZGajIzSzV2RVhhalhzRG5BU1JDOEN6VHBlYXpVOTI4dGJ4LW5QTGtuOVowNHNKWGFobmJwZW5v?oc=5",
+          "title": "Vacinação contra a gripe: 2,27 milhões imunizados, mas idosos ficam aquém - SAPO"
+        }
+      ]
+    },
+    {
+      "title": "Spoedpost Arganil dag zonder arts, Pinheirinho al ruim een week zonder telefoon en internet",
+      "category": "Regio",
+      "lead": "Twee berichten over basisvoorzieningen vlak bij Meda de Mouros: de spoedpost in Arganil had een dag geen arts en een dorp in Oliveira do Hospital is sinds 27 november afgesloten.",
+      "body": [
+        "De basisspoedpost (Serviço de Urgência Básica, SUB) van Arganil, op zo’n twintig minuten rijden van Meda de Mouros, zat een dag zonder arts. Het regionale zorgbedrijf ULS de Coimbra zegt het probleem ‘zo snel mogelijk’ op te lossen.",
+        "In Pinheirinho, in de gemeente Oliveira do Hospital, zit de bevolking sinds 27 november zonder telecommunicatie, meldt de Diário de Coimbra.",
+        "Op de IC6 bij Arganil sloeg donderdag een bestelbus over de kop. Oliveira do Hospital herhaalde deze week de oproep om de IC6 af te maken."
+      ],
+      "context": "De ULS de Coimbra (Unidade Local de Saúde) beheert ziekenhuizen en gezondheidscentra in de regio, ook die van Arganil en Tábua. De IC6 is de hoofdweg tussen Coimbra en het binnenland langs Tábua en Oliveira do Hospital.",
+      "slug": "spoedpost-arganil-dag-zonder-arts-pinheirinho-al-ruim-een-we",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZVZIam84Mmt6SmFUMmtGQXZGTUFPTXdObjYwM2NUTmNheVkxOTg2NWt2V09TTlAxN25mMzRFbmZoU0tKV21xZlB4MWxIYmcxSXBzMXl6Tks1MGtnd3BqVlE0d1hyUWlaVU43a1pDdG9NNkdMeTZ0TU9wY09qaC04eVRNVTgzeUdwQ19SMW4xbmFXZEVpVjdDRTFZRUo0Qm5lZkpERTNZLXJVSVJYTnNSRE1uN3NuQ1k5bFJsQTJSZUtKVkRHM3NiRHBRVGFyc0ViaVBEdjRwb1h2V2JLMXFqRXMtWDdPaWlpMEtody1mWk0zUQ?oc=5",
+          "title": "Serviço de Urgência Básica de Arganil sem médico durante um dia. ULS de Coimbra garante resolver “com a maior brevidade possível” - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObDREelN0Snl3eW5JLVhObFdSSElWZ2g2cktVeXc0OGhFVElxeFNlRWxwOEkwa1U4ekdwQjBFMS11ZWNCYVBGb2ZKeDRMU0VtbFFERlF6TGxMYjVDQTlISFNJdkpJYXVWZWtWWWtNWFZRRS03dTZ3OVg4NjBCY1A1dkgyTGdoNnlGUmNYU09PeUZaQ094RUcySV85MnAtWG1CYnFjdUxsSWRmUXREN0U4dFBjZGQ1RnJvdUlLaUJ2Z0VuU0tMeFEyQTVoaWh2XzA5MjhVd3p6bw?oc=5",
+          "title": "População do Pinheirinho, concelho de Oliveira do Hospital, sem telecomunicações desde 27 de novembro - Diário de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JWkxvUGtzV1l4QUJfakVCLVpoeFB4bHhMTDhxdVpaMERBYzNFaDVJX0FfQ3RZWjRmUEFYTlZnbGFnQldIOG5DZFZYcGdmVHNOSFoxX2hOM1FONnlmSlY3ZWFhQWdRdFpXQU1XQkRFeGhzRWR4SkE?oc=5",
+          "title": "Carrinha capota no IC6 em Arganil - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUpKaWcwbndpOWJtSDQza2Q4WnFjWXRxa1NwdTBjRGRaVS1nX21GeTBpelhOZ0NpcFNSckI5d3ExcnZON3BjbVdFbWVyUDZPSmpYNlh0M0daX0N1c09nd2VTeWVoNDlCZGxoUjNfNnAtZlJoUXRpRlhKaGNaUWZGdFp3em1VdnlKem9FOW5YalJybnRZbmJEN3FEVDNMVF9SNmFVblRjQ1hSWnJXWFF6NnkyVQ?oc=5",
+          "title": "Acessibilidades em destaque: Oliveira do Hospital pede conclusão do IC6 - O Jogo"
+        }
+      ]
+    },
+    {
+      "title": "Kort uit de buurt: Sonae Arauco investeert, Góis krijgt brandgeld, Kerst en kaasfeest",
+      "category": "Regio",
+      "lead": "Investering in de spaanplaatfabriek in Oliveira do Hospital, geld voor brandschade in Góis, de begroting van Arganil en de kerstprogramma’s.",
+      "body": [
+        "Houtverwerker Sonae Arauco investeert 11 miljoen euro in zijn fabriek in Oliveira do Hospital om meer gerecycled hout te verwerken; het aandeel gerecycled hout bereikte een record van 86 procent. Ruim een miljoen euro daarvan gaat naar het beperken van stof en geluid.",
+        "De gemeente Góis (ongeveer 35 km verderop, voorbij Arganil) krijgt ruim 575.000 euro om openbare infrastructuur te herstellen die bij de bosbranden van 2025 is beschadigd. Arganil begroot 48,2 miljoen euro voor 2027.",
+        "Oliveira do Hospital heeft op 4 december de kerstverlichting ontstoken, met tot januari concerten (onder meer UHF), een kerstmarkt, een parade en tien concerten in historische kerken. Arganil wordt vier dagen een kleine kerstdorp. De Festa do Queijo Serra da Estrela keert op 13 en 14 maart 2027 terug in Oliveira do Hospital."
+      ],
+      "context": "",
+      "slug": "kort-uit-de-buurt-sonae-arauco-investeert-gois-krijgt-brandg",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkFvTjMwR2c0U2hseHNhSTRtQVFnZmpSdDBVb0k1RXNncGNQQm5HaEdmZE5NaFUyYnhuWWNwTVNPUW02cVhxWi05Q1ZiQjlKM1lnVjFEM3JhWnhYRWZpejZYbWYzOGI5bDdsZjRablRxOVJ5X01ROWoxWVhYUFhxUVkzckY5TmRSYXkxd0pYaHBIN2ZBdHlBdzRDYzE0ZDNNb0R3dW5RcTdSaWVXUTlaVk1WT3pleGdMd2dRRVFrRGg?oc=5",
+          "title": "Sonae Arauco investe 11 milhões em Oliveira do Hospital para reforçar reciclagem de madeira - ECO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ3dsWTkzLVRzaDVOS0ZYUzdEcnl0OFllMW5rUjBBaFdVTkx0MEhlRjdCSGl2dEZocnJyMFlFMzlqRWY5VnVMMFREZHVjOFpLaUF1TGtjdGxiR015T2NlOFJSQUFsVEJrcXhSYXp1YThjRHR0dlZVS29vbmt5T2RFZkt1bmctNzg2YW02THVyVzhENXFTWVdiWU5KRU4teTVOUlNlYUdBNUVFRDN5R2NSNGFLZnZldHZPZExhSEZHcDRYN2wwdmllb2tmOEtmcHRyWnpYdzR3MEpRWWvSAeABQVVfeXFMUFUxUDFhNGt5aHIyaVpXWUdKUHFocXlmakJWT1oxMkpTQ3Fxb1FsYko2bHFsQmc5Mld0LTRKQlFoZDEtdG5OVkF6OGxpQmFuVnczWXY0SE9mMUd3YnhmanI2UFlkR2tFanN6cGFNSjdjQ0RITUYwMXkzSGI2cDFNZXpHcVlXQkhCUldhU09xYTFnTHBfdVc5ZGs4RmVEQUVaTWZzbEkzYUl6bE9vbHpQUWQ4WDFlWmtpVUlHMExiZE1oajNmV2FHeVdZRzBzMEM1WTk0OEpXWXFaYUsyaTZKMUI?oc=5",
+          "title": "Sonae Arauco está a investir mais de um milhão de euros no controlo de poeiras e ruído em Oliveira do Hospital - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQmw4U192VzNtZkNVLVUzZ1RsQkhhNDRBZDdobktGSG9ReFZvbXJfOEI2SjJpVUtTRGR6NUxKNGxFVjdxTXB5X3F4TGhRWk8wZjBaTXRnN2hYczVnN3NQZUpUcF93QzFidS1wVExLQnJ4Ump0R1pjY0RRNGgwNF9VVHU0NWhaZFdCOFRWVF9vOG1zZ2lFcW1WdWgtajVCWXZYNW9xaHlhNUF0c2lCQm9ZZms3bTF1Vy1OUUVxbXVuSHhCamdETDJIZl9rM1pvekRpczRiZUFpdnNKdw?oc=5",
+          "title": "Sonae Arauco atinge recorde de 86% de incorporação de madeira reciclada em Oliveira do Hospital - SAPO"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/04/gois-recebe-mais-de-575-mil-euros-para-reparar-danos-dos-incendios-de-2025/",
+          "title": "Góis recebe mais de 575 mil euros para reparar danos dos incêndios de 2025"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUtGdnZ2YTVTaTkzcFRWN3ZTblR4aVlzNmw1OG1mM0pGV3E0bUhGNjdJa3MxQ2p3SFVUQmYyYlV5UmZULTZMbVJOcTF5UGpkZlk5M1RmSnQ2bDBxU19IbENxaWRGNVJ2VFdyM211YW5aZmtDNGNiYW1ZaGJrY2hWWHFoUXFxajBCWUlKVTBWdkpFMnFDaHRlNUxB0gGaAUFVX3lxTE01S0Z2dnZhNVNpOTNwVFY3dlNuVHhpWXM2bDU4bWYzSkZXcTRtSEY2N0lrczFDandIVVRCZjJiVXlSZlQtNkxtUk5xMXlQamRmWTkzVGZKdDZsMHFTX0hsQ3FpZEY1UnZUV3IzbXVhblpma0M0Y2JhbVloYmtjaFZYcWhRcXFqMEJZSUpVMFZ2SkUycUNodGU1TEE?oc=5",
+          "title": "Orçamento de Arganil prevê 48,2 milhões de euros para 2027 - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTnkyRU1UYThtODF1M1pXa0JHQ3RZMzBBbmdIRzJfbXA1Rjhwc3NVR0pUaTlhVmtxbXN4Q09tRWV4aGRSUDZrc0stVlIwVHpMRHU5em9FMnBDZXVaR0g3VmVTdTAtazV0MHQ4SnUtRm9Ta3dTQ1hQV1JBd1ZINTQzMG1LLVNoWXJXMGdFdDlKNTY5djVxcWFYRGxRVGVDbV9xMU9UQ3ZZV1RWX3ZQTzBtREotSXlyb0RvUllWTkFJWHpkUjhia1E?oc=5",
+          "title": "Natal em Oliveira do Hospital arranca com concertos, Parada, Mercado de Natal e UHF no programa - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVdqVzFINVR4SjRqeE9ISTdJcWpaU0NtOFJ6akEzaDZTVWVBSzR2THZfWXRqS0tvUjRnLUxucTF1dXBkYmw1WVFnck5sOS15WW9jSE1DLXFJeXBWNzJrX3NRYkxWQ0tLVm1rZzBPaFBnZ0lhMWRzRGdVTHhhYy05WFFVa2U3OVAwQlJaa21UdlpQUWJyZUJTa1NOZkZjcUtUYVBGQzRLUU5FcXRIYXZQWmF2Y1BLS3pNTjFnMVpOdUNQd3Y1Y3Vj?oc=5",
+          "title": "Oliveira do Hospital acende hoje as luzes de Natal com um mês de animação e cultura - Campeão das Províncias"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWVFd08tM05sS0E1OFRCU0xLZVM4VkpiNEFiaGxDSXg0VHFQeGppTVBfdVI2TDJWcTdyZUNVWGQzNVlPQVVjc2ZzUS05dDhpRV9lZ0RvdE9iZXVMeUowTTg5SW41a1g2YlpPbWQ2OFNfR1JzcElXdlJ3cDh0VFFlTkFNbkVvR0NLSl9NNEpUUkt6bUVIVWYtSWNvdlpzaTh5TW1NOXB4QQ?oc=5",
+          "title": "Há 10 concertos de Natal em igrejas históricas de Oliveira do Hospital - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGxWeUMxMDNBWlVqOTJrQnpSaDdkXzdfcUp1R1ZkSHlER010YVZfa1BzYUlDWnFOVnliSlhKeWhvcnp6OE1wUnNlR2Vsd2JLakJnOHZXdlpIM2M0OElLUFBIUmFHTGxhRzh6cGdaalBKTjhUQ1JzV2Uta1hvR1V4MmZkYU5hc2pudkQ3RWJHSkwyRV8yNGNhV0hZeXFETUgxS2pGbl9XTQ?oc=5",
+          "title": "Arganil vai transformar-se numa pequena aldeia de Natal durante 4 dias - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcGxsdW9aOExLaE8ycWF3ZHN2cGVBdnVQQnJIWjRZMmJDMDV0Q1BZRHlwRGhndjRieE9uZnJxc1NJMTFUdWtLLWVSTFhtWUF5a0ZmcXB2RzdfQmRTT2xrWFRmRVhGS1lEcmN0WlJVN3NCWVlaVy1keWxKamtJNkZsd0N4Z3UzbjlBZl9IQjd6WkxobmlNOHBHTTI4TjktT2k1T3VELVkwSExtTS1FWUhLQU14NnRSZk0tdURnTk5Zcnl3SVI4?oc=5",
+          "title": "Festa do Queijo Serra da Estrela regressa a Oliveira do Hospital a 13 e 14 de março de 2027 - Seia Digital"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "IVA zero",
+      "nl": "btw-nul (geen btw)",
+      "example": "Aguiar-Branco rejeita os projetos sobre IVA zero no cabaz alimentar."
+    },
+    {
+      "pt": "o cabaz alimentar",
+      "nl": "het voedselpakket / de boodschappenmand",
+      "example": "O cabaz alimentar está cada vez mais caro."
+    },
+    {
+      "pt": "o gasóleo",
+      "nl": "de diesel",
+      "example": "O gasóleo sobe 0,5 cêntimos na segunda-feira."
+    },
+    {
+      "pt": "as lamas de ETAR",
+      "nl": "zuiveringsslib uit rioolwaterzuivering",
+      "example": "O Governo ordena uma auditoria às lamas de ETAR."
+    },
+    {
+      "pt": "a urgência",
+      "nl": "de spoedeisende hulp",
+      "example": "A urgência de Arganil ficou sem médico durante um dia."
+    },
+    {
+      "pt": "o fogo (habitacional)",
+      "nl": "de woning (in beleidstaal)",
+      "example": "Um em cada cinco fogos municipais precisa de obras."
+    }
+  ]
+}
