@@ -1,0 +1,366 @@
+{
+  "id": "2026-12-08-0626",
+  "generatedAt": "2026-12-08T06:26:50.658Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 256,
+  "intro": "Het kabinet-Montenegro zet vol in op de verkoop van de hele TAP aan Lufthansa, terwijl een voorstel voor een nieuwe gemeentefinancieringswet de deur opent naar extra lokale heffingen, onder meer op waterverspilling en vervuilende auto's. Voor het binnenland is er nieuws over landbouw: de vogelgriep is ook in het district Coimbra vastgesteld en de steun voor jonge boeren gaat weer open. Dicht bij huis keert de Câmara van Tábua zich tegen mijnbouwplannen voor kwarts en veldspaat.",
+  "articles": [
+    {
+      "title": "Nieuwe gemeentefinancieringswet opent deur naar acht extra lokale heffingen",
+      "category": "Politiek",
+      "lead": "Een voorstel voor herziening van de Lei das Finanças Locais geeft gemeenten de mogelijkheid nieuwe taksen te heffen, onder meer op overmatig waterverbruik, vervuilende auto's en online verkoop. De vereniging van gemeenten bestudeert het voorstel nog.",
+      "body": [
+        "Een werkgroep heeft een voorstel gedaan voor de herziening van de Lei das Finanças Locais, de wet die regelt hoe Portugese gemeenten aan hun inkomsten komen. Volgens het weekblad Expresso opent het ontwerp de deur naar acht nieuwe gemeentelijke heffingen, op terreinen als water, afval, auto's, toeristen, boten en risicovolle industrie.",
+        "Centraal staat een zogeheten 'groene tarifering' (tarifação verde): wie overmatig water verbruikt, zou een extra heffing op de waterrekening krijgen, en ook vervuilende auto's komen in beeld. Daarnaast keert de gemeentelijke heffing voor de civiele bescherming (taxa de proteção civil) terug in het voorstel.",
+        "Verder krijgen gemeenten een deel van de derrama (een lokale opslag op de winstbelasting van bedrijven) over verkoop op afstand, oftewel online handel. Ook toeristische boten en cruiseschepen kunnen worden belast; voor boten wordt een bedrag tot 2 euro genoemd.",
+        "De Associação Nacional de Municípios Portugueses (ANMP) zegt het voorstel nog te analyseren en heeft tot de 20e van deze maand om een advies te geven. Het gaat dus nog niet om vastgestelde wetgeving."
+      ],
+      "context": "Gemeenten (Câmaras Municipais) in Portugal halen hun geld uit onder meer de onroerendgoedbelasting IMI, een deel van de inkomstenbelasting IRS, de derrama en tarieven voor water en afval. Voor wie op het platteland woont kan vooral een heffing op waterverbruik en de terugkeer van de proteção civil-taks merkbaar worden in de rekeningen.",
+      "slug": "nieuwe-gemeentefinancieringswet-opent-deur-naar-acht-extra-l",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/12/08/lei-das-financas-locais-quer-taxas-sobre-carros-poluentes-agua-desperdicada-e-comercio-online/",
+          "title": "Municípios com novas taxas verdes e sobre cruzeiros"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQVG8tekhPRnBLZmF4WklmNmdRdVVQQms5WkEzLWRFclptOTFla1ExMG8xN045VDh0SjV0WFdpcGVEdXBmd1pKVU5ja0s5OEl1c2dlT3l4YXpKNThsVE5aVnBJSzVzdUloN01nVkJkdVhKaENxWFR0OXpWOEo2T3VicXBXcEZONl8xSWNWdFN5NkZhMHdCeHFqSnRqT1pjVkdzTzdoU25TajRzaTN0LWNiVTgySXZUd2dyOWxQUTJENlZoN1BrdVdqNlJiV1JBaWtWQ2VMM3JVYnA3THlIQUI2VVpvb0U4Y0U4djdYVTdhblV5N3o2MVp2U1VOdGk5ckhSTFhVSmxVTTBQdjZtTEhGWg?oc=5",
+          "title": "Água, lixo, carros, turistas, barcos e indústria de risco: projeto da Lei das Finanças Locais abre a porta a oito novas taxas municipais - Expresso"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/associacao-de-municipios-ainda-analisa-proposta-de-novas-financas-locais-com-tarifacao-verde/",
+          "title": "Associação de municípios ainda analisa proposta de novas finanças locais com “tarifação verde”"
+        }
+      ]
+    },
+    {
+      "title": "Montenegro noemt verkoop van heel TAP een 'gouden kans'",
+      "category": "Economie",
+      "lead": "Premier Montenegro wil zo snel mogelijk 100 procent van TAP aan Lufthansa verkopen, al zegt hij geen tijdsdruk op te leggen. Nieuw is de kritiek dat die volledige verkoop niet in het regeringsprogramma staat.",
+      "body": [
+        "In de vorige editie meldden we dat de regering TAP in één keer volledig aan Lufthansa wil verkopen. Premier Luís Montenegro zei maandag dat Portugal voor een 'gouden kans' (oportunidade de ouro) staat om het belastinggeld terug te verdienen dat tijdens de pandemie in de luchtvaartmaatschappij is gestoken. 'Als het alleen van mij en de regering afhing, was het al besloten', aldus Montenegro.",
+        "Tegelijk zei hij dat er geen 'tijdsdwang' is, wel een 'strategische noodzaak'. Minister Pinto Luz ontkende dat de privatisering wordt versneld. Staatssecretaris Hugo Espírito Santo had eerder op een congres van de reisbranche juist gezegd: 'niet later, maar nu'.",
+        "Het dagblad Público wijst erop dat het regeringsprogramma alleen spreekt over het starten en afronden van de eerste fase van de herprivatisering, niet over een volledige verkoop. Volgens een redactioneel commentaar in die krant probeert de regering PS en Chega onder druk te zetten om de verkoop te steunen.",
+        "Oud-TAP-voorzitter Miguel Frasquilho roept op geen tijd te verliezen. De vereniging van reisbureaus APAVT noemt het debat 'legitiem en opportuun' en wil meepraten over de toekomst van de maatschappij."
+      ],
+      "context": "TAP is de nationale luchtvaartmaatschappij, die tijdens de coronacrisis met miljarden aan staatssteun overeind werd gehouden en sindsdien in staatshanden is. De regering (AD, centrumrechts) heeft geen meerderheid en is voor zo'n besluit afhankelijk van de socialisten (PS) of de radicaal-rechtse partij Chega.",
+      "slug": "montenegro-noemt-verkoop-van-heel-tap-een-gouden-kans",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2468/",
+          "title": "1h. TAP. Antigo Presidente apela a que não se perca tempo"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/4h-venda-total-da-tap-e-uma-oportunidade-de-ouro-diz-montenegro_a1_1784022",
+          "title": "4h Venda total da TAP é uma oportunidade de ouro diz Montenegro"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/08/economia/noticia/executivo-quer-vender-100-tap-nao-incluiu-medida-programa-governo-2197532",
+          "title": "Executivo quer vender 100% da TAP mas não incluiu medida no Programa do Governo"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/07/politica/podcast/tap-secretario-estado-ja-ta-pra-marraquexe-2197559",
+          "title": "TAP: O secretário de Estado ”já ‘tá pra lá de Marraquexe”"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/07/opiniao/editorial/tap-pressionar-hoje-vender-amanha-2197547",
+          "title": "TAP: pressionar hoje para vender amanhã"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/07/apavt-defende-oportuno-debate-sobre-eventual-venda-de-100-da-tap/",
+          "title": "APAVT defende “oportuno” debate sobre eventual venda de 100% da TAP"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/07/montenegro-afasta-imposicao-temporal-mas-quer-agarrar-oportunidade-de-ouro-na-venda-de-100-da-tap/",
+          "title": "Montenegro afasta imposição temporal mas quer agarrar “oportunidade de ouro” na venda de 100% da TAP"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTExCZlRBWkpTUFRRMnY1NFFaZVgxRG95NGdxQUVrTl9Va0dEeEVyLUNVemNrU3dwSUhKUl9FUGlpRjVTMVhJMklCWFNIbVJVeVhwRFNXMElYQmJRckwyMm96MTZzcGphdjJ5aWU4WUxSMkNvVUM2bG9CYVpROHQ3Y1NiUXF0dVB4QzczUk5GcFZIbUVxaTc5TkwydzhOZHRKNlF1aWRNM2NJWlZuMm4wNlExa2hENmg3T1o4cXdRc1NZMEFUQ1pR?oc=5",
+          "title": "\"Não há atropelamento nenhum\". Pinto Luz nega aceleração da privatização da TAP a 100% - RTP"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/tap-montenegro-diz-que-por-si-e-pelo-governo-avancava-ja-para-a-venda-de-100/",
+          "title": "TAP: Montenegro diz que por si e pelo Governo avançava já para a venda de 100%"
+        }
+      ]
+    },
+    {
+      "title": "Regering heropent steun voor jonge boeren met 35 miljoen euro",
+      "category": "Landbouw",
+      "lead": "De steunregeling voor de vestiging van jonge landbouwers gaat deze week weer open, met ruimere en eenvoudigere toegangsvoorwaarden. Aanvragen kunnen twee maanden lang worden ingediend.",
+      "body": [
+        "De regering heeft aangekondigd dat de steun voor de vestiging van jonge agrariërs (apoio à instalação de jovens agricultores) opnieuw opengaat. Er is 35 miljoen euro voor beschikbaar.",
+        "Volgens de aankondiging worden de toegangsvoorwaarden verruimd en vereenvoudigd. Welke voorwaarden precies veranderen, staat niet in de bron.",
+        "De oproep (concurso) opent deze week; daarna kunnen gedurende twee maanden aanvragen (candidaturas) worden ingediend."
+      ],
+      "context": "Deze regeling, gefinancierd met Europees landbouwgeld, is bedoeld voor mensen die voor het eerst een landbouwbedrijf opzetten en ondersteunt vaak investeringen en de start van het bedrijf. Er gelden doorgaans leeftijdsgrenzen en eisen aan opleiding en bedrijfsplan; wie een quinta opbouwt, kan nagaan bij de regionale landbouwdienst (DRAP Centro) of een landbouwadviesorganisatie of hij in aanmerking komt.",
+      "slug": "regering-heropent-steun-voor-jonge-boeren-met-35-miljoen-eur",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/07/governo-reabre-apoio-a-instalacao-de-jovens-agricultores-com-35-milhoes-de-euros/",
+          "title": "Governo reabre apoio à instalação de jovens agricultores com 35 milhões de euros"
+        }
+      ]
+    },
+    {
+      "title": "Vogelgriep vastgesteld in districten Coimbra, Guarda en Castelo Branco",
+      "category": "Landbouw",
+      "lead": "De veterinaire dienst DGAV heeft vogelgriep bevestigd in drie districten in Centraal-Portugal, met in totaal meer dan 22.000 besmette dieren. Portugal telt nu acht uitbraken dit seizoen.",
+      "body": [
+        "De Direção-Geral de Alimentação e Veterinária (DGAV) meldt uitbraken van vogelgriep (gripe das aves) in de districten Coimbra, Guarda en Castelo Branco. In totaal gaat het om ruim 22.000 besmette dieren.",
+        "In het district Guarda werd een uitbraak vastgesteld in de freguesia Guilheiro, op een pluimveebedrijf. Waar in het district Coimbra precies, staat niet in de beschikbare berichten.",
+        "Daarmee komt het aantal bevestigde uitbraken in Portugal dit seizoen op acht."
+      ],
+      "context": "Meda de Mouros ligt in het district Coimbra. Wie kippen of ander pluimvee houdt, ook in kleine aantallen, moet in Portugal zijn dieren laten registreren en bij uitbraken kunnen ophokplicht en andere maatregelen gelden. De DGAV publiceert actuele maatregelen en beperkingszones op haar website.",
+      "slug": "vogelgriep-vastgesteld-in-districten-coimbra-guarda-en-caste",
+      "sources": [
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/gripe-das-aves-detetada-em-coimbra-guarda-e-castelo-branco/",
+          "title": "Gripe das aves detetada em Coimbra, Guarda e Castelo Branco"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/07/gripe-das-aves-detectada-em-coimbra-guarda-e-castelo-branco/",
+          "title": "Gripe das aves detectada em Coimbra, Guarda e Castelo Branco"
+        }
+      ]
+    },
+    {
+      "title": "Câmara van Tábua keert zich tegen kwarts- en veldspaatwinning na protest bewoners",
+      "category": "Regio",
+      "lead": "De gemeente Tábua, waar Meda de Mouros onder valt, spreekt zich nu uit tegen voortzetting van de prospectie en een mogelijke ontginning van kwarts en veldspaat in het concelho.",
+      "body": [
+        "De Câmara Municipal van Tábua heeft zich ongunstig uitgesproken over de voortzetting van het prospectieproces en over een eventuele exploitatie van kwarts en veldspaat in het concelho.",
+        "Volgens de regionale krant Correio da Beira Serra gaat de gemeente daarmee over tot verzet nadat inwoners tegen de plannen in actie kwamen. Het gemeentebestuur neemt hiermee dus een ander standpunt in dan eerder.",
+        "Welke gebieden binnen de gemeente het precies betreft en welke stappen nu volgen, staat niet in de beschikbare berichten. Het advies van de gemeente is niet automatisch beslissend: vergunningen voor mijnbouwprospectie worden op nationaal niveau verleend."
+      ],
+      "context": "Prospectie is het verkennend onderzoek naar delfstoffen, als voorstadium van mogelijke mijnbouw. Kwarts en veldspaat worden gebruikt in onder meer glas en keramiek. Voor bewoners van Tábua kan mijnbouw gevolgen hebben voor landschap, water en wegen; het is zinvol de berichtgeving van de gemeente en de freguesia te volgen.",
+      "slug": "camara-van-tabua-keert-zich-tegen-kwarts-en-veldspaatwinning",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcTlCbEdYcDFZSkFfclZYZzgzUWllcVJHWjlYQ2pXdDZCcFhfUGZQYUI3N0ZyQmM4SE5Tc2tZaXpCN2N0Vi1PSmcwV094QlgyRXU3T0QtMHg0ZnFLMFF0amhkR2xsSHlOYTdIZHNaZUdfamxKMEhGdURmTDBoNVpIR2hKODJ1ODVpLVVkNTJZTmFwZWRuWE9LRHNqeXVud3pLcWI5S0J2bVI4RjVOdko0ajZNbDdYNlhiSEJlLW1xVHNRUGtyQW16YTB2QXDSAdIBQVVfeXFMTzhxaFF2WUZuQkxzMmJ1X1ZSWFB5eS0yOVZGb1ZIdHFkcWVyU2doQ3hkdGd3VkxvYjBjV1FLT2x6eWhfUzdTZl85MWE0TzA3bi1JalE5RVZlU2NLYXdhODhaenl2U3hoTXlkYVppNHR0R0RpcERkVkRqMmhRakFrZWlSbXVhZEwwM3VvQXB5WnBORWMyeGVpV0MxMlhuYXAxbGw5OWk1OVFLbTUwQjBnQ3pKSFVicFJfWVQ1R0w4SlBiTWdYVTJMdjR4VFUyeF80SFNB?oc=5",
+          "title": "Câmara de Tábua passa a opor-se à prospecção de minério no concelho após contestação das populações - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXd0bXlaTjFJODRNRzFRNkRBaDBzSXQxSS1JUHdGNnZDS2o3WHJmelRiblpRYVpWdzZGS0FxY1prMFdQN3dqeVVnTmUtRTNEQkZhQTk1RmRudXJMeGc1bkM2aHN4RlJ3SGMweEdYdk8wcmdJZ1BueVRaWHk5blNfRjBPaEFwam12dmx6NGd5bHBRMkVKX0FYZi1MU0pwdVNGaXcyaktvUjYzM3VKUWtlTkg3R2s5b0xj?oc=5",
+          "title": "Câmara de Tábua opõe-se à exploração de quartzo e feldspato no concelho - Notícias ao Minuto"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNmo2clphQ0tMUGMzeU50bzZPNW8wTG5PdWxkSjA4QmRxblpkc3hKaDZuUF9ZVFVRUS1SaktNNmdyY1dTZHJ1eDdVcVRTWUh6eGdscVYwWE1RbzBRb0Y0WmJicjBsVnZ5NDZxV3J6T2NNODR2OTIzMGNCSU5Hcm55dC1QeEdzM1BteEs1bkd3aEdjMzc3UzZ0Yk1OVlJDZXVLYnRzN2pMaVVGVkpLZWFRUUJVeEszT1JSQnpQTTdjQ2FSRzVmeVNOTkRnY2JDcHRiTm9RMWRkazYwcVRBM2N2V01zZXp1Q3RQejgwLVlYRFZNNFFQdkFKdEFlS3k1bTlpMnQ0?oc=5",
+          "title": "Município de Tábua opõe-se à continuidade do processo de prospeção e à eventual exploração de quartzo e feldspato no concelho - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQmVaaDZlSjZoU09VYS14RmVsejdqZGhCWFJXTkc0UHZXWldWaEstT3BZblZHa1lTcURqX1puUTUxY0NqWWdpa3EwY0tZY3hRRVk4NzRTbzlIU2pYUnhkcE1aZHJ5SVVEVzZ6MkNLN1FCOWsyR0NLeDVLcU9NZmh6emlfSk5nX3hoaE9fZldXa2dTSzRQRXpGaUFNQlBxelc2QUtWZTA3ZVJYVml0RGNoWm5lNzFFam1kU3Y5aGFFNmlmcTlhTDZ5ZU1pWFJLcGVyMm1qc1pGYjNGR0s5am95RC0yOEdWVFp5dENMdnUyZjkwZDBEQktWSUJhUm1BRXdOck9MNVhtS05IZw?oc=5",
+          "title": "Município de Tábua desfavorável à continuidade do processo de prospeção e à eventual exploração de quartzo e feldspato no concelho - SAPO"
+        }
+      ]
+    },
+    {
+      "title": "Kort uit de buurt: Arganil wil meer terug van energieproductie, Oliveira do Hospital vraagt om afronding IC6",
+      "category": "Regio",
+      "lead": "Arganil sloot honderd jaar elektriciteit af met een debat over energie en eist dat lokale productie van duurzame energie meer oplevert voor de gemeente. Daarnaast nieuws uit Oliveira do Hospital en Benfeita.",
+      "body": [
+        "Arganil (zo'n 15 à 20 kilometer van Meda de Mouros) heeft de viering van honderd jaar elektriciteit afgesloten met een debat over de toekomst van energie, in aanwezigheid van de staatssecretaris van Energie. De gemeente wil een groter rendement uit de lokale productie van hernieuwbare energie: 'wie energie produceert, moet rijkdom creëren', aldus Arganil. Arganil kreeg bovendien voor het tiende jaar de Bandeira Verde, een milieukeurmerk; ook Oliveira do Hospital verbeterde zijn score en won een nieuwe Bandeira Verde ECOXXI.",
+        "Oliveira do Hospital (eveneens circa 15 à 20 kilometer) dringt aan op de voltooiing van de IC6, de hoofdweg die de regio met Coimbra verbindt.",
+        "In Benfeita (gemeente Arganil, aan de Serra do Açor) luidde de Sino da Paz (Vredesklok) opnieuw 1.620 slagen. In een dorp in de gemeente Arganil runt Carla Brito een restaurant dat ook minimarkt en logies is en uitgroeide tot ontmoetingsplek voor het hele dorp.",
+        "Agenda: zaterdag trekt een kerstparade (Parada de Natal) door Oliveira do Hospital. De Festa do Queijo Serra da Estrela, het kaasfeest, keert terug op 13 en 14 maart 2027 in Oliveira do Hospital."
+      ],
+      "context": "De IC6 (itinerário complementar) is in de regio al jaren onvoltooid; voor inwoners tussen Tábua, Arganil en Oliveira do Hospital is het de belangrijkste verbinding richting Coimbra. In de Serra do Açor en omgeving staan windparken en waterkrachtcentrales, waardoor de vraag wat de gemeenten daaraan verdienen speelt.",
+      "slug": "kort-uit-de-buurt-arganil-wil-meer-terug-van-energieproducti",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZjdhMW8zZkx5eUhtTFg2ak02YlA4V1VxbWhjSXo0bnZHSTNvaDhfdmtiWlZWTEtNMXN3Tk94Y09rUWEyVGF6ZXVnSE8wT2lrNFhrWmtNSFZVYVBfNkEtcm5RZXNrSlN6cEdBdXkyVnhYVDIxdkdSVEdfUGFHLUVKay03Z25XWWp6TVdEckE5aTVTaVdXQ0cwV3dUbGhWaXdualHSAacBQVVfeXFMTXNZWXZBdHlyd2pnMkc0QjRwTkRfSTlvZzBUbXRXTzVKZkdxbGw3SzZUXzZxZTRyZFg0em41ckc2cHhmc21tZ0lMZXNKeDRiVGVFal9xS0trNEZEOGJNaFRaNEs2bDI4S2xiTXdKUkpEVXRBQnBRYlU0SW4tbVRjTHJqWUZZVDVWSzkzWGxGaGNYTURSOTBmeTRqenJEOVdkcUdqUkpMSEU?oc=5",
+          "title": "Parada de Natal percorre as ruas de Oliveira do Hospital no próximo sábado - CentroTV"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQajhHd0lBUHE2N1NsTUd1ZmlTNHNOSUxnUnJZVjdSVmp0RDA4eDE3d3RTcXlYVEVaRWpPSVllUm15TlZvN05IVUdzcWpwdjktajc5RkRDU1pralpJcUhiSjNrRTJMM3A1VkZiYklkNkVUcHVfdnBFVkhBbFdZSlNfbGVrWG1LbDIyMExYNWRucm4zLUtoVl9GMjhocGJmTzlKbnQ5SXp3Z3VCeVpGeDQ3V0tFY2JZZDBJNkptLVV4MVFvZjduZU1BVmVPZzN1OWNCRVpWbUthTGVDcUhESlEydHJVTUtpRzhOUFY3dUVoYzRkYmxtSktINUlVZWpWbEo2bTkyUFVkT1dicURWMC1ybGVRcXV3QUNNaEZMV3FsaGZoN2pnd1E?oc=5",
+          "title": "Por amor à Serra do Açor, Carla Brito decide apostar num restaurante em Arganil que funciona como minimercado e alojamento. É o ponto de encontro de uma aldeia inteira - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTXVRRnhqc2JYbXRIUWxLY0FHeC1XU1FlZkpXbjAwQXcyTS1qSWoxcUtyejMtYnUxeXhjMmlQM25pR2VFQktFNXJidjg1QXdnZTZpdmdDalhfN0pvZFM4SkNtc3ZndzFsR01KVVByRmVITmVrU3Z4TEpWZmEzWDItaEU3emJJczlOVmphZXdmYlZ5X3FIT193c0RLYk9iMTRVTGJNX245N1dleFNLZEo0WnB0OUxFRXA0VWp3dk15NndvMGs?oc=5",
+          "title": "Oliveira do Hospital reforça pontuação e conquista nova Bandeira Verde ECOXXI - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTFXRk04QmFsdm9xblpDUUZUN1JRZEtETERFMGZWSzZCNnp4Nk1ZTnFfV29ZaHpqU0N1TzMzN1hDbzRWVVYwdEdGTUxxY1VDNXo5MnMteUhyMnQ5ekswQ3pJa0ZnTDl6cmI5c3UzQ1F5VWhCbjdaTEtHTG1TOFFyLXljbmdmNHlBUWdoV0lRX3Q3TlVldUhucTlmVG9XMHV4c3Noa1h1blZLUGxveEFULQ?oc=5",
+          "title": "Sino da Paz volta hoje a tocar 1.620 badaladas em Benfeita, Arganil - RTP"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUpKaWcwbndpOWJtSDQza2Q4WnFjWXRxa1NwdTBjRGRaVS1nX21GeTBpelhOZ0NpcFNSckI5d3ExcnZON3BjbVdFbWVyUDZPSmpYNlh0M0daX0N1c09nd2VTeWVoNDlCZGxoUjNfNnAtZlJoUXRpRlhKaGNaUWZGdFp3em1VdnlKem9FOW5YalJybnRZbmJEN3FEVDNMVF9SNmFVblRjQ1hSWnJXWFF6NnkyVQ?oc=5",
+          "title": "Acessibilidades em destaque: Oliveira do Hospital pede conclusão do IC6 - O Jogo"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY0JaQ1dxcUlKR0piOTBkY2pKQWlvX3E2SHFoUy1zc0NXWEhhSWZKc0Itd1R6Um9RQzlkemNDVWdJRERTc0Z0TjlaYmM3bW4tRzRtaUxUUDBlWDVTdHIxZGU0cDU5d2RxQUNOUzRaaVJkSmtobVdUZTdCVzV5LUJjcTRGWmYyLWl6cjhwSDc2ckg5eWxHTHJEYlNmSHVxY1NDaEFmYVJ0OF93VHNPSnNHRk1nTEt4LXV2VjhtbU9jMzQ1Nkp1Y3MyMA?oc=5",
+          "title": "Arganil debateu o futuro da energia no encerramento do centenário da eletricidade - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHhCNkxEZXJEY1lQMnRRb1poNkxfb3NKcDFmdTMtZnY3ZHplTTVrS2F1d2loOUZrUEZDVVdLZWRwaTNSYjBiVGhRTXRyc0J0eGJlRW9QSUpwdTFaYWtiUm9oMm1YZ21YMUtFQkRicXhJRUd1R2dDMWtOVkpNZmJaRHZzRmxDYlF4U2ZLQkQ3SjRMeEkzNjRKXzg3VjViWEnSAaQBQVVfeXFMUFNTOTZNYTNiQzlhdDQteGFfQ1F4V3NfYUNWd3pfR1dDa3Bkb1JZWTU4OVBVd1BOVUVveVZsYlZmN0kzY1c4WFhGUmM5WnJJYmJsWFBRV29GVW5tcnNVNWxORmpTLU9rRHNqdHJDb3kwdk9ORzJOQ0EzejVpYlpBaHRmaWtFenpuSGttQnJ4dXpmRjF1c0N4SHBYbUdYZUk3Mlp3d3Q?oc=5",
+          "title": "Arganil quer maior retorno da produção local de energia renovável - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOczZyZjI0UVh4SWtXQ2FIblJfVWp6aWw5eE1kcXNxcXBMYlYxT1F6R21ZTU1fc2F1ZDFQZWl2UTVRc0tXdXI2UXdOOE9wYWZfRnR5YThobUhmY1Nxa2VIMUVOQnhKb0ZQMDk2OV9DYU9KbnhXZEE5WHVBZ19MSEViVmNNQkgyQk9KdGctYlFORkNwMjZHNWE3MlR1RVBRR3ZhV1pkMFo3ZzdlQmEzSUIyUnFwajJIZ1o4dTFWWUFFM21VTm5COElSVnBvWnZyUDZLTkxqUDlyMHdIOUVYQ1oxRkFJS1NKRkhsNmsw?oc=5",
+          "title": "Arganil Conquista Bandeira Verde Pelo Décimo Ano — DD — Post (feed, Fundo Branco) - Diário do Distrito"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzBxYTRvaVFSVmN6NHhMc1VfUEFxTk1PRmhvdVpzak1veUdXSHU1dkd6ZjhHT2p1Z1pDVzB3RXFIekhuVF92ejYzWlN3SlpIbmpBWFo1cE5kZ0RKRDFKQ0JVSkFWTEhSdmcyTF9wU25IdUJnckJTQnFXLWRkeGN6MENjYXplVS1NaVUtM1dGaDg4dw?oc=5",
+          "title": "“Quem produz energia deve criar riqueza”, reclama Arganil - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcGxsdW9aOExLaE8ycWF3ZHN2cGVBdnVQQnJIWjRZMmJDMDV0Q1BZRHlwRGhndjRieE9uZnJxc1NJMTFUdWtLLWVSTFhtWUF5a0ZmcXB2RzdfQmRTT2xrWFRmRVhGS1lEcmN0WlJVN3NCWVlaVy1keWxKamtJNkZsd0N4Z3UzbjlBZl9IQjd6WkxobmlNOHBHTTI4TjktT2k1T3VELVkwSExtTS1FWUhLQU14NnRSZk0tdURnTk5Zcnl3SVI4?oc=5",
+          "title": "Festa do Queijo Serra da Estrela regressa a Oliveira do Hospital a 13 e 14 de março de 2027 - Seia Digital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZGVRS1M3TC1fMWRZZGV3TVR2U1B4b2d1NTVOZ2NxVU1PekFlWURFNlZMTmJsS2dMOGFma0tGci1qODAzQ004eTEydnZGSXFWZlM3ZXpRdGlQSXhtMzlBMGhwV3dIaVdmLXhsbFlCeW4yVHhyVEpEWXMtZTQ3cUhhdTdpa3VTTnduOWpKMXpDV0hUNHRlUHdKQW5WYk0yVWF1M0d2Mmlkc1dsaXhZbTljSjl6OTVBeXljNUUzQk5JSlFjS1ZUeC0yS2xn?oc=5",
+          "title": "Secretário de Estado da Energia em Arganil para assinalar 100 anos de eletricidade - SAPO"
+        }
+      ]
+    },
+    {
+      "title": "Website ministerie van Justitie gehackt",
+      "category": "Samenleving",
+      "lead": "Het portaal van het ministerie van Justitie werd getroffen door een cyberaanval, waarbij een politieke boodschap en een karikatuur van de president, premier en Chega-leider verschenen. Het ministerie verwacht de site binnen enkele uren te herstellen.",
+      "body": [
+        "Op het onlineportaal van het ministerie van Justitie verscheen tijdelijk de tekst 'Te veel wetten voor wie niets heeft, te veel vrijheid voor wie miljoenen steelt', samen met de melding 'site in beslag genomen'. Volgens Público was op de hoofdpagina ook een karikatuur te zien van president António José Seguro, premier Luís Montenegro en Chega-leider André Ventura samen in bed.",
+        "Aanvankelijk wilde het ministerie niet bevestigen dat het om een aanval ging; later bevestigde het een ataque informático. De site stond daarna 'in onderhoud'.",
+        "De recherche (Polícia Judiciária, PJ) en het Nationaal Centrum voor Cyberveiligheid (CNCS) volgen de zaak. Het ministerie verwacht dat de site in de loop van de komende uren weer werkt."
+      ],
+      "context": "Via het justitieportaal regelen burgers en bedrijven onder meer zaken rond registers en documenten. Wie daar binnenkort iets moet regelen, kan tijdelijk hinder ondervinden.",
+      "slug": "website-ministerie-van-justitie-gehackt",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2491/",
+          "title": "00h. Plataforma online do Ministério da Justiça hackeada"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/5h-ministerio-da-justica-preve-repor-funcionamento-do-site-nas-proximas-horas_a1_1784023",
+          "title": "5h Ministério da Justiça prevê repôr funcionamento do site nas próximas horas"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/2h-ministerio-da-justica-confirma-ataque-informatico-que-atingiu-site_a1_1784019",
+          "title": "2h Ministério da Justiça confirma ataque informático que atingiu site"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/08/enter/noticia/portal-ministerio-justica-indisponivel-apos-alvo-ataque-informatico-2197561",
+          "title": "Site do Ministério da Justiça indisponível após ser alvo de ataque informático"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3095986/site-do-ministerio-da-justica-tera-sido-hackeado-demasiadas-leis#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Site do Ministério da Justiça hackeado. PJ e CNCS \"acompanham situação\""
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbUhlVmxiVkhwQUx2aU5zT3hpZm96UTRSbWtiT3JZX1BSanhBZjlhTHBhV01DVkFmVTlacFhoc1ExSnc1aVJmeVkwaDNlb2ZuV2c1Wk1scUQybTNXd1BicW5QNzRUc0lxXy1FeGxQQ05oUFcySjROaXdIcmcwakluQ1g3a0tYWFFDSWlULXVnYWJQRVhieEJPckl6M0g4M2lQVlp6Z2xFTnhDRk5Jd0R0c2pYOG01RVJfZFBNemcydlA1dDRoYVgtc0lDOEt0T2xObDNJV9IBzwFBVV95cUxPQk9ldE90ZnhxRkhuMl9BNDV5cEpxNjIzeEpKWm9FTjYwVzVCQ1BjVXJzQ3R1R2JaMkJVMk9JWGhIZ2V1U2ROckZkMWFOSmk5dU1RdmNCRDByMW00ejhwc1l2SkVJeUZWMnhNN3BpREs3MTQyRDVIOTFoQTU2Q0RHMjNmdzFDY2xodzBpVE5DNGhoR09aVDlLUlNTZ2JwYks1cjZtX1FUMlV6MTZJUzNxZVZaSnFJQkM0Ri1aWUdYOF9ONWx4aHpCN1ZUUXY3QlU?oc=5",
+          "title": "\"Site apreendido\": Portal da Justiça hackeado com caricatura de Seguro, Montenegro e Ventura na cama - Correio da Manhã"
+        }
+      ]
+    },
+    {
+      "title": "Azoren: ruim 80 gezinnen vragen hulp na noodweer op São Miguel",
+      "category": "Klimaat & Natuur",
+      "lead": "Na hevig noodweer met modderstromen op het eiland São Miguel richt de regionale regering zich op hulp aan gezinnen. Voor dinsdag gelden nieuwe waarschuwingen.",
+      "body": [
+        "Zaterdag trof zwaar weer het Azoriaanse eiland São Miguel. Volgens Público verklaren intense regen, het reliëf en verzadigde bodems de modderstromen. De Braziliaanse krant O Globo meldde zeker 17 gewonden en bijna honderd mensen zonder onderdak.",
+        "In de gemeente Ribeira Grande dienden ruim 80 gezinnen een hulpaanvraag in bij de Câmara. De regionale regering garandeert getroffen gezinnen 5.000 euro steun.",
+        "Regiopresident José Manuel Bolieiro zegt dat steun aan gezinnen en herstel van schade nu voorrang hebben en dat het waarschuwingssysteem niet heeft gefaald. Hij schrijft de Europese Commissie aan, bij vicevoorzitter Raffaele Fitto, om de financiële gevolgen onder de aandacht te brengen. Voor dinsdag zijn nieuwe weerwaarschuwingen afgegeven."
+      ],
+      "context": "De Azoren zijn een autonome regio met een eigen regering. Het weerinstituut IPMA geeft ook voor het vasteland waarschuwingen (avisos) uit in kleurcodes geel, oranje en rood.",
+      "slug": "azoren-ruim-80-gezinnen-vragen-hulp-na-noodweer-op-sao-migue",
+      "sources": [
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-governo-dos-acores-da-prioridade-aos-apoios-as-familias-depois-do-temporal-do-fim-de-semana_a1_1784020",
+          "title": "3h Governo dos Açores dá prioridade aos apoios às famílias depois do temporal do fim-de-semana"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-nao-falhou-o-sistema-de-alerta-no-sabado-garante-o-presidente-do-governo-regional-dos-acores_a1_1784006",
+          "title": "23h Não falhou o sistema de alerta, no sábado, garante o presidente do governo regional dos Açores"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/pais/entrevista-rtp-governo-regional-dos-acores-prioriza-apoio-as-familias-e-recuperacao-do-danos_n1783999",
+          "title": "Entrevista RTP. Governo regional dos Açores prioriza apoio às famílias e recuperação do danos"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/pais/mais-de-80-familias-da-ribeira-grande-formalizaram-hoje-pedidos-de-apoio_n1783965",
+          "title": "Mais de 80 famílias da Ribeira Grande formalizaram hoje pedidos de apoio"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/07/mau-tempo-presidente-do-governo-dos-acores-vai-escrever-a-comissao-europeia/",
+          "title": "Mau tempo. Presidente do Governo dos Açores vai escrever à Comissão Europeia"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXNKTUtEWUM4SFFJTmVJOEw2LU5uZXhKRTZSLUtIWHZRV09ZbW5LV2FEVVgxZUt3X3V1aV9NSmFKdVpvTTh2S0hJYWNFb1lJOU1VYjRDOTBmaURSOHltajNDZ1NVbUx2NjM5SmtRczM4NjNvaUIwcXJmZXlxbWEzaUI5bzBsb1pkZGlMYjY1QUZwem9oMFZQSS0xbzdVNkNjZmhvY3JUcTFXRlRaZUcwQTMwNjVNWGNndFVJdmdRaHVYVWpU?oc=5",
+          "title": "Chuva intensa, relevo e solos saturados explicam torrentes de lama em São Miguel - Público"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "a taxa",
+      "nl": "de heffing, het tarief",
+      "example": "A nova lei abre a porta a oito novas taxas municipais."
+    },
+    {
+      "pt": "a fatura da água",
+      "nl": "de waterrekening",
+      "example": "Quem gastar água em excesso terá mais uma taxa a pagar na fatura."
+    },
+    {
+      "pt": "a candidatura",
+      "nl": "de aanvraag, de inschrijving (voor subsidie)",
+      "example": "As candidaturas podem ser apresentadas durante dois meses."
+    },
+    {
+      "pt": "a gripe das aves",
+      "nl": "de vogelgriep",
+      "example": "A gripe das aves foi detetada nos distritos de Coimbra, Guarda e Castelo Branco."
+    },
+    {
+      "pt": "o mau tempo",
+      "nl": "het noodweer, slecht weer",
+      "example": "As famílias pediram apoio por causa do mau tempo."
+    },
+    {
+      "pt": "o ataque informático",
+      "nl": "de cyberaanval",
+      "example": "O Ministério da Justiça confirma ataque informático que atingiu o site."
+    }
+  ]
+}
