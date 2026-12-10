@@ -1,0 +1,302 @@
+{
+  "id": "2026-12-10-0626",
+  "generatedAt": "2026-12-10T06:26:38.145Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 236,
+  "intro": "De begroting voor 2027 is in het parlement aangenomen, maar ligt nog niet bij de president: Chega blokkeert de vaststelling van de eindtekst. Het parlement ging bovendien in tegen zijn eigen voorzitter in het debat over btw-vrije levensmiddelen. Verder: november was wereldwijd de warmste ooit gemeten, en in de buurt verzet de gemeente Tábua zich tegen mijnbouw naar kwarts en veldspaat.",
+  "articles": [
+    {
+      "title": "Begroting 2027 vast in parlement: Chega blokkeert de eindtekst",
+      "category": "Politiek",
+      "lead": "De begroting voor 2027 kan nog niet naar president Seguro, omdat Chega de vaststelling van de definitieve tekst (redação final) tegenhoudt. Parlementsvoorzitter Aguiar-Branco verwacht wel snel een oplossing.",
+      "body": [
+        "In de vorige editie stond dat de begroting voor 2027 (Orçamento do Estado, OE2027) definitief zou worden. Er is nu een nieuwe ontwikkeling: Chega blokkeert de redação final. Dat is de laatste stap waarin de goedgekeurde tekst juridisch en technisch wordt nagelopen en vastgesteld, voordat de wet naar de president gaat.",
+        "Parlementsvoorzitter José Pedro Aguiar-Branco zei woensdag dat hij erop vertrouwt dat er snel een oplossing komt. Hij wil dat er een gecorrigeerde versie naar Belém gaat, de ambtswoning van de president. Volgens Observador gaat het om fouten die in de tekst kunnen zitten, zoals 'verdwenen' bedragen en geografische vergissingen.",
+        "De PSD, de regeringspartij, verwijt Chega 'koppigheid'. De partij zegt de tijd te respecteren die de president nodig heeft. Volgens Diário de Notícias wordt de eindtekst woensdag afgerond, maar is nog niet bekend wanneer hij naar Belém gaat.",
+        "President António José Seguro wilde zich nog niet over de begroting uitspreken. 'Nooit was de zin \"als de begroting in Belém aankomt, beslis ik\" zo actueel', zei hij. Ook over de verkoop van TAP gaf hij geen antwoord."
+      ],
+      "context": "Chega is de radicaal-rechtse partij van André Ventura en de grootste oppositiepartij naast de socialistische PS. De regering van premier Luís Montenegro (PSD) heeft geen meerderheid. Pas als de president de begroting tekent, kunnen maatregelen uit de begroting op 1 januari ingaan, zoals belastingwijzigingen.",
+      "slug": "begroting-2027-vast-in-parlement-chega-blokkeert-de-eindteks",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/09/aguiar-branco-confiante-numa-solucao-para-ultrapassar-bloqueio-do-chega-a-redacao-final-do-oe2027/",
+          "title": "Aguiar-Branco confiante numa solução para ultrapassar bloqueio do Chega à redação final do OE2027"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/aguiar-branco-confiante-numa-solucao-para-ultrapassar-bloqueio-do-chega-a-redacao-final-do-oe-27/",
+          "title": "Aguiar-Branco confiante numa solução para ultrapassar bloqueio do Chega à redação final do OE 27"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2483/",
+          "title": "4h. Presidente da AR quer versão corrigida do OE em Belém"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWkNId1lvRktETWVpNmp5QmVmZUc5WkFWQm5ILWF3cTRVNnY5UWllcjg5VHVMM2ZaSXFsWU5PUE1iaHZfZU9ySTZySHotQk54Q191WlJEYkUyVkRmZUdlR1ZXRWFvZDZRb1UzM2JFaE9SOWFKR0RCUlVhY0I2TWhXMUtSRHBNYXlmVDRrLUxydFNMeUxlNVU1eDY0SFpGZ1o2QjZiNFVLMTUwbmJvQndXWWkyUFJvT2NIckgxMFptV2x5dlByaXlmUXRjbkNMdzNkNkh0SFQ4VQ?oc=5",
+          "title": "Milhões que desaparecem e falhas de geografia. Os erros que o OE pode ter e que Aguiar-Branco tenta impedir - Observador"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/presidente-evita-falar-sobre-orcamento-do-estado-e-nao-responde-sobre-tap/",
+          "title": "Presidente evita falar sobre Orçamento do Estado e não responde sobre TAP"
+        }
+      ]
+    },
+    {
+      "title": "Parlement gaat tegen voorzitter in: debat over btw-vrije levensmiddelen komt er toch",
+      "category": "Politiek",
+      "lead": "De linkse partijen en Chega hebben een besluit van parlementsvoorzitter Aguiar-Branco teruggedraaid. Een voorstel van het Bloco de Esquerda voor 0% btw op een reeks levensmiddelen wordt nu wel behandeld, maar pas in januari.",
+      "body": [
+        "Aguiar-Branco had een wetsvoorstel van het Bloco de Esquerda (BE) niet toegelaten. Dat voorstel stelt een reeks basislevensmiddelen vrij van btw (IVA zero). Ook een tweede voorstel werd door hem afgewezen.",
+        "In de plenaire vergadering stemden de linkse partijen en Chega woensdag voor het bezwaar van het BE, waardoor het voorstel alsnog is toegelaten. Het debat volgt in januari, als de begroting voor 2027 al van kracht is.",
+        "Volgens Jornal de Negócios dwongen PS en Chega ook een verzoek af aan de regering om de lijst met levensmiddelen voor het btw-nultarief te sturen. Chega-leider Ventura verwijt de PS de 'kruk van de regering' te zijn en geeft de socialisten de schuld van de 'warboel' rond het btw-nultarief."
+      ],
+      "context": "IVA is de Portugese btw. In 2023 gold tijdelijk een btw-nultarief op een mand basisproducten, toen tegen de hoge voedselprijzen. Het Bloco de Esquerda is een kleine linkse partij.",
+      "slug": "parlement-gaat-tegen-voorzitter-in-debat-over-btw-vrije-leve",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/12/10/plenario-contraria-despacho-de-aguiar-branco-e-obriga-discussao-do-iva-zero-do-be-mas-so-em-janeiro/",
+          "title": "Plenário contraria Aguiar-Branco e discute IVA zero"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/09/assembleia-da-republica-admite-iniciativa-do-be-sobre-iva-zero/",
+          "title": "Assembleia da República admite iniciativa do BE sobre IVA zero"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTjA2NF8ybTY3YlE2Sm1wZUx2X25xdG5nRTlhdEV2Ujh6bnhTRnFwWk82ZVJUbm0tUG5kbXVhUnNfVFVGWVlsOVpCbHQwczVFZlNMLXZvWUZDYjRETl9vMWY0VXlpU0dQSGswdjZNakJCY0w3bHlMYXNwa1ZTd3hTT3hBeC1SaTdRdHFjTHlPVmNKeXE0SjhqUGlMRXY3ajA4YzJ4bHdiV1FPYkxrZ21VanA4cUtTbTI5azFwamkzZlo?oc=5",
+          "title": "Parlamento contraria Aguiar-Branco e obriga a nova discussão sobre IVA zero | Impostos - Público"
+        }
+      ]
+    },
+    {
+      "title": "November wereldwijd warmste ooit; in Portugal warmste januari-november sinds begin metingen",
+      "category": "Klimaat & Natuur",
+      "lead": "Volgens de Europese klimaatdienst Copernicus was november de eerste maand ooit met een wereldgemiddelde temperatuur van meer dan 2 °C boven het pre-industriële niveau. Ook in Portugal was 2026 tot nu toe uitzonderlijk warm.",
+      "body": [
+        "November lag 2,05 °C boven het gemiddelde van november in de periode 1850-1900. Het was daarmee de warmste november ooit gemeten en ook de warmste herfst (september tot en met november) op het noordelijk halfrond.",
+        "Volgens Público kwam dat door El Niño en een verstoorde polaire vortex. De opwarming zet naar verwachting in 2027 door, ook omdat het zeewater recordtemperaturen bereikt. Klimatologische kantelpunten zouden al in 2028 kunnen optreden.",
+        "Voor het Portugese vasteland was de periode januari-november 2026 de warmste sinds het begin van de metingen. Het jaar ligt daardoor op koers om een van de warmste jaren in de Portugese geschiedenis te worden."
+      ],
+      "context": "Copernicus is de klimaat- en aardobservatiedienst van de EU. Voor wie in de Serra do Açor woont, betekent een warmer jaar meestal een langer droog seizoen en een groter risico op bosbranden. Dat is belangrijk voor de keuze van gewassen en voor het waterbeheer op een quinta.",
+      "slug": "november-wereldwijd-warmste-ooit-in-portugal-warmste-januari",
+      "sources": [
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/mundo/3097024/copernicus-novembro-mais-quente-de-sempre-supera-2c-acima-da-media#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Copernicus: Novembro mais quente de sempre supera 2ºC acima da média"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/10/azul/noticia/novembro-aquecimento-global-acima-2-celsius-vai-continuar-aquecer-2197726",
+          "title": "El Niño e vórtice polar empurraram planeta para primeiro mês acima dos 2 graus"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/2026-esta-a-caminho-de-entrar-para-a-historia-como-um-dos-anos-mais-quentes-em-portugal/",
+          "title": "2026 está a caminho de entrar para a história como um dos anos mais quentes em Portugal"
+        }
+      ]
+    },
+    {
+      "title": "Staatssecretaris waarschuwt: bosbeheerprojecten dreigen geld te verliezen door trage uitvoering",
+      "category": "Klimaat & Natuur",
+      "lead": "De staatssecretaris voor Bossen waarschuwt dat de organisaties achter de geïntegreerde landschapsbeheerprojecten (OIGP) contracten kunnen kwijtraken als ze de werkzaamheden niet uitvoeren.",
+      "body": [
+        "Volgens de staatssecretaris bestaat het risico dat de Operações Integradas de Gestão da Paisagem (OIGP) niet worden uitgevoerd zoals afgesproken. Hij riep de betrokken organisaties op: 'Executem, executem, executem' (voer uit, voer uit, voer uit).",
+        "De bron vermeldt niet om welke projecten of bedragen het gaat."
+      ],
+      "context": "De OIGP horen bij de landschapsprogramma's die na de grote branden van 2017 zijn opgezet. In brandgevoelige berggebieden, zoals rond de Serra do Açor en de Pinhal Interior, moeten ze versnipperde bospercelen gezamenlijk laten beheren: minder monocultuur van eucalyptus en den, meer brandwerende stroken en gemengd bos. Als er in uw omgeving zo'n project loopt, kan het gevolgen hebben voor uw grond.",
+      "slug": "staatssecretaris-waarschuwt-bosbeheerprojecten-dreigen-geld-",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/12/10/metade-das-entidades-florestais-nao-justificou-adiantamentos-do-prr-e-arrisca-perder-contratos-ate-ao-fim-do-ano/",
+          "title": "Florestais arriscam perder contratos por má execução"
+        }
+      ]
+    },
+    {
+      "title": "Computersysteem van ambulancemeldkamers INEM urenlang uitgevallen",
+      "category": "Samenleving",
+      "lead": "Het computersysteem van de vier meldkamers voor medische noodgevallen (CODU) van het INEM lag woensdagavond ongeveer twee uur plat. Ook de meldkamer in Coimbra was getroffen. Hulpvragen werden op papier beoordeeld.",
+      "body": [
+        "Volgens de vakbond van ambulancepersoneel (STEPH) werkte het systeem vanaf 21.30 uur niet meer. Alle vier de CODU's waren getroffen: Lisboa, Porto, Coimbra en Loulé.",
+        "De beoordeling van binnenkomende noodoproepen (triagem) moest op papier gebeuren. Dat leidde volgens de vakbond tot problemen. De vakbondsvoorzitter wil uitleg van de directeur van het INEM.",
+        "Het INEM ligt al onder vuur. Een parlementaire commissie onderzoekt de staking bij het instituut eind 2024. Een oud-kabinetschef van minister van Volksgezondheid Ana Paula Martins verklaarde daar woensdag dat hij niet had gemerkt dat die staking was aangekondigd."
+      ],
+      "context": "Het INEM (Instituto Nacional de Emergência Médica) regelt de ambulancezorg. Belt u 112 voor een medisch noodgeval, dan wordt u doorverbonden met een CODU. Voor de regio rond Tábua is dat de meldkamer in Coimbra.",
+      "slug": "computersysteem-van-ambulancemeldkamers-inem-urenlang-uitgev",
+      "sources": [
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3096994/codu-do-inem-sem-sistema-informatico-e-triagem-esta-a-ser-feita-em-papel#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "CODU do INEM sem sistema informático e triagem está a ser feita em papel"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2493/",
+          "title": "00h. Sistema informático do CODU do INEM \"em baixo\""
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2470/",
+          "title": "1h. FC Porto vence Liverpool por 2-1 em noite histórica"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/ex-chefe-de-gabinete-da-ministra-da-saude-diz-que-ana-paula-martins-foi-apanhada-de-surpresa-com-greve-do-inem/",
+          "title": "Ex-chefe de gabinete da ministra da Saúde diz que Ana Paula Martins “foi apanhada de surpresa” com greve do INEM"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNS1hnRkRJeXB5MTg2VmtRY3dfVlV6UjJBVXJzd0JBOGdZcDVHM01EX3d3ZTJNbU1scWJVRlcycTFNMXpreG9yY0l2eWdFRWI0NHY0TVpDTi1hdDJBTVNVQ1NwTE12Z18yX1RpLWFkVldwYXNnN1ZTdkhfeTdsTTQ5Qmt4MmZWOGFzTi1wem5GMHFOZnpLdEd3Sm5LVmU0amV6UGpKMl9zME9xNXpnNnA5Um5CSXhCZFY2QnFIQTMtS2UtR0hhY2lNdV9QZl9UMzJVOVZaeWNtSGd1Y2ppTWV0QVptN1RlWE9FWlMwbks3RVBuNW1LR3Q5SG1laHpoME9vVVBaWkRNMXVfTGY4bHQxV3RvOVB0MnNndTJyOWZ2MGFXaWhzOExxSkI0XzltSzNTM1Uycw?oc=5",
+          "title": "Ex-chefe de gabinete da ministra diz que não se apercebeu da marcação da greve no INEM no final de 2024 - CNN Portugal"
+        }
+      ]
+    },
+    {
+      "title": "Studie: verzorgingshuizen in het binnenland afhankelijk van liefdadigheidsinstellingen",
+      "category": "Samenleving",
+      "lead": "Volgens onderzoek van het Instituto Superior Miguel Torga in Coimbra verschilt de toegang tot verzorgingshuizen sterk per regio. In het binnenland verzorgen IPSS'en bijna alle plaatsen.",
+      "body": [
+        "Commerciële aanbieders zitten volgens de studie vooral in de grootstedelijke gebieden en in economisch sterkere regio's. In het binnenland verzorgen de IPSS'en bijna het hele aanbod van plaatsen in verzorgingshuizen.",
+        "De onderzoekers concluderen dat de toegang tot een verzorgingshuis in het binnenland daarom afhangt van de vraag of deze instellingen financieel overeind blijven."
+      ],
+      "context": "Een IPSS (Instituição Particular de Solidariedade Social) is een particuliere instelling zonder winstoogmerk, vaak een Santa Casa da Misericórdia of een parochiële stichting. Zo'n instelling wordt grotendeels met overheidsgeld betaald. Een verzorgingshuis heet officieel ERPI, in de volksmond 'lar de idosos'. In gemeenten als Tábua en Arganil zijn het vrijwel altijd deze instellingen die de ouderenzorg leveren.",
+      "slug": "studie-verzorgingshuizen-in-het-binnenland-afhankelijk-van-l",
+      "sources": [
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/estudo-do-instituto-miguel-torga-conclui-que-acesso-a-lares-de-idosos-no-interior-depende-da-sustentabilidade-das-ipss/",
+          "title": "Estudo do Instituto Miguel Torga conclui que acesso a lares de idosos no interior depende da sustentabilidade das IPSS"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/09/acesso-a-lares-de-idosos-no-interior-depende-da-sustentabilidade-das-ipss/",
+          "title": "Acesso a lares de idosos no interior depende da sustentabilidade das IPSS"
+        }
+      ]
+    },
+    {
+      "title": "Tábua verzet zich tegen zoektocht naar kwarts en veldspaat in de gemeente",
+      "category": "Regio",
+      "lead": "De gemeente Tábua heeft zich uitgesproken tegen het voortzetten van de proefboringen en tegen een eventuele winning van kwarts en veldspaat in de gemeente.",
+      "body": [
+        "De Câmara Municipal van Tábua heeft een negatief advies gegeven over de verdere prospectie (prospeção) en over een mogelijke exploitatie van kwarts en veldspaat. Dat melden Gazeta Rural en Notícias ao Minuto.",
+        "De koppen vermelden niet waar in de gemeente het onderzoeksgebied ligt, wie de aanvrager is en hoe het vervolg eruitziet. Meda de Mouros valt onder de gemeente Tábua. Het is daarom zinvol bij de junta de freguesia of de gemeente na te vragen welk gebied het precies betreft."
+      ],
+      "context": "De Câmara Municipal is het gemeentebestuur. Vergunningen voor prospectie en mijnbouw worden in Portugal door de rijksoverheid verleend, via het directoraat-generaal voor Energie en Geologie (DGEG). Het advies van de gemeente weegt mee, maar is niet doorslaggevend. Kwarts en veldspaat zijn grondstoffen voor onder meer glas en keramiek.",
+      "slug": "tabua-verzet-zich-tegen-zoektocht-naar-kwarts-en-veldspaat-i",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVXV4ZWpXX2cySHBPdGxPbkFhdDdlYklxMURrTlRaYkRZTU9NaXpCd28wR19PWW1INmNaVVQxOXJpM01xa19qWGJiSThwNXNKSnRxTXhpbkRZeGxJd2xRb2Z1NV9ZcW9oSW1JYVJ1OGVibk1KWmw0N1dWSkpFN1czOE40WkhHcFdGR19hVkZ1TlpfQ2N6LVpPVjNabTl3bGhwZjcyY0w3c1QycmxkN3J6VnNDUnVDNy1lQ1FnemJoODNaLUtIcUEwbUVkSWxnVHpUWFFaSldVSGZDdHVqaUEwdllDZ1djRDFjaGRLaWVqSl9WNDlqTWNFTURrbVVCbEE1V0hN?oc=5",
+          "title": "Município de Tábua manifesta posição desfavorável à continuidade do processo de prospeção e à eventual exploração de quartzo e feldspato no Concelho - Gazeta Rural"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXd0bXlaTjFJODRNRzFRNkRBaDBzSXQxSS1JUHdGNnZDS2o3WHJmelRiblpRYVpWdzZGS0FxY1prMFdQN3dqeVVnTmUtRTNEQkZhQTk1RmRudXJMeGc1bkM2aHN4RlJ3SGMweEdYdk8wcmdJZ1BueVRaWHk5blNfRjBPaEFwam12dmx6NGd5bHBRMkVKX0FYZi1MU0pwdVNGaXcyaktvUjYzM3VKUWtlTkg3R2s5b0xj?oc=5",
+          "title": "Câmara de Tábua opõe-se à exploração de quartzo e feldspato no concelho - Notícias ao Minuto"
+        }
+      ]
+    },
+    {
+      "title": "Kort uit de buurt: ongevallen op de IC6, Arganil wil meer opbrengst van groene stroom, belbus Oliveira do Hospital",
+      "category": "Regio",
+      "lead": "Enkele berichten uit Tábua, Arganil en Oliveira do Hospital, allemaal binnen ongeveer 15 tot 25 km van Meda de Mouros.",
+      "body": [
+        "IC6: aan het einde van de IC6 in de gemeente Tábua raakte een auto van de weg en botsten twee auto's op elkaar (CentroTV). Eerder in de week sloeg er een bestelbus over de kop op de IC6 bij Arganil. Oliveira do Hospital vraagt de regering opnieuw de IC6 af te maken.",
+        "Energie: Arganil wil dat de gemeente meer terugkrijgt van de groene stroom die op haar grondgebied wordt opgewekt. 'Wie energie produceert, moet ook welvaart creëren', aldus de gemeente. Het onderwerp kwam aan bod bij een debat ter afsluiting van honderd jaar elektriciteit in Arganil.",
+        "Spoedpost: de spoedpost (Serviço de Urgência) van Arganil was binnen vijf dagen twee keer gesloten, meldt Notícias de Coimbra. Vorige week berichtten we al over deze spoedpost.",
+        "Vervoer: het vraaggestuurde vervoer SIT FLEXI in Oliveira do Hospital, een soort belbus, heeft inmiddels meer dan 7.600 ritten geboekt gekregen."
+      ],
+      "context": "De IC6 is de snelweg vanaf Coimbra richting Tábua, Oliveira do Hospital en de Serra da Estrela. Het laatste deel is nog niet aangelegd. Ook in de gemeente Tábua bestaan vergelijkbare vraaggestuurde vervoersdiensten. Daarvoor kunt u bij de gemeente terecht.",
+      "slug": "kort-uit-de-buurt-ongevallen-op-de-ic6-arganil-wil-meer-opbr",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUG9Tb0o0MWpRU3RnVmhRaHRtRmtJb1ZKMjBSR3VhWXRybDlhU3ZBemJtc0xHSjBjamtkcERqWUZMcUJueVJYQnBoeGZTdXFsakRiY21wTXpUTTVwNDdRUWZEMTQyWWRSRlB6N3dFd0JTMS01M18wZW1lU1dxdXhGN0Qwckl1U053MkJEQl930gGOAUFVX3lxTE1Qb1NvSjQxalFTdGdWaFFodG1Ga0lvVkoyMFJHdWFZdHJsOWFTdkF6Ym1zTEdKMGNqa2RwRGpZRkxxQm55UlhCcGh4ZlN1cWxqRGJjbXBNelRNNXA0N1FRZkQxNDJZZFJGUHo3d0V3QlMxLTUzXzBlbWVTV3F1eEY3RDBySXVTTncyQkRCX3c?oc=5",
+          "title": "Carro despistou-se no final do IC6 no concelho de Tábua - CentroTV"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcGFJTUhQWEVwY3NrcmdGclE4NVAyMG9yQUdVWW9vYXdBYzVQN1BCTWJjemd4Xy1mYnJGRmswcjRxV0lpcHYybWR4cDNzcW11OHh4bjBwVG1GNTNRMXpsQVEtNk9JRVJ0OC1aZU42ODYxckJ5MjBSQ1BoWDQ2SU50dFdtQ0VxSk9mVTlkWTFfQlM1UEZxTFlhYmVn0gGaAUFVX3lxTFBwYUlNSFBYRXBjc2tyZ0ZyUTg1UDIwb3JBR1VZb29hd0FjNVA3UEJNYmN6Z3hfLWZickZGazByNHFXSWlwdjJtZHhwM3NxbXU4eHhuMHBUbUY1M1ExemxBUS02T0lFUnQ4LVplTjY4NjFyQnkyMFJDUGhYNDZJTnR0V21DRXFKT2ZVOWRZMV9CUzVQRnFMWWFiZWc?oc=5",
+          "title": "Colisão entre duas viaturas no final do IC6 no concelho de Tábua - CentroTV"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JWkxvUGtzV1l4QUJfakVCLVpoeFB4bHhMTDhxdVpaMERBYzNFaDVJX0FfQ3RZWjRmUEFYTlZnbGFnQldIOG5DZFZYcGdmVHNOSFoxX2hOM1FONnlmSlY3ZWFhQWdRdFpXQU1XQkRFeGhzRWR4SkE?oc=5",
+          "title": "Carrinha capota no IC6 em Arganil - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUpKaWcwbndpOWJtSDQza2Q4WnFjWXRxa1NwdTBjRGRaVS1nX21GeTBpelhOZ0NpcFNSckI5d3ExcnZON3BjbVdFbWVyUDZPSmpYNlh0M0daX0N1c09nd2VTeWVoNDlCZGxoUjNfNnAtZlJoUXRpRlhKaGNaUWZGdFp3em1VdnlKem9FOW5YalJybnRZbmJEN3FEVDNMVF9SNmFVblRjQ1hSWnJXWFF6NnkyVQ?oc=5",
+          "title": "Acessibilidades em destaque: Oliveira do Hospital pede conclusão do IC6 - O Jogo"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHhCNkxEZXJEY1lQMnRRb1poNkxfb3NKcDFmdTMtZnY3ZHplTTVrS2F1d2loOUZrUEZDVVdLZWRwaTNSYjBiVGhRTXRyc0J0eGJlRW9QSUpwdTFaYWtiUm9oMm1YZ21YMUtFQkRicXhJRUd1R2dDMWtOVkpNZmJaRHZzRmxDYlF4U2ZLQkQ3SjRMeEkzNjRKXzg3VjViWEnSAaQBQVVfeXFMUFNTOTZNYTNiQzlhdDQteGFfQ1F4V3NfYUNWd3pfR1dDa3Bkb1JZWTU4OVBVd1BOVUVveVZsYlZmN0kzY1c4WFhGUmM5WnJJYmJsWFBRV29GVW5tcnNVNWxORmpTLU9rRHNqdHJDb3kwdk9ORzJOQ0EzejVpYlpBaHRmaWtFenpuSGttQnJ4dXpmRjF1c0N4SHBYbUdYZUk3Mlp3d3Q?oc=5",
+          "title": "Arganil quer maior retorno da produção local de energia renovável - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzBxYTRvaVFSVmN6NHhMc1VfUEFxTk1PRmhvdVpzak1veUdXSHU1dkd6ZjhHT2p1Z1pDVzB3RXFIekhuVF92ejYzWlN3SlpIbmpBWFo1cE5kZ0RKRDFKQ0JVSkFWTEhSdmcyTF9wU25IdUJnckJTQnFXLWRkeGN6MENjYXplVS1NaVUtM1dGaDg4dw?oc=5",
+          "title": "“Quem produz energia deve criar riqueza”, reclama Arganil - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY0JaQ1dxcUlKR0piOTBkY2pKQWlvX3E2SHFoUy1zc0NXWEhhSWZKc0Itd1R6Um9RQzlkemNDVWdJRERTc0Z0TjlaYmM3bW4tRzRtaUxUUDBlWDVTdHIxZGU0cDU5d2RxQUNOUzRaaVJkSmtobVdUZTdCVzV5LUJjcTRGWmYyLWl6cjhwSDc2ckg5eWxHTHJEYlNmSHVxY1NDaEFmYVJ0OF93VHNPSnNHRk1nTEt4LXV2VjhtbU9jMzQ1Nkp1Y3MyMA?oc=5",
+          "title": "Arganil debateu o futuro da energia no encerramento do centenário da eletricidade - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3BNSXh4SjEwZ2RwN1UzbWx0Y3A4NHZpZkNYUW1sUU9oRWd0SEJ1UU5JOG1sTE0xT2JOSUVISlVKU2x4WjFxZnZTNnNYUU0wLUpBVmNla2wwLW1yQ3N2eEdjMFZheEdHM2J3M2J4TjFhQVBJN0N3aTZ5RkJWY21NcENEamk4SVNPa3VEMTBFMFhGaHhXNUE?oc=5",
+          "title": "Serviço de Urgência de Arganil fecha duas vezes em 5 dias - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNekRzZlJhZ3l0Q1NWamVGQ3p0bjVrNUlYdlR1VXJaZkNWa2JvRXhWdGRDSUJ6OXo4RjZ0cTVwcXdfZnQ1dTdqbUFVRnh3MXUzdGwxSVVqQlFhX2FfWWxyNnFVazdSRE1xU2k3N3J2VjBSMVFQdk5EYnpiMlRtUXg0VkxfcEtLWkFvWE9aVVpVOXhkdDNBc1B6WW9zdkRWbGJuMnoxX0E4MC1vd1dBSnVRNmExSm5STXRZaXl4NF9XSWlDZHFQaXhVWU1wMEpNMGFTWXBvaVBmX2wtX1NYQ194R3FKaW9sTE1DX2c?oc=5",
+          "title": "SIT FLEXI reforça mobilidade e coesão social em Oliveira do Hospital com mais de 7.600 reservas acumuladas - SAPO"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "a redação final",
+      "nl": "de definitieve tekst (van een wet), de laatste juridische en technische controle",
+      "example": "O Chega bloqueou a redação final do Orçamento do Estado."
+    },
+    {
+      "pt": "a isenção de IVA",
+      "nl": "vrijstelling van btw",
+      "example": "O projeto do BE estabelece isenção de IVA para um conjunto de bens alimentares."
+    },
+    {
+      "pt": "o serviço de urgência",
+      "nl": "de spoedeisende hulp, de spoedpost",
+      "example": "O serviço de urgência de Arganil fechou duas vezes em cinco dias."
+    },
+    {
+      "pt": "estar em baixo",
+      "nl": "plat liggen, niet werken (van een systeem)",
+      "example": "O sistema informático do CODU está em baixo."
+    },
+    {
+      "pt": "a prospeção",
+      "nl": "de prospectie, het zoeken naar delfstoffen",
+      "example": "A Câmara de Tábua opõe-se à prospeção de quartzo e feldspato."
+    },
+    {
+      "pt": "o lar de idosos",
+      "nl": "het verzorgingshuis, bejaardentehuis",
+      "example": "O acesso a lares de idosos no interior depende das IPSS."
+    }
+  ]
+}
