@@ -1,0 +1,341 @@
+{
+  "id": "2026-12-11-0626",
+  "generatedAt": "2026-12-11T06:26:35.378Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 276,
+  "intro": "De Portugese begroting voor 2027 is na dagen van procedurele chaos toch rond in het parlement. Premier Montenegro blijft het btw-nultarief op basislevensmiddelen weigeren en sluit niet uit dat hij in januari zonder begroting regeert. Voor wie kippen of ander pluimvee houdt is er belangrijk nieuws: alle pluimvee op het vasteland moet binnen blijven vanwege vogelgriep.",
+  "articles": [
+    {
+      "title": "Impasse doorbroken: eindtekst begroting 2027 goedgekeurd, Montenegro houdt rekening met noodbudget",
+      "category": "Politiek",
+      "lead": "Chega stemde alsnog in met de eindtekst van de begroting voor 2027, nadat de partij er een verklaring over het btw-nultarief aan mocht toevoegen. De premier blijft dat nultarief weigeren en zegt desnoods per maand te regeren.",
+      "body": [
+        "Het parlement heeft donderdag de eindtekst (redação final) van de staatsbegroting voor 2027 (OE2027) vastgesteld. Dat gebeurde in een extra vergadering van de begrotingscommissie. Chega had de eindtekst eerder geblokkeerd, maar trok bij nadat de partij er een verklaring over de norm voor het btw-nultarief (IVA zero) aan mocht toevoegen. Geen enkele partij maakte daarna nog bezwaar tegen de tekstcorrecties.",
+        "Eerder op de dag had parlementsvoorzitter Aguiar-Branco de tekst teruggestuurd naar de commissie, omdat die volgens hem tegenstrijdigheden en fouten bevatte die de 'interpretatie en uitvoering' in gevaar brachten. Minister van Financiën Miranda Sarmento verweet Chega 'onvoorbereidheid'. Het parlement verkortte daarna unaniem de bezwaartermijn van drie dagen naar één, zodat de begroting zo snel mogelijk naar president António José Seguro kan. Die zegt eerst het definitieve decreet af te wachten voordat hij beslist.",
+        "In het tweewekelijkse debat herhaalde premier Luís Montenegro dat hij het btw-nultarief op een pakket basislevensmiddelen (cabaz alimentar) niet zal invoeren. Die maatregel kwam van de PS en werd met steun van Chega aangenomen. Ook wil hij het belastingvoordeel voor 'gematigde huren' niet afschaffen. 'Wij gaan geen wetgeving maken', aldus Montenegro. Hij zegt wel de rest van de begroting volledig uit te voeren.",
+        "Als de begroting op 1 januari niet in werking is, zal de regering in 'duodécimos' werken: dan mag per maand maximaal een twaalfde van het budget van vorig jaar worden uitgegeven. PS-leider José Luís Carneiro zegt dat zo'n situatie de premier juist bevoordeelt, maar wil geen motie van wantrouwen indienen. In het debat kwamen ook de privatisering van luchtvaartmaatschappij TAP en de omstreden regulering van online gokken aan bod; de oppositie wijst daarbij op Montenegro's vroegere banden met casinobedrijf Solverde.",
+        "Los daarvan meldde de Eurogroep dat de Portugese begrotingsplannen in lijn zijn met de Europese richtlijnen, omdat de overheidsfinanciën bijna in evenwicht zijn of een overschot laten zien."
+      ],
+      "context": "De minderheidsregering van Montenegro (PSD) heeft voor elke wet steun nodig van de PS (centrumlinks) of Chega (radicaal-rechts). In de vorige editie stond dat Chega de eindtekst blokkeerde; dat is nu opgelost. De president kan de begroting ondertekenen (promulgar) of terugsturen.",
+      "slug": "impasse-doorbroken-eindtekst-begroting-2027-goedgekeurd-mont",
+      "sources": [
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/21h-fim-do-impasse-redacao-final-do-oe-aprovada_a1_1784695",
+          "title": "21h Fim do impasse: redação final do OE aprovada"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/economia/oe2027-redacao-final-aprovada-apos-chega-juntar-declaracao-sobre-iva-zero_n1784672",
+          "title": "OE2027. Redação final aprovada após Chega juntar declaração sobre IVA zero"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/10/parlamento-aprova-redacao-final-do-oe2027/",
+          "title": "Impasse desbloqueado. Chega recua e aprova redação final do OE2027"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/10/parlamento-aprova-reducao-do-prazo-de-reclamacoes-da-redacao-do-orcamento/",
+          "title": "Parlamento aprova redução do prazo de reclamações da redação do Orçamento"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2ctMmR1ZlR1UHN4TGVCeDA4Y3NLbnNXQjhJZ2t5YWVpQXNtVlViaFRQYTR6STFMSEQtTmZNblFidzhrNmhNNlJrUDl0MGZCdHZrTTdITHRUY21zU3hfVk1wQlUtRk1idDVmUHhLa3NyaTRFWTROTnl1RTczN1k0UGlIdFViX1FEMUQzdThURUlXUlNDZnRBSmNzWDdiYVNodW5HVWh0NkVnaXE4aUc0dThRTlJkUVZKVFQ2VUQ4US1kSGRKNjJqQjkxaDVZSGJRZnpFazZuRFVsQjQxUEFV?oc=5",
+          "title": "Aguiar-Branco devolve OE à comissão: tem contradições e lapsos que comprometem “interpretação e execução” - Público"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/politica/nao-vamos-legislar-montenegro-volta-a-rejeitar-iva-zero-nos-alimentos-e-subida-do-irs-nas-rendas_e1784577",
+          "title": "\"Não vamos legislar\". Montenegro volta a rejeitar IVA Zero nos alimentos e subida do IRS nas rendas"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/politica/debate-quinzenal-primeiro-ministro-admite-governar-sem-orcamento_v1784681",
+          "title": "Debate quinzenal. Primeiro-ministro admite governar sem Orçamento"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/10/montenegro-insiste-na-recusa-do-iva-zero-garante-que-executa-todo-o-orcamento-e-admite-duodecimos/",
+          "title": "Montenegro insiste na recusa do IVA zero, garante que executa todo o Orçamento e admite duodécimos"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSjhiZXNpdFdoNkR6UkhpRVVsb3M2cWJNSGUyckpqWmhraUxYUm1QTDNXLW51V1pvemx1TXNKQ25tS25lSGQ0bXZWUDRjSGNicmFmRGJHYVdSaHZqOUJhQXpWSjMtRXNpbDBXQ3NwU0loZEs2QXBPSERLU3Rld2JfZFJRcUZnVFVmQzdMalNzYnZtMnktX2ltYWdCQTZGVnAx0gGQAUFVX3lxTE9URjUxeWlTWG9ha1BzdzNfYVdhVERjd0s4NVFXa1NQX0J0Y2NDRWNLN0xzUjhjVTMtRFpyM2NLUklOaG5yWHVvTWI3SEZWYVJzLW9UTkJsZVhKdE1BVGRVc0hKcndEcjdkLWxhYVdmbExWU3RhQlFUMHctYVVhclNJMV9mNjItQXgxY05oZUF5Sg?oc=5",
+          "title": "Luís Montenegro admite governar em duodécimos em janeiro - Jornal de Notícias"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYjVYaFhxWTc0dy12cEc1TUM0cnV0eXF1dlJSbWM1WkFVbDRYVnQxcnpXUlUyU0c0QzNpYkJWTkxEd0lNdFdBeHVNUzJRUjFfb0lWZFhCTF9YdlJ1UDdzTm1BcVhMelFNMmh0Q0hQTVF0OXZBbkEyTnlOckJjcTRlYnlTOWRZQ3RzSzhnT0RsMkdTZTNsOG5wZ1h3TXMtVUU5WUN6SA?oc=5",
+          "title": "Ricardo Arroja: \"Castro Almeida parece saído de um filme do Estado Novo\" - Observador"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2494/",
+          "title": "2h. Carneiro diz que governação em duodécimos favorece PM"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/10/eurogrupo-assinala-que-proposta-orcamental-de-portugal-esta-em-linha-com-orientacoes-europeias/",
+          "title": "Eurogrupo assinala que proposta orçamental de Portugal está em linha com orientações europeias"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/politica/debate-quinzenal-privatizacao-da-tap-e-jogo-online-marcaram-o-debate_v1784680",
+          "title": "Debate quinzenal. Privatização da TAP e jogo online marcaram o debate"
+        }
+      ]
+    },
+    {
+      "title": "Vogelgriep: al het pluimvee op het vasteland moet binnen blijven",
+      "category": "Landbouw",
+      "lead": "De veterinaire dienst DGAV heeft een verplichte ophokplicht ingesteld voor alle pluimvee op het Portugese vasteland, uit vrees voor een vogelgriepepidemie.",
+      "body": [
+        "De Directie-Generaal voor Voeding en Veterinaire Zaken (DGAV) heeft bepaald dat alle pluimvee (aves de capoeira) op het vasteland verplicht binnen moet worden gehouden (confinamento obrigatório). Het gaat om miljoenen vogels.",
+        "Aanleiding is het toenemende aantal vogelgriepgevallen in Europa, na een rustige start van het seizoen. Macau heeft inmiddels de import van kippenvlees uit Trancoso (district Guarda) verboden vanwege vogelgriep.",
+        "Portugese media besteden ook aandacht aan de vraag of het veilig is om kip en eieren te blijven eten."
+      ],
+      "context": "De maatregel geldt voor iedereen die pluimvee houdt, dus ook voor kleine hobbyhouders op een quinta. Ophokken moet contact met wilde vogels voorkomen, die het virus verspreiden. Informatie en eventuele meldingen lopen via de DGAV.",
+      "slug": "vogelgriep-al-het-pluimvee-op-het-vasteland-moet-binnen-blij",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW1xTlhwS28zTE9URTFUUjRXem5lV2dUMVlZYmdCUGVZcklJYndFSUU3QVVxX0dxVXBuQXFlbDVTTmJxWVV5VW5jc0tmS3pXLWgxUTVNSGZTblM3ZFdLT25iSDg2SWhfZ2RPd2pGTUROaWlhbTNPdUJndEpYdEdVZ2xLZWdGQmdZc2FFbTB2dTNrY2xaaHA1LXlWT2JFQmtyNWxPOWJUakZCdmgxUFUwRnNFRQ?oc=5",
+          "title": "Portugal confina milhões de aves com medo de epidemia de gripe aviária - Jornal de Notícias"
+        }
+      ]
+    },
+    {
+      "title": "Universiteit Coimbra: beheer stuwmeren Fronhas en Aguieira moet anders om overstromingen te beperken",
+      "category": "Regio",
+      "lead": "Een werkgroep van de Universiteit van Coimbra wil dat de stuwdammen van Fronhas en Aguieira voorzichtiger worden beheerd bij hoog water, en pleit voor een nieuwe dam bij Girabolhos op de Mondego.",
+      "body": [
+        "Na eerdere wateroverlast in het stroomgebied van de Mondego heeft een werkgroep van de Universiteit van Coimbra voorstellen gedaan. De beheerprotocollen van de stuwmeren van Aguieira en Fronhas moeten worden herzien, zodat de waterstanden bij dreigende overstromingen voorzichtiger worden beheerd.",
+        "Daarnaast noemt de werkgroep de bouw van een nieuwe stuwdam bij Girabolhos 'de enige plausibele, technisch haalbare oplossing op korte termijn' om het overstromingsrisico op de Mondego te verkleinen. Hoe effectief die dam is, hangt volgens de onderzoekers af van de hoogte (cota) die voor het stuwmeer wordt vastgesteld."
+      ],
+      "context": "De dam van Fronhas ligt in de rivier de Alva bij Arganil, op zo'n 15 à 20 km van Meda de Mouros; de Alva stroomt verderop in de Mondego. De Aguieira-dam ligt op de Mondego, ruwweg 35 km ten westen. Girabolhos ligt stroomopwaarts op de Mondego, in de gemeente Seia. Het beheer van deze stuwmeren bepaalt mee de waterstanden in de hele regio.",
+      "slug": "universiteit-coimbra-beheer-stuwmeren-fronhas-en-aguieira-mo",
+      "sources": [
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/mau-tempo-grupo-de-trabalho-defende-barragem-de-girabolhos-para-mitigar-cheias-no-mondego/",
+          "title": "Mau tempo: Grupo de trabalho defende barragem de Girabolhos para mitigar cheias no Mondego"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/mau-tempo-gestao-das-barragens-da-aguieira-e-fronhas-tem-de-ser-revista-diz-grupo-de-trabalho/",
+          "title": "Mau tempo: Gestão das barragens da Aguieira e Fronhas tem de ser revista, diz grupo de trabalho"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/10/gestao-das-barragens-da-aguieira-e-fronhas-tem-de-ser-revista-grupo-de-trabalho/",
+          "title": "Gestão das barragens da Aguieira e Fronhas tem de ser revista – grupo de trabalho"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/10/grupo-de-trabalho-defende-barragem-de-girabolhos-para-mitigar-cheias-no-mondego/",
+          "title": "Grupo de trabalho defende barragem de Girabolhos para mitigar cheias no Mondego"
+        }
+      ]
+    },
+    {
+      "title": "Kort uit de buurt: spoedeisende hulp Arganil twee keer dicht, geld voor wegen in Oliveira do Hospital",
+      "category": "Regio",
+      "lead": "Lokaal nieuws uit Arganil, Oliveira do Hospital en de Serra do Açor.",
+      "body": [
+        "Arganil (ca. 15 km): de spoedeisende hulp (Serviço de Urgência) in Arganil is binnen vijf dagen twee keer gesloten geweest. Voor inwoners van de omgeving betekent dat dat ze op zulke momenten verder moeten rijden voor spoedhulp.",
+        "Oliveira do Hospital (ca. 15 km): de gemeente krijgt nog eens 3,08 miljoen euro voor het herstel van wegen. Daarnaast tekende de gemeente mee aan aanvullingen op het Gemeentelijk Noodfonds (Fundo de Emergência Municipal). Begin december riep Oliveira do Hospital ook opnieuw op tot voltooiing van de IC6.",
+        "Serra do Açor: het project 'As Pastoras Felizes' ('De Gelukkige Herderinnen') uit de Serra do Açor heeft een prijs van 25.000 euro gewonnen.",
+        "Arganil: komende zondag is Arganil gastheer van de allereerste Taça de Portugal Trail, een nationale trailrunwedstrijd georganiseerd door de Portugese atletiekbond (FPA). Reken op drukte op de wegen en paden rond Arganil."
+      ],
+      "context": "De Câmara Municipal is het gemeentebestuur. De IC6 is de hoofdweg die Coimbra met Tábua verbindt; het laatste stuk richting Oliveira do Hospital en Seia is nog niet aangelegd.",
+      "slug": "kort-uit-de-buurt-spoedeisende-hulp-arganil-twee-keer-dicht-",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3BNSXh4SjEwZ2RwN1UzbWx0Y3A4NHZpZkNYUW1sUU9oRWd0SEJ1UU5JOG1sTE0xT2JOSUVISlVKU2x4WjFxZnZTNnNYUU0wLUpBVmNla2wwLW1yQ3N2eEdjMFZheEdHM2J3M2J4TjFhQVBJN0N3aTZ5RkJWY21NcENEamk4SVNPa3VEMTBFMFhGaHhXNUE?oc=5",
+          "title": "Serviço de Urgência de Arganil fecha duas vezes em 5 dias - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlo3QU1TMkkyRkRFVWNjWEJTY0ZGOC1sS0lNc1BlV3dxaDhPczllWmFCblh5dmVVWW54UjNVanItYks5XzY5c1I5MjdpSzVESkNFemJHN3oxM29UNm56M2g2SlJ3cXpMejFSY1RtMlRhVVZWQkZ6QktUN3JtaWxkZHItTW15cDJOdUlyelFyeFFCUE1DM1ZnellBZ21BTERzS1dN0gGoAUFVX3lxTE42VE96bnQyWkZfV194SlF6UnZ5NE1ERUY3Uzd3VGJfY0NIZG5XVzN3VVBWaDdVc0dSVy1GTE9yQ2h1OUdlZmhPTWduX095QVllX0ppdjVsR3hnMnpETk42bE5mdjRhdGItQUtwbDI0aklFYlRtMXRNZDB2LWFqS1A1bGVnZHVJRlo3STM2bGwxTGdFY2h4T1ZVVE5vbzdmOTZpOVF3X3c5dA?oc=5",
+          "title": "Oliveira do Hospital recebe mais 3,08 milhões para recuperar estradas - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQVBMSjZiTGw1X1F4N0ItMHRJdzIzUTlwaGN4SU1hbjBjOHVHZTIzYTJXZER1dExMc2FtTm5fc0x5aG9FOVB0bjNEYXZHdWNSaTFJMWRSVFBtdG1nYk9hbFNfbnB1UFhmcjRqZ0hiaFhjRzkxMm9zMTFGQ2tkTXYyVjN2eDJQaWZpU1RQaWhfd2VUbjBHdHBDWnZQMHRhLWlLS1BVM0lhVkRreDI4VExNX1B2aFZySWpmem11MV91bTJUcktM?oc=5",
+          "title": "Oliveira do Hospital participa na assinatura de adendas ao Fundo de Emergência Municipal - Câmara Municipal de Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdG5pNmJLR2lXdDNaX3A1VExRZTBqT2ZoWFpzZU42dDBRd3l3SWVSRWUyNU9leUhkOUc5ZkNPMXFhdGEwbVlxVXVjdmI4b2lhOFF6anlwOFphY3VETFh5Vml4cnFCbS1RSm15cFA5NWItSl9PQWRXSDhHalA0ZnNoRlAyQ3lYNWhZQ210OW80bFFTY1lYd0dMMmdrR3FyTklkbE85UEtWaGxzRll1a1BOY3RUdnByZEJXTWFB?oc=5",
+          "title": "Acessibilidades em destaque: Oliveira do Hospital pede conclusão do IC6 - O Jogo"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmdjRTI3cHNYQjNCaEZKX0Z5SWdMWG9Fc0lzdXlJWlVtMDJJVElsUlhSeC1zTjFvTUFOcldIRTlDZU9TcUxJekNQc09LV29tTlkzR1dybEpnd1Q5R3NOYjRUZWtHdmxKZTNDZVdNM2h2U2RCRHV5TkFya1htOGRSVGZDa0hrV25HUnpvdjMzNVNhVEJXR2liZFBOYUREenVUTmlmWTFDUVBZMUQzcVRmMjFR0gG3AUFVX3lxTFBETmRZZ0pQQjBUR3ZVaVF6TGdMU1A2aFRlcVQzRlNsbGtEdVVhRjVoLTBjS2pTbGVoWXhqQWE2OU4xYzlzaXJyamo5d2VULTlVSXMwTm8zQjlBMUZiVGJ3RDAxSUg2czMtX2J1X2JUd3B4Nk9qM1doZk9iNWNpNUVyXzlTand0bTE5dEFCc0tOaXYwdkMwRF80akdGN1lxQVRzUTJLWHpRZDIySXEtZ1hZNDRSQURjSQ?oc=5",
+          "title": "Projecto “As Pastoras Felizes”, da Serra do Açor, conquistou prémio de 25 mil euros - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaUdjb1hselZIWVpGU0RUZGI2NUN4YXVoSV9zVXVfS1NXT0hsNXJUc3lzTmZHV1M2dnJFdnZhR3RNajU2OEZreFgyWXZlcFR4M1IxTFJBNkpSSWhUOENDWW5reXhTMkp1V0MxaGF5QVZJcWFORmtjbkRTR3o3LTlsT01sNXBCd2x2a0Q4NHowRkRhSW1NZTZhV1dOX1FHSjBENmV4U21KSkVpdTRNRU42QWExUHFzc2sxSy16cmdBV3htMHZHaS13dzNkSUFBSVk?oc=5",
+          "title": "Arganil inaugura a primeira Taça de Portugal de Trail organizada pela FPA este domingo - Federação Portuguesa de Atletismo"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVEdZQkpvaFJCOWNQenJSWld4bDZ5d1NuVjY2MGI1QXY3QnFjcF93aE5BeENIc1NYY0Q2czd0LXVJWEhWSXBOTWpBZ2ZlaXlvZk5MS0IxMVpObU1GcXJXeTdYcDR5eVpiZFFKRnpnT0t3NE9CeTYydzhnRmkwVmE0eDRnSEYtMzVYZU5QaEZIZ21IaDVlS2xHTTFfNllDdkc0dUkzaThNNVp3MmtCeHR6QURmaTJEVi1jVjUyQ3ZwbEVrNVktR0E5MFFEUQ?oc=5",
+          "title": "Arganil inaugura a primeira Taça de Portugal de Trail organizada pela FPA já neste domingo - Diário de Coimbra"
+        }
+      ]
+    },
+    {
+      "title": "Minister van Volksgezondheid weigert af te treden; verpleegkundigen staken",
+      "category": "Samenleving",
+      "lead": "Ana Paula Martins erkent fouten tijdens een staking bij de ambulancedienst INEM, maar ontkent 'opzettelijke nalatigheid'. Verpleegkundigen leggen vandaag het werk neer.",
+      "body": [
+        "Minister van Volksgezondheid Ana Paula Martins is gehoord door de parlementaire onderzoekscommissie naar het INEM. Ze gaf opnieuw toe dat er tijdens een staking bij het INEM fouten zijn gemaakt, maar wees 'opzettelijke nalatigheid' van de hand. Aftreden 'gaat niet gebeuren', zei ze.",
+        "Vandaag houden verpleegkundigen een dag staking voor hogere salarissen en meer personeel. Dat kan gevolgen hebben voor afspraken in ziekenhuizen en gezondheidscentra."
+      ],
+      "context": "Het INEM (Instituto Nacional de Emergência Médica) coördineert ambulances en het noodnummer 112 voor medische hulp. In de vorige editie meldden we een urenlange storing van het computersysteem van de meldkamers; dit is een apart onderzoek naar de gevolgen van een eerdere staking.",
+      "slug": "minister-van-volksgezondheid-weigert-af-te-treden-verpleegku",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2471/",
+          "title": "1h. Min. Saúde recusa demissão e rejeita negligência no INEM"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/2h-ministra-da-saude-volta-a-admitir-falhas-na-greve-do-inem-mas-nega-negligencia_a1_1784732",
+          "title": "2h Ministra da Saúde volta a admitir falhas na greve do INEM mas nega negligência"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3097722/ministra-admite-falhas-na-greve-do-inem-mas-rejeita-negligencia-deliberada#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Ministra admite falhas na greve do INEM mas nega \"negligência deliberada\""
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYWFFbmxhLWViMjJDOU1vTzl6MUU0WjRNa2xaS3RRUzFheTg1ZVBuV2kwVUZJZkRGUHlkd3NTMEwyNktPRVVId05SUWtFVFQzSlpiYXB6QUw5RUxyVWZPbFFpNElrYjdDS3dxcVZrcXo3cjFBR1FlXzhaeGtuMld2OWxkUUFNV3VfOUc0b0JqMXBVR28wZFBQRnI2UGVfTV8tby1rWk9xMDlfOGV5ZEowMjgzd3FqbXp3eXFOLXY3a1lvcnI3UHk1d0tvTlh4dVpfZkQwMjRzUHRYcUNNSVVlUVU0Y1lGNEI5b3pfZ0tRSWc5dw?oc=5",
+          "title": "Ministra da Saúde diz que apresentar a sua demissão \"não vai acontecer\" - CNN Portugal"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/5h-enfermeiros-cumprem-um-dia-de-greve-por-melhores-ordenados-e-mais-profissionais_a1_1784742",
+          "title": "5h Enfermeiros cumprem um dia de greve por melhores ordenados e mais profissionais"
+        }
+      ]
+    },
+    {
+      "title": "Parlement stemt in met extra heffing van 33% op overwinsten van oliebedrijven",
+      "category": "Economie",
+      "lead": "Oliebedrijven betalen 33% over het deel van hun belastbare winst in 2026 dat meer dan 20% boven het gemiddelde van de twee voorgaande jaren ligt.",
+      "body": [
+        "De Assembleia da República heeft een voorstel van de regering aangenomen voor een tijdelijke 'solidariteitsbijdrage' van de oliesector (CSTSP). De heffing bedraagt 33% over het deel van de belastbare winst in 2026 dat meer dan 20% hoger is dan het gemiddelde van 2024 en 2025.",
+        "In een ander energiebericht meldt toezichthouder ERSE dat de handelsmarges op aardgas voor consumenten in 2025 licht zijn gestegen en boven het niveau van begin 2021 liggen."
+      ],
+      "context": "ERSE is de Portugese energietoezichthouder, die onder meer de gas- en elektriciteitsmarkt voor huishoudens volgt.",
+      "slug": "parlement-stemt-in-met-extra-heffing-van-33-op-overwinsten-v",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/10/parlamento-aprova-contribuicao-de-33-sobre-lucros-extraordinarios-das-petroliferas/",
+          "title": "Parlamento aprova contribuição de 33% sobre lucros extraordinários das petrolíferas"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/10/margens-comerciais-do-gas-natural-aumentam-em-2025-e-superam-niveis-de-2021/",
+          "title": "Margens comerciais do gás natural aumentam em 2025 e superam níveis de 2021"
+        }
+      ]
+    },
+    {
+      "title": "Lichtspoor aan de hemel was een neerstortende Chinese raket",
+      "category": "Samenleving",
+      "lead": "Donderdagavond zagen mensen in heel Portugal vuurballen door de lucht trekken. Volgens de luchtmacht ging het om resten van een Chinese raket die terugkeerden in de atmosfeer.",
+      "body": [
+        "De Proteção Civil (civiele bescherming) kreeg donderdagavond meldingen van objecten die in de lucht uiteenvielen boven het vasteland. Op sociale media verschenen beelden uit allerlei delen van het land.",
+        "De Portugese luchtmacht verklaarde dat het ging om de 'terugkeer in de atmosfeer' van een rakettrap van het Chinese type CZ-2F. Er was volgens de luchtmacht geen gevaar en er zijn geen incidenten gemeld."
+      ],
+      "context": "",
+      "slug": "lichtspoor-aan-de-hemel-was-een-neerstortende-chinese-raket",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/00h-objetos-em-desintegracao-no-ceu-serao-de-foguetao-chines/",
+          "title": "00h.Objetos em desintegração no céu serão de foguetão chinês"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/4h-rasto-de-luzes-no-ceu-era-foguetao-chines-que-se-desintegrou_a1_1784739",
+          "title": "4h Rasto de luzes no céu era foguetão chinês que se desintegrou"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/pais/objetos-em-desintegracao-na-atmosfera-visiveis-em-portugal-continental_n1784708",
+          "title": "Objetos em desintegração na atmosfera visíveis em Portugal Continental"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/tech/3097716/fenomeno-luminoso-estara-associado-a-objeto-espacial-diz-forca-aerea#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "\"Fenómeno luminoso\" estará associado a objeto espacial, diz Força Aérea"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDg2R1dfLWZYQkl6WndHOE1fODZLc19yOUV6aDhicnlPVG5Uem41MFN5blNCb3lEZXpESS1OQkpCbWJmMjhSX0g3RDRPUU13ZXlrRzNaQU1YamFSU0tMOTVzQVJBc1dia3ppVEIxeWsweURINVplXzI2WjFwSDlzdHFNTzJjTTl4eDJpbUtOa3RtcHpKVXNEMXRMLUg2VUpwQUln0gGoAUFVX3lxTE0tSHowRFFSZXpVbmluamRhdE9WdjBuLTZjNWFZdWZMX0VyV1NPdUpBZFR2YmNlZDhaMEZialZQUlZlN0hwbHJwLVlBQ3NvdnRycnpaWnFpbGNpb1BsWmgyRzNJNzQ2Z3NGc2ROTFEzVWtIZXlESG1NcUlxNkI4UlFmMXpxVlFwLVg2c0VDbVo1ZmVMZWlLWXRhYnpYT2lxVWtkRHNoeEduQQ?oc=5",
+          "title": "Lixo espacial ou meteoro? “bolas de fogo” cruzam os céus de Portugal - Pplware"
+        }
+      ]
+    },
+    {
+      "title": "Amazon krijgt in 2027 een eigen Portugese webwinkel",
+      "category": "Economie",
+      "lead": "Amazon heeft bevestigd dat Amazon.pt in 2027 van start gaat.",
+      "body": [
+        "Portugal krijgt volgend jaar een eigen Amazon-webwinkel, Amazon.pt. Tot nu toe bestellen Portugezen meestal via de Spaanse site. Bedrijven die via het platform willen verkopen, kunnen zich al voorbereiden.",
+        "Wanneer in 2027 de winkel precies opent, is nog niet bekend."
+      ],
+      "context": "Voor wie in het binnenland woont, is online bestellen vaak de makkelijkste manier om aan gereedschap en materialen te komen.",
+      "slug": "amazon-krijgt-in-2027-een-eigen-portugese-webwinkel",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3dHMXJjLS1ZTDBuTU9ldDN4andBNmtJYTNrcEtLaEJ3UkVKTHUzX05uMGxsZzlDb0ZRNE5UVHRINHdPNkJncG9HMWlTSFh4UzhOQzYyeE9KTWxJc3JCTlRGeURIOFQ1VE9DMDlvSmNQbjFUQzZRU3FCNGhEMnpWeXd4LTRtX2R4bHg2VmtOZEs2aGJBUU8tdlFDcHpwS0dZSHB4eDk4bmdBWmVJ?oc=5",
+          "title": "Amazon.pt chega em 2027: Portugal vai ter loja online própria - Público"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "aves de capoeira",
+      "nl": "pluimvee (kippen, eenden enz.)",
+      "example": "A DGAV determina o confinamento obrigatório de todas as aves de capoeira."
+    },
+    {
+      "pt": "confinamento obrigatório",
+      "nl": "verplichte ophokplicht / verplichte opsluiting",
+      "example": "O confinamento obrigatório aplica-se a todo o Continente."
+    },
+    {
+      "pt": "governar em duodécimos",
+      "nl": "regeren met maandelijks een twaalfde van het oude budget",
+      "example": "O primeiro-ministro admite governar em duodécimos em janeiro."
+    },
+    {
+      "pt": "o cabaz alimentar",
+      "nl": "het pakket basislevensmiddelen",
+      "example": "Montenegro rejeita o IVA zero no cabaz alimentar."
+    },
+    {
+      "pt": "o serviço de urgência",
+      "nl": "de spoedeisende hulp",
+      "example": "O Serviço de Urgência de Arganil fechou duas vezes em cinco dias."
+    },
+    {
+      "pt": "as cheias",
+      "nl": "de overstromingen / het hoogwater",
+      "example": "A barragem pode reduzir os riscos de cheias no Mondego."
+    }
+  ]
+}
