@@ -1,0 +1,352 @@
+{
+  "id": "2026-12-12-0626",
+  "generatedAt": "2026-12-12T06:26:51.821Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 271,
+  "intro": "Goed nieuws aan de pomp: diesel en benzine worden volgende week goedkoper, ook al verkleint de regering de belastingkorting op brandstof. De gemeente Tábua verzet zich tegen verdere proefboringen naar kwarts en veldspaat, en de regering wil veel meer gecontroleerd branden om bosbranden te voorkomen. Landelijk gaat het verder over een grote onderwijshervorming, een geroyeerd Chega-parlementslid en de zorg. Vandaag wordt in achttien steden gedemonstreerd voor betaalbare woningen.",
+  "articles": [
+    {
+      "title": "Gemeente Tábua tegen verdere zoektocht naar kwarts en veldspaat",
+      "category": "Regio",
+      "lead": "De gemeente Tábua heeft zich uitgesproken tegen het voortzetten van het onderzoek naar kwarts en veldspaat in de gemeente, en tegen een eventuele winning.",
+      "body": [
+        "De gemeente Tábua (Município de Tábua) heeft een negatief standpunt ingenomen. Het gaat om de voortzetting van een prospectieproces (prospeção) naar kwarts en veldspaat binnen de gemeentegrenzen. Ook een mogelijke latere winning (exploração) van deze delfstoffen wijst de gemeente af. Dat meldt het blad Gazeta Rural.",
+        "De beschikbare berichtgeving noemt niet om welk gebied binnen de gemeente het precies gaat en ook niet welk bedrijf het onderzoek uitvoert. Ook de argumenten van de gemeente zijn nog niet bekend. Omdat Meda de Mouros zelf in de gemeente Tábua ligt, is het de moeite waard om dit dossier te volgen."
+      ],
+      "context": "Voor de opsporing en winning van delfstoffen is in Portugal een vergunning van de staat nodig, via het directoraat-generaal voor Energie en Geologie (DGEG). Gemeenten geven advies, maar beslissen niet zelf. Een negatief advies van de Câmara Municipal weegt wel mee. Kwarts en veldspaat worden onder meer gebruikt in de glas- en keramiekindustrie.",
+      "slug": "gemeente-tabua-tegen-verdere-zoektocht-naar-kwarts-en-veldsp",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVXV4ZWpXX2cySHBPdGxPbkFhdDdlYklxMURrTlRaYkRZTU9NaXpCd28wR19PWW1INmNaVVQxOXJpM01xa19qWGJiSThwNXNKSnRxTXhpbkRZeGxJd2xRb2Z1NV9ZcW9oSW1JYVJ1OGVibk1KWmw0N1dWSkpFN1czOE40WkhHcFdGR19hVkZ1TlpfQ2N6LVpPVjNabTl3bGhwZjcyY0w3c1QycmxkN3J6VnNDUnVDNy1lQ1FnemJoODNaLUtIcUEwbUVkSWxnVHpUWFFaSldVSGZDdHVqaUEwdllDZ1djRDFjaGRLaWVqSl9WNDlqTWNFTURrbVVCbEE1V0hN?oc=5",
+          "title": "Município de Tábua manifesta posição desfavorável à continuidade do processo de prospeção e à eventual exploração de quartzo e feldspato no Concelho - Gazeta Rural"
+        }
+      ]
+    },
+    {
+      "title": "Brandstof volgende week goedkoper, ondanks kleinere belastingkorting",
+      "category": "Economie",
+      "lead": "De regering verkleint vanaf maandag de korting op de brandstofbelasting ISP. Toch dalen de prijzen van diesel en benzine volgende week, die van diesel flink.",
+      "body": [
+        "Vanaf maandag geeft de regering minder korting op de ISP, de belasting op diesel en benzine. Die korting werd eerder ingevoerd om de hoge brandstofprijzen te dempen.",
+        "Toch gaan de pompprijzen in de week van 14 tot 20 december omlaag, melden onder meer ECO, RTP en de automobielclub ACP. Vooral diesel (gasóleo) wordt duidelijk goedkoper, maar ook benzine daalt.",
+        "De daling volgt op een scherpe val van de olieprijs. De Europese referentie-olie Brent zakte op vrijdag meer dan 6 procent, naar het laagste niveau sinds augustus."
+      ],
+      "context": "De ISP (Imposto sobre os Produtos Petrolíferos) is de accijns op brandstof. In Portugal worden de pompprijzen elke week op maandag aangepast. Ze volgen de olieprijs van de voorgaande week. Op het platteland, waar men zonder auto weinig kan, merkt men dit direct in de portemonnee.",
+      "slug": "brandstof-volgende-week-goedkoper-ondanks-kleinere-belasting",
+      "sources": [
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSmxMMmpNcEh5YkNMX2pvWV94X0prQXREdXF1eWV5OUQ1UDMyYnJhamNrQnYwcFZfS1pnVGJYdVVQckVEZ0w4cW56cHpKOHpzeEwtajcybkx2RHdaN3FTUmdYOGZ6ODNMay1BZGJpdlJHRlRpZWM3ZkhQQ2NZTXFfeWFOZFVuYlY0LS11aVRhM3lyemFPQmRyTmlOTFBkcEZDYTNsZDJ2Z1BoTG9DbUppQU9fdEtoU29wTkJQTmh2eC14RXQwdTNxZG9Yc19fZU9Gd1FIcXEtZElWS1BOS05qV2lLTkRnMWctRHNZSg?oc=5",
+          "title": "Governo reduz desconto no ISP do gasóleo e da gasolina a partir de 2.ª feira - CNN Portugal"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOajJWMHVZbHJUM25LVDhVTXI1NjBXcDRPTW5yUWEwOXdLaURMOGFnYWx0ekFQaGMxQnpSUkNyR0owSGhzNW9oTXNSSVhEbGRoTVBuMFczR1lmQzl3TXdLX25XNDNyX0thVk9lWGFtbURzbm4yOVUtYUxnei1mQTVzaXBUMEc0c2tseEJnLVRUM1UzQlBQbV9fVElWRkFjOEpVNC1mLTJvbnU?oc=5",
+          "title": "⛽Combustíveis vão descer na próxima semana. Gasóleo vai ter queda acentuada - ECO"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/11/ativo-do-dia-petroleo-tomba-mais-de-6-para-minimos-de-agosto/",
+          "title": "Ativo do dia: Petróleo tomba mais de 6% para mínimos de agosto"
+        }
+      ]
+    },
+    {
+      "title": "Regering wil veel meer gecontroleerd branden in de bossen",
+      "category": "Klimaat & Natuur",
+      "lead": "Volgens de staatssecretaris voor Bossen moet Portugal het gecontroleerd branden flink uitbreiden. Zo wil hij de brandstof in bossen verminderen en meer ruimte maken voor begrazing.",
+      "body": [
+        "De staatssecretaris voor Bossen zei dat Portugal het gebruik van gecontroleerd vuur (fogo controlado) aanzienlijk moet vergroten. Daarmee wil men aaneengesloten bosgebieden onderbreken en de hoeveelheid brandbaar materiaal verminderen. Zo kan een bosbrand minder makkelijk om zich heen grijpen.",
+        "Een bijkomend doel is meer grond geschikt te maken voor begrazing. Volgens de staatssecretaris werd in de periode 2018-2024 gemiddeld minder dan 2.500 hectare per jaar zo behandeld. Dat wil de regering intensiveren.",
+        "Ook het weer verandert: na een reeks droge dagen komt de regen volgens de verwachtingen woensdag 16 december terug op het vasteland."
+      ],
+      "context": "Bij gecontroleerd branden worden onder gunstige weersomstandigheden en onder toezicht kleine stukken struikgewas of ondergroei afgebrand. Dit gebeurt meestal in de winter. In berggebieden zoals de Serra do Açor speelt dit een rol bij brandpreventie, net als begrazing door geiten en schapen. Particulieren mogen niet zelf zomaar branden: voor het verbranden van snoeiafval geldt een meld- of vergunningsplicht.",
+      "slug": "regering-wil-veel-meer-gecontroleerd-branden-in-de-bossen",
+      "sources": [
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/governo-quer-aumentar-significativamente-areas-submetidas-a-fogo-controlado/",
+          "title": "Governo quer aumentar significativamente áreas submetidas a fogo controlado"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/chuva-regressa-a-portugal-e-ja-ha-um-dia-marcado-para-a-mudanca/",
+          "title": "Chuva regressa a Portugal e já há um dia marcado para a mudança"
+        }
+      ]
+    },
+    {
+      "title": "Grote onderwijshervorming: vier richtingen in het voortgezet onderwijs verdwijnen",
+      "category": "Samenleving",
+      "lead": "De regering heeft besloten de vier wetenschappelijk-humanistische richtingen in de bovenbouw af te schaffen. De minister vraagt een breed politiek akkoord, maar de lerarenbond protesteert.",
+      "body": [
+        "De regering heeft het einde goedgekeurd van de vier zogenoemde cursos científico-humanísticos in het secundair onderwijs (ensino secundário). Volgens berichtgeving krijgt de bovenbouw in plaats daarvan vijf verplichte vakken. Wiskunde en een vreemde taal behoren tot de punten die in de media worden genoemd.",
+        "Minister van Onderwijs vindt dat de veranderingen geen revolutie zijn. Hij vraagt om een 'breed consensus' tussen de partijen om het onderwijs te hervormen.",
+        "De lerarenvakbond Fenprof wil niet dat leerlingen en leraren 'proefkonijnen in experimenten' van de regering worden. Ook schooldirecteuren reageren kritisch: 'men moet de leraren niet voor de leeuwen gooien'."
+      ],
+      "context": "Het ensino secundário omvat de laatste drie jaar van de middelbare school (10e tot 12e jaar). Tot nu toe kozen leerlingen voor een algemene richting, zoals Wetenschappen en Technologie of Talen en Humaniora, of voor een beroepsgerichte opleiding. Fenprof is de grootste lerarenvakbond.",
+      "slug": "grote-onderwijshervorming-vier-richtingen-in-het-voortgezet-",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMFBFejRPLW8xSDdld0I4MHdqbmpzUk9CRDBWOGZLM2tWdFVLYjN6S3NxTldNM2w3d08wOEliYVZsUGY1dG15RWZLVkFIbU1VQ0J6Z2hoRERZSTBTaG9sOHdPWmNQdmxnRy1sR3JGWjFiWmRjZjhSUThQNFR4WFRvUHY5aXVjTkZXS2YtN3lVby0tZldoTkVwRDVrWnE4bmt2a2pKQngzTW9XUWtnWUtkaFhBMDluNE93VWlINzF4a0sySGVvLURKSmdueVdCV1gwMGpR?oc=5",
+          "title": "Mudanças na Educação. Governo aprova fim dos quatro cursos científico-humanísticos do secundário - RTP"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/5h-ministro-da-educacao-pede-consenso-alargado-para-reformar-ensino_a1_1785021",
+          "title": "5h Ministro da Educação pede \"consenso alargado\" para reformar ensino"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM3htQkJBUHNpVUFoUG9pQzhjZ1g5VHIwaWVrRnhPSkRlTkFMRjlSSE12VE5aTjhtczJaSGlETWFYNXlOZ3dYMWVzeTBLUy04X0M0Tmtrc2FDOEtBR0VNT3VJQWk4YUNZdDRFT2pmcUxHVjB6YW5veGxhS0hKd3NYaGp2MXhkS1ZpSVVjbHV0akZRWC1WSndmS2dSbGF6OVpZd1RSYmYtVU9qTXhOTzhaMDJIWmlzMDUxWlRPeU02Q0IzVTNmTGtQX3o5SXNtWW01c2RhZm9sT1MzcFNkNkVkeXpSaFZfODdSWF9TNkd0SnotZ3NSOTVwT1dzYnA3UjItR3c?oc=5",
+          "title": "Fenprof recusa que alunos e professores sejam \"cobaias em experiências\" do Governo - CNN Portugal"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2522/",
+          "title": "3h. Polícia Municipal monta barreiras na Praça do Município"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2472/",
+          "title": "1h. Bruno Nunes acusa Ventura de pedir carta de renúncia"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CZk9JRDBJM3ZQQXBOS1BJNHF5REVvcW0yTFZfa19meEs4V2htOWpzTU9yeHVQQ3EwcHp3SlJZaHBOMENYVjdhc3B3dHlpakZmUG1iVURQM09ONElpbk0yYW55QnJpUzdXcnIzM1pPbkY2SVBpUHF3?oc=5",
+          "title": "Matemática obrigatória - CNN Portugal"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wOS1tZjhuR285dC1zWWk0S2Z1a0FZeEhOMWs4b2pKNUtZZ2ZDeWNoREU0dmEzdGJ2ekl4SV96NzBtV09JSFUxVGhDTHZiQ3g4c0p2THNGOVJSdll1a29IT040NHRsenlTRTJN?oc=5",
+          "title": "Língua estrangeira - CNN Portugal"
+        }
+      ]
+    },
+    {
+      "title": "Chega royeert parlementslid Bruno Nunes; partij laat ook begroting Lissabon sneuvelen",
+      "category": "Politiek",
+      "lead": "Parlementslid Bruno Nunes stapte uit de fractie van Chega en beschuldigde partijleider André Ventura. Daarop werd hij uit de partij gezet.",
+      "body": [
+        "Bruno Nunes verliet de parlementsfractie (bancada) van Chega. Hij beschuldigde André Ventura ervan dat die van hem eiste een 'ontslagbrief zonder datum' te ondertekenen. Chega zette hem daarop uit de partij en verbiedt hem zeven jaar lang opnieuw lid te worden. Nunes weigert zijn zetel als parlementslid op te geven en blijft dus in het parlement.",
+        "Ventura reageerde met: 'Het was niet onze beslissing. Ik betreur dat het gebeurt.'",
+        "Chega was deze week ook beslissend in Lissabon. Op aanwijzing van Ventura stemde de partij samen met de oppositie tegen de begroting van burgemeester Carlos Moedas. Daardoor moet de stad voorlopig werken met de begroting van 2026. Volgens RTP komt ook de geldoverdracht in januari aan de 24 freguesias (deelgemeenten) van Lissabon in gevaar.",
+        "Over de landelijke begroting voor 2027 is er nieuws sinds de vorige editie. Het decreet is gepubliceerd in het parlementsblad en gaat naar verwachting dinsdag naar president António José Seguro om te worden ondertekend (promulgação)."
+      ],
+      "context": "Chega is de rechts-populistische partij van André Ventura en de grootste oppositiepartij in het parlement. Carlos Moedas (PSD) is burgemeester van Lissabon. Zonder goedgekeurde begroting mag een gemeente alleen beperkt uitgeven op basis van het vorige jaar.",
+      "slug": "chega-royeert-parlementslid-bruno-nunes-partij-laat-ook-begr",
+      "sources": [
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQmY3eVV2UHpTd1FKazY2V01ZN2xIbXBWUXpGRHZfMTBZbnNvVzBmOE1YeFZVQWFweHFXY1FnLTVFTURrRExvN2hKZGszNEx4T0tDaV9WVWo5U2V0NGVrVmZXTWRjZm1oY0tORG5BT2tScFp0d2tZNXVlbkZXdUdiUzJFckRpWVQ1UFczNjZkTXVaMHR1RThFWWVBNnFDUDIwVkJGZUlWRDJVckIxVG9sZVNfZnJlclNhX2R1OUpPWlFya0g4cThyRndqcHd2NW8wXzV2WUpLNXltZ000amFRbnZsaklvWHpsY1E?oc=5",
+          "title": "Chega expulsa Bruno Nunes do partido e proíbe-o de voltar durante sete anos - CNN Portugal"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYXk4dGoxa05OMXBKRXRkbFZDWlIzZzBHUzZmMDBxNTJQWWpBMXFsMTJObUtFY29mZWFCQlBQVkNLR1dTUWw5NWlNOURIbWQ5NEluWVVHM0VGc1V4YXEtYjlRUUlCWDVEQmJaalF4WDU2b3Y5R3BaTWpDU1VnVmVDRklUSHlCQ2VVTEI1M1VOajhqUm1INVJqa01Kb2dnWVdDY1RLci1zdXVvUUlmWEdEMWN5Q2FqU18yRmVrMkxpNFVNblBRalpjVFRJS3gxdU9VaWpRSXY1V0tNWmp6ODR1VWNUSDlQc0JDRkRmUjU1MjZIWGNqTHlTVHQwQVBSTHZxV0RFSFktQQ?oc=5",
+          "title": "Bruno Nunes acusa Ventura de lhe ter exigido que assinasse uma \"carta de renúncia sem data\" - CNN Portugal"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa2lpRXA3MW1mWkVWTFNRa01jS1JXbkNZeXMyNHBZOUlqWmNvRVM2X2dZdnZfTjJoTnZBaC05dHZ2M2VGYl95V3pRNkxaNllhelhoMDdoRHBqeEVpdDJNUWM5SHMxcnhVeEdXdktXYVBrMi1DTnZhMjVSdXFfT3ptbTd6RlV0SGp5VmFWNU9qV1hiOGdLcXdtbVZHT3RQb0NQREpfRUlhZWdnenluZHlNcnM3dkcxV1ltdWRmbGo4cFhLSi03QTRPSEln?oc=5",
+          "title": "Bruno Nunes deixa bancada do Chega, faz acusação a Ventura e acaba expulso do partido - Público"
+        },
+        {
+          "name": "CNN Portugal",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORG8zVjVCeE52R3p1a044NlBEbzBZdk5LZ3NHM2NVYktMUjJGVHhoeDZtMThlM2N0bHVnM1Q0R0dzU2VBRG41RGdCOG95WTlKVktsaFAtN0ZPZy15YnNfQkJKQXBBMDVFV3RQNTVQM1VKZ0k5bDBiMlVzaTlZUFpLYmU2MFpxUFltNGRCNWJPVldHNE1LM1VHRVFEb194WUlTZy1nOGVkcWNjYnNIdkpORXlYY3Faa2l5SHJNZDk3cldCd2hraDlVM1BBQ09IalIwa19kOGYxcWhnWFBPR3F6dDhCRjE3TGZ1Tkdqd1hoMm9iRWl0ZUpSQmJEaWkxU0ZNQkN1N0NVLWUxdzRLVlE?oc=5",
+          "title": "\"Não foi uma decisão nossa. Lamento que aconteça\": Ventura reage à saída de Bruno Nunes do partido - CNN Portugal"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2472/",
+          "title": "1h. Bruno Nunes acusa Ventura de pedir carta de renúncia"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMnNVc2V6bnA2NjYyR0NwNUFWbTAxYURZcmctVjNkaTdiYk5IQ0puZjBIU24ySUd0QWI2Q3M3T3k0UjRGdzNhaGtoMU4yRTJvYVQtMFRUTHZrUVRBU19WMWdDeXU2MmxKZlZmYjBwbTJEX2NWdGV2UnFIUlBmRE9teVVUZ3g5cmgzLVRSMUoyYmlwVHAxSEN6V1drTmlwa3ZfQlhpQ0RVR085NUZ5YjYxQ0hOc3V6blk?oc=5",
+          "title": "Com orçamento vetado, Moedas tem de seguir contas de 2026 mas (afinal) sem duodécimos - Público"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/descodificador/chega-trava-orcamento-de-lisboa-quais-as-implicacoes-do-chumbo-na-gestao-da-camara/",
+          "title": "Chega trava orçamento de Lisboa. Quais as implicações do chumbo na gestão da Câmara?"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/11/decreto-do-oe2027-publicado-no-diario-da-assembleia-da-republica/",
+          "title": "Decreto do OE2027 publicado no Diário da Assembleia da República"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZTVVbWpvdU9uVGhxLWlMWjJqR3dZeGdNNWZEYTdaZ0xSRlktLXZOSS10cUtQQWdzY2NZbXdsd24wNVNBT0VjMjdBRFRBY0pCZUYtQVd4d0RlSl8wM3lfcGpTaE0tRi00ZDkwZ19sT19hMTh3bUY3MDBaVnFZend6Yi1VTmRKaFpxR3BXakxwa0tVQk9TbFI0eHlKbF9TUTZQY09jVDVreG9saXlKSzIzeHJFR0Z2SWNMdVc0?oc=5",
+          "title": "OE2027. Redação final aprovada após Chega juntar declaração sobre IVA zero - RTP"
+        }
+      ]
+    },
+    {
+      "title": "Zorgpact: huisarts voor ruim 95% van de inwoners; verpleegkundigenstaking breed gevolgd",
+      "category": "Samenleving",
+      "lead": "President Seguro presenteerde een rapport met 300 voorstellen voor een 'Zorgpact' tot 2030. Volgens hun vakbond deed ruim 60% van de verpleegkundigen mee aan de staking.",
+      "body": [
+        "Het rapport voor een toekomstig Zorgpact (Pacto da Saúde) bevat 300 voorstellen die tot 2030 moeten worden uitgevoerd. Prioriteiten zijn meer huisartsen (médicos de família) en kortere wachttijden voor consulten en operaties. Verder gaat het om meer zorg dicht bij huis, betere waardering van zorgpersoneel en meer preventie. Het doel is dat meer dan 95% van de gebruikers een vaste huisarts heeft.",
+        "De staking van verpleegkundigen, waarover we in de vorige editie schreven, werd volgens de vakbond door meer dan 60% gevolgd."
+      ],
+      "context": "De SNS (Serviço Nacional de Saúde) is de Portugese nationale gezondheidszorg. Op het platteland is het tekort aan huisartsen en artsen voor de spoedeisende hulp goed merkbaar, zoals bij de herhaalde sluitingen van de spoedpost in Arganil.",
+      "slug": "zorgpact-huisarts-voor-ruim-95-van-de-inwoners-verpleegkundi",
+      "sources": [
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/11/pacto-da-saude-quer-reduzir-listas-de-espera-e-garantir-medico-de-familia-a-mais-de-95-dos-utentes/",
+          "title": "Pacto da Saúde quer reduzir listas de espera e garantir médico de família a mais de 95% dos utentes"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/3h-greve-dos-enfermeiros-sindicato-fala-em-60-de-adesao_a1_1785019",
+          "title": "3h Greve dos enfermeiros. Sindicato fala em 60% de adesão"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-sindicato-greve-dos-enfermeiros-com-mais-de-60-de-adesao_a1_1784998",
+          "title": "23h Sindicato: greve dos enfermeiros com mais de 60% de adesão"
+        }
+      ]
+    },
+    {
+      "title": "Hack bij Jogos Santa Casa en datalek bij Ryanair",
+      "category": "Samenleving",
+      "lead": "Bij een cyberaanval op de website en app van de staatsloterij Jogos Santa Casa zijn persoonsgegevens van spelers buitgemaakt. Bij Ryanair lekten gegevens van zo'n 500.000 passagiers uit.",
+      "body": [
+        "Het portaal en de app van Jogos Santa Casa waren getroffen door een cyberaanval. Daarbij werden persoonsgegevens van spelers zichtbaar. Volgens de organisatie zijn gegevens over inzetten, saldi op spelerskaarten en prijzen niet getroffen en nog steeds veilig.",
+        "Ryanair bevestigde dat een beveiligingslek bij een externe betaaldienst, APEXX, de persoonsgegevens van ongeveer 500.000 passagiers blootlegde. Bankgegevens zijn volgens de luchtvaartmaatschappij niet in gevaar gekomen. De eigen systemen van Ryanair zouden niet zijn geraakt."
+      ],
+      "context": "Jogos Santa Casa organiseert onder meer Euromilhões en de krasloten. Het valt onder de Santa Casa da Misericórdia de Lisboa. Wie bij een van beide is geregistreerd, doet er goed aan alert te zijn op phishingmails en -sms'jes.",
+      "slug": "hack-bij-jogos-santa-casa-en-datalek-bij-ryanair",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkdwTmtYWmF4SV8xNzlyRnBUYmlsZ0RRazFja2ZQQXVqbFFmX1JmQkZJWGNiNnBBNEZHNzVIMFRwN1FvT0JuNl9ORUlsdl8xd1d0ck9sV1ZXbFJYd2xCd3JLcFA0VU9CUjd1eDRwT1pxalJYT3AtUEtQUlhCOTBIVjBEVFYxSk5TRnFkWkV2bHdBaEx0UVZiU2ZRdjVTdlkyMWNWNnIwVHFMLXBfUDdQQUlwVXk1dw?oc=5",
+          "title": "Site e aplicação afetados. Portal dos Jogos Santa Casa alvo de ciberataque - RTP"
+        },
+        {
+          "name": "RTP Notícias",
+          "url": "https://www.rtp.pt/noticias/noticiario-antena1/2h-ciberataque-a-santa-casa-expos-dados-de-apostadores_a1_1785018",
+          "title": "2h Ciberataque à Santa Casa expôs dados de apostadores"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2485/",
+          "title": "4h. Ciberataque aos Jogos Santa Casa expôs dados pessoais"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/11/falha-de-seguranca-expoe-dados-pessoais-de-500-mil-passageiros-da-ryanair/",
+          "title": "Falha de segurança expõe dados pessoais de 500 mil passageiros da Ryanair"
+        }
+      ]
+    },
+    {
+      "title": "Kort uit de buurt: spoedpost Arganil, begrotingen en vervoer op afroep",
+      "category": "Regio",
+      "lead": "De spoedpost in Arganil was opnieuw overdag dicht, en Arganil en Oliveira do Hospital stelden hun begrotingen voor 2027 vast. Verder kort nieuws uit de directe omgeving.",
+      "body": [
+        "Arganil (ca. 15 km van Meda de Mouros): de basisspoedpost (SUB, Serviço de Urgência Básica) was overdag gesloten wegens gebrek aan een arts. Dit is een vervolg op de twee sluitingen waarover we eerder schreven. De PSD eist nu een oplossing voor de herhaalde sluitingen.",
+        "De gemeente Arganil heeft een begroting van 48,2 miljoen euro, met meer investeringen in woningen, zorg en cultuur. De PS in Arganil vindt dat er te weinig overleg was en dat de prioriteiten niet kloppen. Zondag is Arganil gastheer van de eerste Taça de Portugal de Trail die door de atletiekbond FPA wordt georganiseerd.",
+        "Oliveira do Hospital (ca. 15 km): de gemeente keurde een begroting van 51,6 miljoen euro goed, met de nadruk op huisvesting, wegen en onderwijs. Het vervoer-op-afroep SIT FLEXI telt daar al meer dan 7.600 reserveringen. Volgens de berichten is Oliveira do Hospital koploper in het gebruik ervan.",
+        "Verkeer: op 9 december gebeurde een ongeluk aan het eind van de IC6 in de gemeente Tábua. Op de EN17 bij Oliveira do Hospital raakten twee mensen gewond bij een botsing tussen twee auto's."
+      ],
+      "context": "SIT FLEXI is een systeem van flexibel openbaar vervoer: je reserveert vooraf een rit, bijvoorbeeld van een dorp naar het gemeentecentrum. In dunbevolkte gemeenten is het een alternatief voor vaste buslijnen. Informatie is te krijgen bij de Câmara Municipal.",
+      "slug": "kort-uit-de-buurt-spoedpost-arganil-begrotingen-en-vervoer-o",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXlrbjBiTV9iR0dWS2JzTjlXQlFBSXROOGp6WnhpR2w4SjFOdjdBNlhURHdHOE9yZVRPWGlzMU85VGhFQk5HWHQ3dC1JT21oVVJFS29MdEVNaDZ1cVNDZ3BESmNFLWt2Y3d5bkZiUGl6bkRnRnRTQWthaVNDWmZwdGc2dElYVVVheGxTODZqTUVwbmtLZ3A2UkVfbw?oc=5",
+          "title": "SUB de Arganil encerrado de dia por falta de um médico - Diário de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzNtQlNZRldkeWg5WXU3Z2ZFZHd0Y2ltaVd2UnZmRHAxb3dEYXZEa3JKUUdvVHdWQzBONUgzSFhKZy1pNWs5a0h3bTRieDlPcm9wNWgyX1RuTEJpaE03Sk5nYU5iTGppRG51Vno5b2hQRTk1TWxWR3BpWl84eGg4ZHJHZWNTN0VGTXhXMHlCNjJHYlFyS0trNVhOeW5ZNHZm0gGmAUFVX3lxTE5WWXhaQXFVM19KZkhmQmtpMk5ST2NGS0dnamRUejNpUXlBTnVTSmtVbVRMS1BiZ2NGTktHQXAwUE8teU1YUFVPcEhBVklSc0VCWXhpSzA5OFVUbGYzVUpGd1E3bWJvODZXR2VpdldQQVBZVVQtX1NiNWZZV3RKQVNienp1UE1ILV9CS0laQkU1TzB5MjB4X0FLWTBvenRSRkhSV05oR0E?oc=5",
+          "title": "PSD exige solução para encerramentos da Urgência Básica de Arganil - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNckx1Y1dZdElSVnNjZWI0aHNtQVpMT2FJRDFrZ0d4ZlNmWjBLRFdFY3RNRFNmdVoxX2cteEFrM0JXbkF0RmJXcXRzejZJUTM0M3hDZl9RYkZRbEl5T0hfLUpTeGVsNVl1XzJqOUtIOGNJcFptVUFETlBkZEp6R2o5b09GcjRYYTlCU1dGZDlERG1Da1hZYnBYOG9VWllNeERJZ0g1LW1UQU1lclBwQnJ1VXdlTlA4UVNaODlfMnZR0gHDAUFVX3lxTE84Z2s2cVo0R1FBYUhTbTNxQUJwdVFKSVVubU9id0tPOUNBOFRmYW4wYkJFb3paakRGV01sanRSRWNaYWxxUnAyOUdhMTZodnFwcXdZbjEwY3dYWjRQazllU285QlB2VFZJU1YtTVF4MmNwY3pjY0dMSmJacDBSZ2NzV0hsa3BSVkFxYVhnNGFNZThCdUJWTW5Ua2EyaHhJSE1VRXJvVW1FcFpMMzNRbUs2VF82M1NhVFp2RmxtTTluZEVsTQ?oc=5",
+          "title": "Arganil: Orçamento de 48,2 milhões de euros reforça investimento na habitação, saúde e cultura - Rádio Boa - Rádio Boa Nova - Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSVhEbzNYclIxTXdubHRpNEVRNEVyYXZadzFtcGwwaVEyaVEyN0VSb19WSXh1aGc5UTY5Zl9Uc1ktQ0ZHdHdZcWFTaXVqZ25ERVNHZW1LZHAxWVhHTnlRSnZVZnppOHBJeGxYeTM1cjZMOGd5aXJaeTJ4QUlmNHRBazI2SzNWNDBtTlVrLW9BTnJyZjN3TUI3STZ0eHhtYXN3TVNrZnJENjhEbHFCMThpYVNNSFVLMFBRQ2RZTk5LeGtXVjJoX1ZpRG5YUEJ1cDTSAdQBQVVfeXFMUGxZZTkyTTFBQllFbDRVWGJvalgzR0dvbk5yVTZvdml6Nl9VWERfRVpqUnVqMnNCUm5EZmdsNzBJMUNxbGpPX0o4Zk45WjFNNmtoVl84dUgycjY4V2p6eHJKSElGVTZMdktzVnJpd1dDVE5xUF9ZY0Y1b0R1OWJaRWVNTU1JZ3RpbV9sYkpmNVZEaTliQ0l0Mk90ZVpoWVNMdmFfd0k4RWtkU3EzckQ5THpqSFlwZmhuMjZXLU5zdUFSUVU4ZWNFTlpMc0ZsR3N1dWZkcmM?oc=5",
+          "title": "PS de Arganil aponta falta de diálogo e prioridades desajustadas no orçamento de 48,2 milhões de euros - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaUdjb1hselZIWVpGU0RUZGI2NUN4YXVoSV9zVXVfS1NXT0hsNXJUc3lzTmZHV1M2dnJFdnZhR3RNajU2OEZreFgyWXZlcFR4M1IxTFJBNkpSSWhUOENDWW5reXhTMkp1V0MxaGF5QVZJcWFORmtjbkRTR3o3LTlsT01sNXBCd2x2a0Q4NHowRkRhSW1NZTZhV1dOX1FHSjBENmV4U21KSkVpdTRNRU42QWExUHFzc2sxSy16cmdBV3htMHZHaS13dzNkSUFBSVk?oc=5",
+          "title": "Arganil inaugura a primeira Taça de Portugal de Trail organizada pela FPA este domingo - Federação Portuguesa de Atletismo"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMUlqWVIyVXBueFpXUGcteUp3RVM1LUlpSlE5eGRwY1BZNmJMYXYyQ0o4dmFFVEp5VkNwVUQtN0NDQm9MbDVLWjZZeHo1akRjRnBCcEw3SU1hLU5vODZDOWwxUE1Ua1FKWTc2VHdpeFBOMHVLZXNEaUhoZWRYM3dESjZlU1JVbkNnV0IwMzliR2pwYnFRdFRWejc0U3dpVnpZT0RFbWVvY1dHbGxSLUpwMXFTX1FOSm9McHkwdmlHUTFVbktIX0JFUElvaHJyUQ?oc=5",
+          "title": "Oliveira do Hospital aprovou orçamento de 51,6 milhões \"com aposta na habitação, rede viária e educação\" - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZm1BS2F2aTlOZllFdlJNTjd3RXpheGI2aHIxSHZXMU80VThDb3lQUlh3aWhBZkpCX1JMcnpJaEczRDhpU2hZX1ZfWnZiQjZaV0lDQVVXWVNsVXVTOXZXWlFYOEp4X1NjOW1EVDRGZG5XNmsteC14RkFtdmhuWkdyMjlwWlZuZ3hnTU1uQ3pDb1JCaFltbm5DNFJ2VkRCMDBKUEstVFZEMEozN205SWhvY1FtNVY4YWw4MnIzU0pQdjVNYUNIR2pkbFF2NklELWJ1?oc=5",
+          "title": "Oliveira do Hospital lidera a adesão ao programa SIT FLEXI – Transporte Flexível a Pedido - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNekRzZlJhZ3l0Q1NWamVGQ3p0bjVrNUlYdlR1VXJaZkNWa2JvRXhWdGRDSUJ6OXo4RjZ0cTVwcXdfZnQ1dTdqbUFVRnh3MXUzdGwxSVVqQlFhX2FfWWxyNnFVazdSRE1xU2k3N3J2VjBSMVFQdk5EYnpiMlRtUXg0VkxfcEtLWkFvWE9aVVpVOXhkdDNBc1B6WW9zdkRWbGJuMnoxX0E4MC1vd1dBSnVRNmExSm5STXRZaXl4NF9XSWlDZHFQaXhVWU1wMEpNMGFTWXBvaVBmX2wtX1NYQ194R3FKaW9sTE1DX2c?oc=5",
+          "title": "SIT FLEXI reforça mobilidade e coesão social em Oliveira do Hospital com mais de 7.600 reservas acumuladas - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUG9Tb0o0MWpRU3RnVmhRaHRtRmtJb1ZKMjBSR3VhWXRybDlhU3ZBemJtc0xHSjBjamtkcERqWUZMcUJueVJYQnBoeGZTdXFsakRiY21wTXpUTTVwNDdRUWZEMTQyWWRSRlB6N3dFd0JTMS01M18wZW1lU1dxdXhGN0Qwckl1U053MkJEQl930gGOAUFVX3lxTE1Qb1NvSjQxalFTdGdWaFFodG1Ga0lvVkoyMFJHdWFZdHJsOWFTdkF6Ym1zTEdKMGNqa2RwRGpZRkxxQm55UlhCcGh4ZlN1cWxqRGJjbXBNelRNNXA0N1FRZkQxNDJZZFJGUHo3d0V3QlMxLTUzXzBlbWVTV3F1eEY3RDBySXVTTncyQkRCX3c?oc=5",
+          "title": "Carro despistou-se no final do IC6 no concelho de Tábua - CentroTV"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcGFJTUhQWEVwY3NrcmdGclE4NVAyMG9yQUdVWW9vYXdBYzVQN1BCTWJjemd4Xy1mYnJGRmswcjRxV0lpcHYybWR4cDNzcW11OHh4bjBwVG1GNTNRMXpsQVEtNk9JRVJ0OC1aZU42ODYxckJ5MjBSQ1BoWDQ2SU50dFdtQ0VxSk9mVTlkWTFfQlM1UEZxTFlhYmVn0gGaAUFVX3lxTFBwYUlNSFBYRXBjc2tyZ0ZyUTg1UDIwb3JBR1VZb29hd0FjNVA3UEJNYmN6Z3hfLWZickZGazByNHFXSWlwdjJtZHhwM3NxbXU4eHhuMHBUbUY1M1ExemxBUS02T0lFUnQ4LVplTjY4NjFyQnkyMFJDUGhYNDZJTnR0V21DRXFKT2ZVOWRZMV9CUzVQRnFMWWFiZWc?oc=5",
+          "title": "Colisão entre duas viaturas no final do IC6 no concelho de Tábua - CentroTV"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS3UteTBKRlRsX0hsMEhjb2psRWxHMWxUa1FMc3Y2aUItZEVKTkNjSWpsNExkdWFGVXJPMmtYR29QUzdLd0s2VTFfczVQdFFEaVlzcDQ0SkxTZ2RTdXhEYWhYRjcxcGlDMkk1RmFZb2xOQ2E3WEEyVmllMVZuSmJSaEVHSlNvRHBKQzlUcXZlTzdxMm5DUlhiODl2TzBfZ0VjQmFGdkFpWWFFUlZVRmo40gGvAUFVX3lxTE1LdS15MEpGVGxfSGwwSGNvamxFbEcxbFRrUUxzdjZpQi1kRUpOQ2NJamw0TGR1YUZVck8ya1hHb1BTN0t3SzZVMV9zNVB0UURpWXNwNDRKTFNnZFN1eERhaFhGNzFwaUMySTVGYVlvbE5DYTdYQTJWaWUxVm5KYlJoRUdKU29EcEpDOVRxdmVPN3EybkNSWGI4OXZPMF9nRWNCYUZ2QWlZYUVSVlVGajg?oc=5",
+          "title": "Colisão entre dois veículos provoca dois feridos na EN17 em Oliveira do Hospital - CentroTV"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "fogo controlado",
+      "nl": "gecontroleerd branden",
+      "example": "O Governo quer aumentar as áreas submetidas a fogo controlado."
+    },
+    {
+      "pt": "gasóleo",
+      "nl": "diesel",
+      "example": "O preço do gasóleo vai baixar significativamente na segunda-feira."
+    },
+    {
+      "pt": "a urgência está encerrada",
+      "nl": "de spoedeisende hulp is gesloten",
+      "example": "O SUB de Arganil está encerrado de dia por falta de um médico."
+    },
+    {
+      "pt": "médico de família",
+      "nl": "huisarts",
+      "example": "O Pacto quer garantir médico de família a mais de 95% dos utentes."
+    },
+    {
+      "pt": "chumbar (o orçamento)",
+      "nl": "(de begroting) wegstemmen",
+      "example": "O orçamento de Lisboa foi chumbado pela oposição."
+    },
+    {
+      "pt": "adesão",
+      "nl": "deelname (aan een staking)",
+      "example": "O sindicato fala em 60% de adesão à greve."
+    }
+  ]
+}
