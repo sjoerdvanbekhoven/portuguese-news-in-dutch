@@ -1,0 +1,341 @@
+{
+  "id": "2026-12-13-0626",
+  "generatedAt": "2026-12-13T06:26:55.086Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 231,
+  "intro": "Het binnenland en het lokaal bestuur staan centraal: Portugal vierde dat de eerste gemeenteraadsverkiezingen vijftig jaar geleden plaatsvonden, terwijl gemeenten klagen over te weinig geld. Voor wie kippen of eenden houdt is er een belangrijke maatregel: vanwege vogelgriep moet pluimvee in heel continentaal Portugal binnen blijven. Verder gingen in achttien steden duizenden mensen de straat op voor betaalbare woningen, en wil de regering TAP volledig aan Lufthansa verkopen.",
+  "articles": [
+    {
+      "title": "Vogelgriep: ophokplicht voor pluimvee in heel continentaal Portugal",
+      "category": "Landbouw",
+      "lead": "De veterinaire dienst DGAV heeft bepaald dat alle pluimvee in continentaal Portugal verplicht binnen of afgeschermd moet worden gehouden. Ook in andere Europese landen gelden zulke maatregelen.",
+      "body": [
+        "De Direção-Geral de Alimentação e Veterinária (DGAV) heeft een verplichte ophokplicht (confinamento obrigatório) ingesteld voor pluimvee (aves de capoeira) in heel continentaal Portugal. De Azoren en Madeira vallen daar dus niet onder.",
+        "Volgens ECO sluit Portugal hiermee aan bij een patroon dat zich elders in Europa herhaalt in periodes met een hoger besmettingsrisico, vooral wanneer trekvogels arriveren. Ook in Spanje, het Verenigd Koninkrijk en Nederland gelden vergelijkbare verplichtingen.",
+        "De bron noemt geen einddatum en geen details over uitzonderingen. Wie zelf kippen, eenden of ganzen houdt, doet er goed aan de actuele regels op de website van de DGAV of bij de dierenarts na te gaan."
+      ],
+      "context": "De DGAV is de nationale autoriteit voor voedselveiligheid en diergezondheid, vergelijkbaar met de NVWA in Nederland. Een ophokplicht geldt doorgaans ook voor hobbyhouders met een paar kippen: het doel is contact met wilde (trek)vogels te voorkomen.",
+      "slug": "vogelgriep-ophokplicht-voor-pluimvee-in-heel-continentaal-po",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/12/de-espanha-ao-reino-unido-gripe-aviaria-impoe-confinamento-de-aves-em-varios-paises/",
+          "title": "De Espanha ao Reino Unido, gripe aviária impõe confinamento de aves em vários países"
+        }
+      ]
+    },
+    {
+      "title": "Duizenden demonstreren in achttien steden voor betaalbaar wonen",
+      "category": "Samenleving",
+      "lead": "Het platform Casa para Viver organiseerde zaterdag een landelijke actiedag tegen hoge woonprijzen en de nieuwe huurwet. In Lissabon grepen politie en gemeentepolitie 's nachts in toen actievoerders tenten wilden opzetten voor het stadhuis.",
+      "body": [
+        "Een maand na de vorige grote demonstraties gingen zaterdag opnieuw duizenden mensen de straat op voor het recht op huisvesting (direito à habitação) en tegen de nieuwe huurwet (lei do arrendamento). De Plataforma Casa para Viver riep op tot acties in achttien steden, met als boodschap dat mensen niet langer 'verpletterd' willen leven onder prijzen en onzekerheid.",
+        "In Lissabon wilde de beweging Acampada de Lisboa overnachten op de Praça do Município, voor het kantoor van burgemeester Carlos Moedas. De gemeente had het plein afgezet. Na een volksvergadering zetten de actievoerders rond 1 uur 's nachts toch zo'n tien tenten op; de gemeentepolitie haalde die weg en de snelle interventie-eenheid van de PSP trad op tegen de demonstranten. Later besloot de groep zich terug te trekken; volgens Público beloofden ze zondag terug te komen.",
+        "In Coimbra kwamen ongeveer vijftig mensen samen op het Largo da Portagem. De Conselho das Repúblicas, de koepel van de traditionele studentenhuizen in Coimbra, verklaarde zich solidair met de woonbeweging en waarschuwde voor het risico op uitzetting."
+      ],
+      "context": "Woningnood is een van de grootste politieke thema's in Portugal: huren en koopprijzen zijn sterk gestegen, vooral in Lissabon en Porto, maar de druk is ook in middelgrote steden als Coimbra voelbaar. De PSP is de nationale politie in steden; op het platteland is dat de GNR.",
+      "slug": "duizenden-demonstreren-in-achttien-steden-voor-betaalbaar-wo",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/12/milhares-de-pessoas-marcham-em-lisboa-pela-habitacao/",
+          "title": "Milhares de pessoas marcham em Lisboa pela habitação"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/12/dia-de-luta-pelos-precos-das-casas-regressa-as-ruas/",
+          "title": "Dia de luta pelos preços das casas regressa às ruas"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU9ZNlNZUUpXUXNRclV2RW5GYTdKb0VsZUhiZlRqTVBFcVcxT3k5SGN4Rk0wR1IyN2RLcjdnQm1FWVZfTDlBOEI5a19iYVNob3hrcGUzcHE0QzRvWG9mS2cyckVfdndZOEhPbll6TjJwMWJXZ21YNy1GX21lVjM0b0c4QkI0SzRlMkxYdkMxM252X2ttb3hWMlRwajl5SW05SlFxRWdHVEw5LVBDS3lzU3dR?oc=5",
+          "title": "Protestos pela habitação. Milhares de manifestantes voltam a sair à rua - RTP"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3098701/acampada-de-lisboa-decide-pernoitar-esta-noite-na-praca-do-municipio#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Acampada de Lisboa decide pernoitar esta noite na Praça do Município"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3098691/acampada-de-lisboa-reunida-na-praca-do-municipio-apos-camara-impedir-pernoita#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Acampada de Lisboa reunida na Praça do Município mesmo após proibição"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/13/sociedade/noticia/acampada-lisboa-decide-pernoitar-montar-tendas-praca-municipio-2198139",
+          "title": "Polícia retira várias tendas da Acampada de Lisboa da Praça do Município"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3098715/psp-interveio-sobre-a-acampada-de-lisboa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "PSP interveio sobre a Acampada de Lisboa em frente do gabinete de Moedas"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/especiais/tres-horas-de-assembleia-que-terminaram-em-cinco-minutos-de-intervencao-policial-a-noite-em-que-a-acampada-tentou-voltar-a-lisboa/",
+          "title": "A noite em que a Acampada tentou voltar a Lisboa"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2486/",
+          "title": "4h. Manifestantes decidem desmobilizar da Praça do Município"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOREVFV3NBajQyY1lBQUFCSmRzVTRGbnJpdFZZMjVMb2ZjWGVQck5YTTN5dFZsdms3YnpZYUpCOUhsS3dKel9pUTktTERCaE5zejk2S3JZckVsYmRWRUNOaGd4UEthQzNUZDYwVDJKdHN2VkZ5RGJjcjhNdVZvNF9fUFA1cm84RGZ1ZnZ4YlZSdjZIY3VOc00tSW0zZ2lDeU9PTjU1SVBseDRjWTltU0FVcFVNcmtQYlNYMTBRdHkxQUxVd0o4MXNpejVfdkF5X1pzZ3FFZ0NfRVVzSk8xamc1WUFqRW16YkxLQlhQVmNnM29adlgwaUdYMVVDdUxDN09uSUE?oc=5",
+          "title": "Acampada decide montar tendas na Praça do Município em Lisboa. Milhares saíram às ruas e ficou uma promessa: voltar em 2027 - Expresso"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/manifestacao-pela-habitacao-reune-cerca-de-50-pessoas-em-coimbra/",
+          "title": "Manifestação pela habitação reúne cerca de 50 pessoas em Coimbra"
+        },
+        {
+          "name": "Google Nieuws Coimbra",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQN3djcEhwa05aMEZscnJGZk9xd2lLNlpEMlNaQWlYU2V3MkE4ckxCanBjdm1JVjdLUk5LTWZ6TUZfSVJobzhtQU55c0F3bGRtdl9Nc0dqU0RqcThzdDQ1bk5sa1FweGRKVmN1V3VWb0NYT1I1QlRob2drUkJkdko2SGgyOHJkaDlaRExkUDVIRGdCdGV0WjlLWm9udXpLdXk5bnNsR0xnVjBodENmR0xmVHhicTdjaDlwNkg3dUVpMkZPX3MzZW5ONlJ0alg5dWZlenkxQnJkYTFYbnVSZjZlSTA5OUR6VFNLSG1VV1E1cHpBN19FdjVyVW5WV3BWSkdTUktCQzM5N01EdERiSHc?oc=5",
+          "title": "Conselho das Repúblicas de Coimbra manifesta solidariedade com movimentos pelo direito à habitação e alerta para risco de despejo - SAPO"
+        },
+        {
+          "name": "Google Nieuws Coimbra",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2EzVDdMMWREejJyOGVSYjRDbEVybGEzMUYwdGF6TUh2V0lSOXB4ZUx4ZnhVSlYzSjFzejZaVE1vRkZVcUZSeFlZNHhja2RJYy1lQ2FONVlxWk5TVklnb21aV1dLendpaVBVcnVtUG03VThDanE5eE90bGlsVlFhc0VjMjhKWE1tMDczNmRYWjlfX0ZWQXBZZ3JiUUZZU3k3?oc=5",
+          "title": "Repúblicas de Coimbra solidárias com movimento pela habitação - Esquerda.net"
+        }
+      ]
+    },
+    {
+      "title": "Regering wil TAP volledig aan Lufthansa verkopen",
+      "category": "Economie",
+      "lead": "Premier Luís Montenegro noemt de verkoop van alle aandelen van nationale luchtvaartmaatschappij TAP aan Lufthansa een 'unieke kans'. De communistische partij PCP reageert fel.",
+      "body": [
+        "Montenegro herhaalde dat het land moet nadenken over wat hij een 'oportunidade única' noemt: de verkoop van het volledige kapitaal van TAP aan het Duitse Lufthansa. Volgens de regering garandeert de operatie investeringen van vier miljard euro in vliegtuigen voor TAP.",
+        "PCP-leider Paulo Raimundo zei zaterdagavond dat de regering 'met dit Kerstmis TAP aan de Duitsers geeft', de zorg aan private partijen en de huisvesting aan banken en vastgoedfondsen. Hij stelde ook dat wanneer de regering over 'hervorming' spreekt, dat een 'machadada' (bijlslag) betekent voor werknemersrechten en publieke diensten.",
+        "Commentatoren wijzen erop dat er weinig transparantie is over het privatiseringsproces, maar dat Montenegro's doel – volledige verkoop – altijd duidelijk is geweest."
+      ],
+      "context": "TAP is sinds de coronacrisis grotendeels in staatshanden, na een redding met publiek geld. Over de mate van privatisering wordt al jaren politiek gestreden. Montenegro (PSD) leidt een minderheidsregering; de PCP is de communistische partij.",
+      "slug": "regering-wil-tap-volledig-aan-lufthansa-verkopen",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/12/eco-quiz-governo-quer-privatizacao-de-100-da-tap-ja/",
+          "title": "ECO Quiz. Governo quer privatização de 100% da TAP já?"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/opiniao/a-rota-da-tap-rumo-aos-100-parece-tracada/",
+          "title": "A rota da TAP rumo aos 100% parece traçada"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3098716/raimundo-acusa-governo-de-querer-dar-tap-aos-alemaes-e-habitacao-a-banca#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Raimundo acusa Governo de querer dar TAP aos alemães e habitação à banca"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/politica/3098703/quando-o-governo-fala-em-reforma-o-que-quer-dizer-e-machadada-paulo-raimundo#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "\"Quando o Governo fala em reforma, o que quer dizer é machadada\""
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2523/",
+          "title": "3h. Acampada volta a erguer tendas na Praça do Município"
+        }
+      ]
+    },
+    {
+      "title": "Vijftig jaar lokaal bestuur: gemeenten willen meer geld en een nieuwe wet",
+      "category": "Politiek",
+      "lead": "Op 12 december was het vijftig jaar geleden dat de eerste democratische gemeenteraadsverkiezingen plaatsvonden. Bij de herdenkingen klonk vooral de roep om meer financiële armslag voor gemeenten en freguesias.",
+      "body": [
+        "In het hele land kwamen de gemeentelijke assemblees (assembleias municipais) zaterdag bijeen om de vijftigste verjaardag van de eerste autárquicas van 1976 te markeren. President António José Seguro deed dat in Penamacor, waar hij opgroeide: 'Vijftig jaar geleden kwam de democratie naar alle plaatsen van Portugal, nu moet de toekomst naar alle plaatsen van ons land komen.'",
+        "De voorzitter van de CCDR Centro, de regionale coördinatiecommissie, zei te hopen dat gemeenten als 'cadeau' een nieuwe Wet op de Lokale Financiën (Lei das Finanças Locais) krijgen die hun financiële capaciteit versterkt. De vereniging van gemeenten ANMP waarschuwt dat taken die de staat aan gemeenten heeft overgedragen, vooral in het onderwijs, structureel te weinig worden gefinancierd: gemeenten betalen veel meer uit eigen begroting dan ze ontvangen.",
+        "De burgemeester van Coimbra, Ana Abrunhosa, vindt het juridische fundament van gemeenten en freguesias 'uitgeput' en pleit voor een structurele hervorming. Oud-voorzitter van de freguesia-vereniging Anafre, Jorge Veloso, noemt de bestuurlijke hervorming van 2013, waarbij tijdens de 'troika'-periode 1.168 freguesias werden samengevoegd, 'een ramp'."
+      ],
+      "context": "Portugal kent twee lagen lokaal bestuur: de gemeente (município, bestuurd door de Câmara Municipal) en daaronder de freguesia, met een eigen Junta de Freguesia. Meda de Mouros is zo'n freguesia binnen de gemeente Tábua. Hoeveel geld gemeenten krijgen, bepaalt mede wat er aan wegen, schoolvervoer en zorg in het binnenland gebeurt.",
+      "slug": "vijftig-jaar-lokaal-bestuur-gemeenten-willen-meer-geld-en-ee",
+      "sources": [
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/11/assembleias-municipais-assinalam-50-anos-das-primeiras-eleicoes-autarquicas/",
+          "title": "Assembleias municipais assinalam 50 anos das primeiras eleições autárquicas"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/seguro-alerta-que-a-democracia-tem-ainda-muito-a-fazer-por-todas-as-terras-do-pais/",
+          "title": "Seguro alerta que a democracia tem ainda muito a fazer por todas as terras do país"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/ccdr-centro-espera-que-municipios-recebam-de-prenda-nova-lei-das-financas-locais/",
+          "title": "CCDR Centro espera que municípios recebam de prenda nova Lei das Finanças Locais"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/11/municipios-alertam-para-subfinanciamento-das-competencias-descentralizadas-e-pedem-reforco/",
+          "title": "Municípios alertam para subfinanciamento das competências descentralizadas e pedem reforço"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/ana-abrunhosa-reclama-reforma-estruturante-do-poder-local/",
+          "title": "Ana Abrunhosa reclama reforma estruturante do poder local"
+        },
+        {
+          "name": "Campeão das Províncias",
+          "url": "https://www.campeaoprovincias.pt/2026/12/11/ex-presidente-da-anafre-jorge-veloso-considera-um-desastre-a-reforma-administrativa-de-2013/",
+          "title": "Ex-presidente da Anafre Jorge Veloso considera “um desastre” a reforma administrativa de 2013"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/12/50-anos-do-poder-local-a-constituir-as-suas-fundacoes-contra-os-ventos-do-centralismo/",
+          "title": "50 anos do poder local a constituir as suas fundações contra os ventos do centralismo"
+        }
+      ]
+    },
+    {
+      "title": "Kou en mogelijk sneeuw in de Serra da Estrela volgende week",
+      "category": "Klimaat & Natuur",
+      "lead": "Het wordt kouder in de Serra da Estrela en volgende week kan daar weer flink sneeuw vallen.",
+      "body": [
+        "Volgens Notícias de Coimbra gaat de kou in de Serra da Estrela 'aantrekken' en kan de sneeuw al in de komende week in kracht terugkeren. De bron geeft geen precieze temperaturen of dagen.",
+        "De Serra da Estrela ligt ruwweg 40 kilometer ten oosten van Meda de Mouros. Ook in de Serra do Açor en de dalen rond Tábua en Arganil kan het daardoor koud worden; houd rekening met nachtvorst voor gewassen en waterleidingen en volg de waarschuwingen van het weerinstituut IPMA."
+      ],
+      "context": "Het IPMA (Instituto Português do Mar e da Atmosfera) is het Portugese KNMI en geeft weerwaarschuwingen per district uit, ook voor het district Coimbra.",
+      "slug": "kou-en-mogelijk-sneeuw-in-de-serra-da-estrela-volgende-week",
+      "sources": [
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/frio-vai-apertar-e-neve-promete-pintar-as-paisagens-de-branco-saiba-quando/",
+          "title": "Frio vai apertar e neve promete pintar as paisagens de branco: saiba quando"
+        }
+      ]
+    },
+    {
+      "title": "Kort uit de buurt: spoedpost Arganil, geld voor wegen en ongelukken",
+      "category": "Regio",
+      "lead": "De PSD eist een oplossing voor het telkens sluiten van de spoedpost in Arganil, Oliveira do Hospital krijgt extra geld voor wegen en er waren verkeersongelukken op de IC6, EN17 en IP3.",
+      "body": [
+        "Spoedpost Arganil (ongeveer 15 km van Meda de Mouros): de Urgência Básica (SUB) was opnieuw overdag dicht wegens het ontbreken van een arts en sloot twee keer in vijf dagen. Nieuw is dat de PSD nu een oplossing eist voor de herhaalde sluitingen.",
+        "Oliveira do Hospital (ongeveer 15-20 km) krijgt nog eens 3,08 miljoen euro om wegen te herstellen. De gemeente nam ook deel aan de ondertekening van aanvullingen op het Fundo de Emergência Municipal, het noodfonds voor gemeenten.",
+        "Verkeer: aan het einde van de IC6 in de gemeente Tábua botsten twee auto's. Op de EN17 bij Oliveira do Hospital raakten bij een aanrijding twee mensen gewond. Op de IP3 bij Penacova vielen in de nacht van zaterdag op zondag bij een botsing tussen twee personenauto's één dode en vier gewonden.",
+        "Arganil is zondag gastheer van de eerste Taça de Portugal de Trail, een landelijke trailrun-competitie van de atletiekbond FPA."
+      ],
+      "context": "Een SUB (Serviço de Urgência Básica) is de eenvoudigste vorm van spoedeisende hulp; als die dicht is, moet men uitwijken naar het ziekenhuis in Coimbra of het spoedalarmnummer 112 bellen. De IC6 is de hoofdweg van Coimbra richting Tábua en Oliveira do Hospital.",
+      "slug": "kort-uit-de-buurt-spoedpost-arganil-geld-voor-wegen-en-ongel",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXlrbjBiTV9iR0dWS2JzTjlXQlFBSXROOGp6WnhpR2w4SjFOdjdBNlhURHdHOE9yZVRPWGlzMU85VGhFQk5HWHQ3dC1JT21oVVJFS29MdEVNaDZ1cVNDZ3BESmNFLWt2Y3d5bkZiUGl6bkRnRnRTQWthaVNDWmZwdGc2dElYVVVheGxTODZqTUVwbmtLZ3A2UkVfbw?oc=5",
+          "title": "SUB de Arganil encerrado de dia por falta de um médico - Diário de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3BNSXh4SjEwZ2RwN1UzbWx0Y3A4NHZpZkNYUW1sUU9oRWd0SEJ1UU5JOG1sTE0xT2JOSUVISlVKU2x4WjFxZnZTNnNYUU0wLUpBVmNla2wwLW1yQ3N2eEdjMFZheEdHM2J3M2J4TjFhQVBJN0N3aTZ5RkJWY21NcENEamk4SVNPa3VEMTBFMFhGaHhXNUE?oc=5",
+          "title": "Serviço de Urgência de Arganil fecha duas vezes em 5 dias - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzNtQlNZRldkeWg5WXU3Z2ZFZHd0Y2ltaVd2UnZmRHAxb3dEYXZEa3JKUUdvVHdWQzBONUgzSFhKZy1pNWs5a0h3bTRieDlPcm9wNWgyX1RuTEJpaE03Sk5nYU5iTGppRG51Vno5b2hQRTk1TWxWR3BpWl84eGg4ZHJHZWNTN0VGTXhXMHlCNjJHYlFyS0trNVhOeW5ZNHZm0gGmAUFVX3lxTE5WWXhaQXFVM19KZkhmQmtpMk5ST2NGS0dnamRUejNpUXlBTnVTSmtVbVRMS1BiZ2NGTktHQXAwUE8teU1YUFVPcEhBVklSc0VCWXhpSzA5OFVUbGYzVUpGd1E3bWJvODZXR2VpdldQQVBZVVQtX1NiNWZZV3RKQVNienp1UE1ILV9CS0laQkU1TzB5MjB4X0FLWTBvenRSRkhSV05oR0E?oc=5",
+          "title": "PSD exige solução para encerramentos da Urgência Básica de Arganil - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlo3QU1TMkkyRkRFVWNjWEJTY0ZGOC1sS0lNc1BlV3dxaDhPczllWmFCblh5dmVVWW54UjNVanItYks5XzY5c1I5MjdpSzVESkNFemJHN3oxM29UNm56M2g2SlJ3cXpMejFSY1RtMlRhVVZWQkZ6QktUN3JtaWxkZHItTW15cDJOdUlyelFyeFFCUE1DM1ZnellBZ21BTERzS1dN0gGoAUFVX3lxTE42VE96bnQyWkZfV194SlF6UnZ5NE1ERUY3Uzd3VGJfY0NIZG5XVzN3VVBWaDdVc0dSVy1GTE9yQ2h1OUdlZmhPTWduX095QVllX0ppdjVsR3hnMnpETk42bE5mdjRhdGItQUtwbDI0aklFYlRtMXRNZDB2LWFqS1A1bGVnZHVJRlo3STM2bGwxTGdFY2h4T1ZVVE5vbzdmOTZpOVF3X3c5dA?oc=5",
+          "title": "Oliveira do Hospital recebe mais 3,08 milhões para recuperar estradas - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQVBMSjZiTGw1X1F4N0ItMHRJdzIzUTlwaGN4SU1hbjBjOHVHZTIzYTJXZER1dExMc2FtTm5fc0x5aG9FOVB0bjNEYXZHdWNSaTFJMWRSVFBtdG1nYk9hbFNfbnB1UFhmcjRqZ0hiaFhjRzkxMm9zMTFGQ2tkTXYyVjN2eDJQaWZpU1RQaWhfd2VUbjBHdHBDWnZQMHRhLWlLS1BVM0lhVkRreDI4VExNX1B2aFZySWpmem11MV91bTJUcktM?oc=5",
+          "title": "Oliveira do Hospital participa na assinatura de adendas ao Fundo de Emergência Municipal - Câmara Municipal de Oliveira do Hospital"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcGFJTUhQWEVwY3NrcmdGclE4NVAyMG9yQUdVWW9vYXdBYzVQN1BCTWJjemd4Xy1mYnJGRmswcjRxV0lpcHYybWR4cDNzcW11OHh4bjBwVG1GNTNRMXpsQVEtNk9JRVJ0OC1aZU42ODYxckJ5MjBSQ1BoWDQ2SU50dFdtQ0VxSk9mVTlkWTFfQlM1UEZxTFlhYmVn0gGaAUFVX3lxTFBwYUlNSFBYRXBjc2tyZ0ZyUTg1UDIwb3JBR1VZb29hd0FjNVA3UEJNYmN6Z3hfLWZickZGazByNHFXSWlwdjJtZHhwM3NxbXU4eHhuMHBUbUY1M1ExemxBUS02T0lFUnQ4LVplTjY4NjFyQnkyMFJDUGhYNDZJTnR0V21DRXFKT2ZVOWRZMV9CUzVQRnFMWWFiZWc?oc=5",
+          "title": "Colisão entre duas viaturas no final do IC6 no concelho de Tábua - CentroTV"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUk1SUVfOFpvREc5LU9mXzdtdXpsbUVLY2p4VG81OE1sSnJLZGgxbEJuVERabjhEdDJZYUhKRkt5WEZPRmxsb1NlXzk3MHJDZ0dsSW9fNGlZT2YyaFVBU0p1UnV6NW1LMnNkNnBjOU1sMVhLVWpIX1BKU2xxY2xTbi1zTVJRRVRYLUlvYkxBMVpvVS1LQjBETm1jOS1OV094N25xMU0ta0I5QdIBrwFBVV95cUxNS3UteTBKRlRsX0hsMEhjb2psRWxHMWxUa1FMc3Y2aUItZEVKTkNjSWpsNExkdWFGVXJPMmtYR29QUzdLd0s2VTFfczVQdFFEaVlzcDQ0SkxTZ2RTdXhEYWhYRjcxcGlDMkk1RmFZb2xOQ2E3WEEyVmllMVZuSmJSaEVHSlNvRHBKQzlUcXZlTzdxMm5DUlhiODl2TzBfZ0VjQmFGdkFpWWFFUlZVRmo4?oc=5",
+          "title": "Colisão entre dois veículos provoca dois feridos na EN17 em Oliveira do Hospital - CentroTV"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/tragedia-no-ip3-em-penacova-colisao-provoca-uma-vitima-mortal-e-quatro-feridos/",
+          "title": "Tragédia no IP3 em Penacova! Colisão provoca uma vítima mortal e quatro feridos"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVEdZQkpvaFJCOWNQenJSWld4bDZ5d1NuVjY2MGI1QXY3QnFjcF93aE5BeENIc1NYY0Q2czd0LXVJWEhWSXBOTWpBZ2ZlaXlvZk5MS0IxMVpObU1GcXJXeTdYcDR5eVpiZFFKRnpnT0t3NE9CeTYydzhnRmkwVmE0eDRnSEYtMzVYZU5QaEZIZ21IaDVlS2xHTTFfNllDdkc0dUkzaThNNVp3MmtCeHR6QURmaTJEVi1jVjUyQ3ZwbEVrNVktR0E5MFFEUQ?oc=5",
+          "title": "Arganil inaugura a primeira Taça de Portugal de Trail organizada pela FPA já neste domingo - Diário de Coimbra"
+        }
+      ]
+    },
+    {
+      "title": "Penacova: aardbeiboomproject uit de as van de branden verdubbelt omzet",
+      "category": "Regio",
+      "lead": "Het project Terras de Mondalva in São Pedro de Alva (gemeente Penacova) teelt medronho en heeft zijn omzet verdubbeld; er staan nieuwe investeringen van 350.000 euro gepland.",
+      "body": [
+        "Terras de Mondalva, gevestigd in São Pedro de Alva, ongeveer 30 kilometer van Meda de Mouros, wordt beschreven als een project dat 'uit de as is geboren' – een verwijzing naar de bosbranden die de streek troffen. Het werkt met de medronho, de aardbeiboom.",
+        "Volgens Notícias de Coimbra heeft het bedrijf zijn omzet verdubbeld en gaat het naar een nieuwe fase, met investeringen van 350.000 euro. Verdere details staan niet in de bron."
+      ],
+      "context": "De medronheiro (aardbeiboom, Arbutus unedo) is inheems, verdraagt droogte en arme grond en loopt na brand goed weer uit. De vruchten worden gegeten, tot jam verwerkt of gestookt tot aguardente de medronho. Het is een populaire soort in herbebossing en permacultuur in Centraal-Portugal.",
+      "slug": "penacova-aardbeiboomproject-uit-de-as-van-de-branden-verdubb",
+      "sources": [
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/nasceu-das-cinzas-e-hoje-e-um-negocio-de-sucesso-em-penacova-projeto-de-medronho-duplica-faturacao-e-prepara-novos-investimentos-de-350-mil-euros/",
+          "title": "Nasceu das cinzas e hoje é um negócio de sucesso em Penacova: Projeto de medronho duplica faturação e prepara novos investimentos de 350 mil euros"
+        }
+      ]
+    },
+    {
+      "title": "EU bereikt akkoord over de digitale euro",
+      "category": "Economie",
+      "lead": "De Europese instellingen zijn het eens geworden over het juridisch kader voor een digitale euro, die de afhankelijkheid van Amerikaanse betaalbedrijven moet verminderen.",
+      "body": [
+        "De instellingen van de Europese Unie hebben een akkoord gesloten over het wettelijk kader voor de digitale euro. Volgens berichtgeving is een belangrijk doel de afhankelijkheid van Amerikaanse betaaldiensten als Visa en Mastercard te verkleinen.",
+        "De Europese Centrale Bank onderzoekt daarbij zogeheten 'flexibele cryptografie' om de digitale euro te beveiligen. Wanneer de digitale euro daadwerkelijk beschikbaar komt, staat niet in de bronnen."
+      ],
+      "context": "De digitale euro is een elektronische vorm van contant geld, uitgegeven door de ECB, bedoeld als aanvulling op munten en biljetten. Hij zou in de hele eurozone gelden, dus zowel in Nederland als in Portugal.",
+      "slug": "eu-bereikt-akkoord-over-de-digitale-euro",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzNwdXZQQ2Z3Vjh3V3E5aWJYSkNvaVdQdzEwdXRoVElfVlRrUjhVN3ZlVmRuY1lBb2dVXzdzTldReHYxWUMyZEFaWDYwRm5HdllaLUxFUU5reEctLWxvSUJWcDFuTHAzUm1TVHNtUTlGNmJKdXpBTFp4UnJhTktWaTdJNzRLaXZyTm5TaHFCSm96ZUY2cG0yXzBlSXhYQU9Jek9GSTZqV25yNTjSAaYBQVVfeXFMTkRHdVBvWVBaWnFQWncyUV9tMU0xZWpCbHFiQmJRRm42WWliNnJTYWI5aWd6bWJ5bFBibk5WWWd4Q2drVWZjR2ZYSldONm1WcTZmWHczWXVQNTJmRElHU2k1dDBESmQ4LW9ZQkpYSExlamoxRUNFQW1BYXZLZkl1MUx3YTFIVVBCREJ6NkloSnZCalpyaGZtam5hd2c4X2VmV0pfSTJYdw?oc=5",
+          "title": "O euro digital em cinco perguntas e respostas - Jornal de Negócios"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "aves de capoeira",
+      "nl": "pluimvee (kippen, eenden e.d.)",
+      "example": "A DGAV determinou o confinamento obrigatório das aves de capoeira."
+    },
+    {
+      "pt": "confinamento obrigatório",
+      "nl": "verplicht ophokken / verplichte opsluiting",
+      "example": "O confinamento obrigatório aplica-se a Portugal continental."
+    },
+    {
+      "pt": "arrendamento",
+      "nl": "huur (van een woning)",
+      "example": "Milhares protestaram contra a nova lei do arrendamento."
+    },
+    {
+      "pt": "autarquia",
+      "nl": "lokale overheid (gemeente of freguesia)",
+      "example": "As autarquias pedem mais meios ao Governo."
+    },
+    {
+      "pt": "encerrado por falta de médico",
+      "nl": "gesloten wegens gebrek aan een arts",
+      "example": "O SUB de Arganil esteve encerrado de dia por falta de um médico."
+    },
+    {
+      "pt": "o frio vai apertar",
+      "nl": "het wordt flink kouder",
+      "example": "O frio vai apertar na Serra da Estrela na próxima semana."
+    }
+  ]
+}
