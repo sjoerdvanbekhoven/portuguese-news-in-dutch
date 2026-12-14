@@ -1,0 +1,325 @@
+{
+  "id": "2026-12-14-0626",
+  "generatedAt": "2026-12-14T06:26:59.748Z",
+  "model": "claude-opus-5-5",
+  "itemCount": 224,
+  "intro": "Het nieuws draait vandaag om wonen, migratie en de overheid: premier Montenegro waarschuwt dat buitenlanders die zich niet aan de regels houden het land moeten verlaten, en president Seguro heeft nieuwe regels voor nationaliteit en onverdeelde erfenissen ondertekend. Amnesty International beschuldigt de politie van buitensporig geweld tegen woonactivisten, het onderwijs worstelt met lerarentekort en wie met de kerst vliegt, moet rekening houden met stakingen. In de buurt maken Arganil en Oliveira do Hospital hun begrotingen voor 2027 bekend.",
+  "articles": [
+    {
+      "title": "Montenegro: buitenlanders die de regels niet naleven, worden uitgezet",
+      "category": "Politiek",
+      "lead": "Premier Luís Montenegro zegt dat buitenlanders in Portugal die zich niet aan de regels houden het land moeten verlaten. Het Nationaal Immigratieplan moet binnen enkele weken klaar zijn.",
+      "body": [
+        "Premier Luís Montenegro heeft zaterdag duidelijk gemaakt dat buitenlanders die in Portugal wonen en de regels niet naleven, worden weggestuurd. \"Têm que ir embora\" (ze moeten vertrekken), citeerden onder meer RTP en SIC Notícias.",
+        "Volgens Montenegro wordt het Nationaal Immigratieplan (Plano Nacional de Imigração) in de komende weken afgerond. Daarmee wil de regering naar eigen zeggen 'het gebouw compleet maken' en het beleid in de verschillende onderdelen uitvoeren.",
+        "De premier noemde het doel een 'gereguleerde en humane immigratie'. Wat het plan concreet inhoudt en welke regels precies bedoeld zijn, staat nog niet in de berichtgeving."
+      ],
+      "context": "Montenegro (PSD) leidt een centrumrechtse minderheidsregering. Migratie is sinds de opkomst van de rechts-populistische partij Chega een belangrijk politiek thema. Vergunningen voor buitenlanders lopen via AIMA, het agentschap voor integratie, migratie en asiel. Als EU-burger val je onder andere regels dan migranten van buiten de EU, maar je moet je wel als inwoner registreren.",
+      "slug": "montenegro-buitenlanders-die-de-regels-niet-naleven-worden-u",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/13/montenegro-avisa-que-estrangeiros-que-nao-cumpram-as-regras-serao-expulsos/",
+          "title": "Montenegro avisa que estrangeiros que não cumpram as regras serão expulsos"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0YzRjlvcEhtTDVYeTI1WExVNmlYdk5aeU4yVW0xdWxKMDV2V3NDVzFZSXZwb09Fc1ZiLTAwX2xNRUVtZERpTlJCYlFZUjJ4TG1DVGVXVWhTalByaF9KREtoZEpsUGxFLTlQemVJcGFyYkFDWnkxZUtkZFg5WVdoQlFMS2gxS3I2Sm1tdlM4WUVwbmc0SWhWODk0TXVPRWFqc29DdDBNRncwb3U4S3Q2UHRETkQ1V0h3UUwwQzlXMWU1c2FneElTNkNEaENLbTVy?oc=5",
+          "title": "\"Têm que ir embora\". Montenegro avisa que estrangeiros que não cumpram regras serão expulsos - RTP"
+        }
+      ]
+    },
+    {
+      "title": "President ondertekent nieuwe nationaliteitsregels en regeling voor onverdeelde erfenissen",
+      "category": "Politiek",
+      "lead": "President António José Seguro heeft de uitvoeringsregels van de Nationaliteitswet ondertekend, samen met een mechanisme om onverdeelde erfenissen los te trekken. Ook de nieuwe wet voor de Rekenkamer is goedgekeurd.",
+      "body": [
+        "President António José Seguro heeft zaterdag vijf regeringsbesluiten ondertekend (promulgado). Een daarvan wijzigt het Regulamento da Nacionalidade Portuguesa, de uitvoeringsregels van de Nationaliteitswet. De Braziliaanse krant O Globo spreekt van een aanscherping van de regels voor het staatsburgerschap.",
+        "Daarnaast ondertekende Seguro nieuwe regels om zogeheten onverdeelde erfenissen (heranças indivisas) te deblokkeren. Details over hoe dat mechanisme werkt, staan nog niet in de berichtgeving.",
+        "Verder keurde de president de nieuwe wet op de organisatie en procedures van de Rekenkamer (Tribunal de Contas) goed. Daarmee veranderen onder meer de regels voor het 'visto prévio', de voorafgaande toetsing van overheidsuitgaven en -contracten."
+      ],
+      "context": "Onverdeelde erfenissen zijn in het Portugese binnenland een bekend probleem: grond en huizen zijn vaak van tientallen erfgenamen tegelijk, waardoor verkoop, onderhoud en brandpreventie vastlopen. Wie grond wil kopen, stuit hier regelmatig op. De president moet wetten ondertekenen voordat ze in werking treden; hij kan ook een veto uitspreken.",
+      "slug": "president-ondertekent-nieuwe-nationaliteitsregels-en-regelin",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/13/presidente-da-republica-promulga-diploma-que-regulamenta-lei-da-nacionalidade/",
+          "title": "Presidente da República promulga diploma que regulamenta Lei da Nacionalidade"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcHltMHNfeUktYUk5MjRIVE1tcnVhcmVGSTR1QUZPdktBWEhmZ3NzNVgxclZVejA0eHlTRTFVNGxna1o5Z2Y5VWN5WHk4a2dWSVRFYkU0WHgyVm9JT3NTenRILXpzdnlXWElrV0ZDckZkNHFkS2pCSEV4WWFsVnZ4dVpGYUt2OFZPWjFRdklwU3JUUDJCclRoTi02X1IzYjJQSXYtM0stM2tIZzUxRG40Tk5OeDl5VXFJSFFQRkVjblJITmRrVFdaWEdpbHYya1lYa3dwR1Z0dHJKNEt2?oc=5",
+          "title": "Seguro promulga regulamentação da Lei da Nacionalidade e novas regras para desbloquear heranças - Expresso"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/13/visto-previo-do-tribunal-de-contas-tem-novas-regras/",
+          "title": "Visto prévio do Tribunal de Contas tem novas regras"
+        }
+      ]
+    },
+    {
+      "title": "Amnesty: politie gebruikte 'onwettig en buitensporig' geweld tegen woonactivisten",
+      "category": "Samenleving",
+      "lead": "Volgens Amnesty International ging de politie (PSP) bij het ontruimen van protestkampen voor betaalbaar wonen in Lissabon en Porto te ver. Zaterdagnacht werden in Lissabon opnieuw vijf demonstranten opgepakt.",
+      "body": [
+        "Amnesty International Portugal heeft een rapport gepubliceerd over zes politieoperaties tussen 15 oktober en 1 november, waarbij de PSP protestkampen ('acampadas') voor het recht op huisvesting in Lissabon en Porto ontruimde. Daarbij vielen volgens het rapport minstens 178 gewonden.",
+        "Amnesty beschrijft wapenstokslagen op hoofd en ruggengraat, dreigen met tasers en het verhinderen van medische hulp. Ook mensen die geen bedreiging vormden, onder wie demonstranten die op de grond lagen, zouden zijn aangevallen. De organisatie noemt het geweld 'onwettig en buitensporig'.",
+        "Het protest gaat intussen door. Zaterdagavond demonstreerden zo'n honderd mensen bij het stadhuis van Lissabon (Praça do Município) tegen de dranghekken rond het plein. Rond middernacht haalden demonstranten hekken omver en ontstaken een rotje en rookbommen; minstens vijf mensen die het afgezette terrein betraden, werden aangehouden, geïdentificeerd en weer vrijgelaten. Eén kreeg een boete voor het bedekken van zijn gezicht; een ander zegt geweld van de politie te hebben ervaren.",
+        "Vorige editie berichtten we over demonstraties in achttien steden; het Amnesty-rapport en de nieuwe aanhoudingen zijn een nieuwe ontwikkeling."
+      ],
+      "context": "De PSP is de politie in de steden; op het platteland, zoals in Tábua, is de GNR verantwoordelijk. De woningnood en stijgende huren zijn een van de grootste maatschappelijke thema's in Portugal.",
+      "slug": "amnesty-politie-gebruikte-onwettig-en-buitensporig-geweld-te",
+      "sources": [
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/14/sociedade/noticia/amnistia-internacional-psp-usou-forca-excessiva-acampadas-habitacao-2198180",
+          "title": "Amnistia Internacional diz que PSP usou força excessiva nas acampadas pela habitação"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3098981/amnistia-psp-usou-forca-ilegal-e-excessiva-para-dispersar-acampadas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Amnistia: PSP usou força \"ilegal e excessiva\" para dispersar acampadas"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.pt/2026/12/14/sociedade/noticia/manifestantes-habitacao-recusam-sair-praca-municipio-ate-retirada-grades-2198186",
+          "title": "Manifestantes identificados pela polícia depois de derrubarem grades na Praça do Município"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3098986/habitacao-pelo-menos-cinco-manifestantes-detidos-depois-de-entrarem-na-praca-do-municipio#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Pelo menos 5 manifestantes detidos após entrarem na Praça do Município"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3098999/manifestante-da-acampada-denuncia-violencia-policial-apos-libertacao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Manifestante denuncia violência policial: \"Quanto mais resistires...\""
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3098965/habitacao-manifestantes-junto-a-camara-de-lisboa-recusam-sair-ate-retirada-das-baias#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Manifestantes junto à CML recusam sair até retirada das baias"
+        }
+      ]
+    },
+    {
+      "title": "Ruim 4.400 leerlingen zitten sinds het begin van het schooljaar zonder (alle) leraren",
+      "category": "Samenleving",
+      "lead": "Een nieuw meetsysteem van het ministerie van Onderwijs laat zien dat 4.417 leerlingen sinds september voor minstens één vak geen les krijgen. In twee maanden gingen ruim een miljoen lessen verloren.",
+      "body": [
+        "Minister van Onderwijs Fernando Alexandre heeft cijfers gepresenteerd uit het nieuwe systeem NASA ('Número de Alunos Sem Aulas'), opgezet door het agentschap voor het onderwijsbeheer (AGSE). Volgens de cijfers hebben 4.417 leerlingen sinds het begin van het schooljaar niet voor alle vakken een leraar. Seixal, bij Lissabon, is de gemeente met de meeste gevallen; de derde cyclus (groep 7 tot en met 9) is het zwaarst getroffen.",
+        "In de afgelopen twee maanden gingen in totaal meer dan een miljoen lessen verloren, onder meer door stakingen. De minister noemt het systeem 'de moeder van alle hervormingen' in het onderwijs.",
+        "Het Bloco de Esquerda (radicaal links) beschuldigt de minister van 'experimenteren' met de aangekondigde onderwijsveranderingen. Maandag wordt bovendien in het parlement een petitie met ruim 13.000 handtekeningen aangeboden die vraagt om meer onderwijsassistenten (assistentes operacionais) op scholen."
+      ],
+      "context": "Het lerarentekort is al jaren een probleem in Portugal, vooral rond Lissabon en in de Algarve, waar wonen voor leraren duur is.",
+      "slug": "ruim-4-400-leerlingen-zitten-sinds-het-begin-van-het-schoolj",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/13/ha-4-417-alunos-sem-professores/",
+          "title": "Há 4.417 alunos sem professores"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3098976/alunos-perderam-mais-de-um-milhao-de-aulas-nos-dois-ultimos-meses-ministro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Alunos perderam mais de um milhão de aulas nos dois últimos meses"
+        },
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPaFJDZW4zaFdIdmFWdWlYOVpQaXJKaWdoZzJYNlRZSDhmLXpwMlMzbE5YMVlFb2k4WThQeF91OGZBY05FOUJqS1EwZ0NJdGg5VE5qSGhOanVtX1lpZDVWQXZ1d1BxU2M3QTFWWG1sWTFNNm9TWDg1NUpwTTFieTZ4QlJzM3ZKOS1XRHhnNDB1R3pBN1dwNnoxQ2I2a3BSSFlPZURKZlRuQl92Z2ptaUJSSnJJWVNTbERfSHBQakM0b2dwRjRqMTk5X2M3TjRqZU16d09xMTFrUGctVndueWRqV1ZjbUZlalctbENRZjZJd1lLNDh0VVRSbTFWNXdVU2FYVVRvOXVYMUhMN3lqZTNUY0hUVQ?oc=5",
+          "title": "Foi preciso um sistema NASA para saber: há 4.417 alunos sem aulas este ano. Saiba onde, em que anos e disciplinas - CNN Portugal"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/ha-4-417-alunos-sem-professores-desde-o-inicio-do-ano-letivo/",
+          "title": "Há 4.417 alunos sem professores desde o início do ano letivo"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/be-acusa-governo-de-experimentalismo-com-reforma-do-ensino/",
+          "title": "BE acusa Governo de experimentalismo com reforma do ensino"
+        },
+        {
+          "name": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/pais/3099017/peticao-pede-mais-assistentes-operacionais-e-chega-hoje-ao-parlamento#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed",
+          "title": "Petição pede mais assistentes operacionais e chega hoje ao Parlamento"
+        }
+      ]
+    },
+    {
+      "title": "Stakingen bij easyJet en Ryanair dreigen kerstreizen te verstoren",
+      "category": "Economie",
+      "lead": "Cabinepersoneel van easyJet en Ryanair kondigt stakingen aan in de feestdagen. Bij Ryanair leggen ook grondafhandelaars het werk neer op 27 en 28 december.",
+      "body": [
+        "Het cabinepersoneel van easyJet en Ryanair in Portugal heeft stakingen aangekondigd voor de kerstperiode. Bij easyJet wees het personeel een voorstel van de maatschappij af en kondigde het een staking aan rond oud en nieuw (Réveillon).",
+        "Medewerkers van de grondafhandeling (handling) van Ryanair staken op 27 en 28 december.",
+        "Uit een onderzoek van AirAdvisor blijkt bovendien dat op sommige belangrijke routes van en naar Portugal ongeveer één op de vijf vluchten minstens een uur vertraging had. Een reisverzekering kan volgens ECO extra bescherming bieden bovenop de wettelijke passagiersrechten."
+      ],
+      "context": "Wie vanuit het binnenland naar Nederland vliegt, gebruikt meestal Porto of Lissabon, waar easyJet en Ryanair veel vluchten uitvoeren. Bij vertraging of annulering gelden de Europese passagiersrechten.",
+      "slug": "stakingen-bij-easyjet-en-ryanair-dreigen-kerstreizen-te-vers",
+      "sources": [
+        {
+          "name": "Google Nieuws PT",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcjJYOGN0NkRPQkVuVTc3RFFhcFZWdjJnTnFHcU9CWHc4MXpQWUNUN1d5RWdWOTRKNXc4d25lU0c5SFotRmxYcTFza1BwMzhIOVdqampEOXVycmNvaFJYNGtxeC10RlNZSF9DaTBZYkI2Ry1OX3U3Ykd5MjJQbUdWWFNWbzlGREI0bWFFaFU5ekNYc1N4dm5uU3V4T2U5YS1MUVhxRDc5RmhUdlBmb3l3NUxibDN4djEwbUdadVdHWDZTTGs?oc=5",
+          "title": "Portugal: tripulantes de cabine da Easyjet e Ryanair anunciam greves para a quadra natalícia - Euronews"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/13/vai-viajar-no-natal-saiba-como-o-seguro-pode-ajudar-em-caso-de-atrasos-e-cancelamentos/",
+          "title": "Vai viajar no Natal? Saiba como o seguro pode ajudar em caso de atrasos e cancelamentos"
+        }
+      ]
+    },
+    {
+      "title": "ECB verwacht rente te verhogen; bacalhau mogelijk nog duurder",
+      "category": "Economie",
+      "lead": "Economen verwachten deze week een renteverhoging door de Europese Centrale Bank. Ook de begroting voor 2027 gaat naar de president, en de prijs van bacalhau kan volgend jaar verder stijgen.",
+      "body": [
+        "De centrale banken van de eurozone, het Verenigd Koninkrijk en Japan zullen deze week naar verwachting de Amerikaanse Federal Reserve volgen en de rente verhogen, meldt ECO. De aandacht gaat vooral uit naar signalen over het rentebeleid in 2027.",
+        "Ook gaat de Portugese staatsbegroting voor 2027 (OE2027) naar het presidentieel paleis in Belém, waar president Seguro moet beslissen over ondertekening.",
+        "De vereniging van bacalhau-verwerkers (AIB) waarschuwt dat de prijs van gedroogde gezouten kabeljauw in 2027 opnieuw kan stijgen als de problemen met de aanvoer en handelsverstoringen aanhouden. Volgens het statistiekbureau INE steeg de gemiddelde prijs in de eerste negen maanden van dit jaar al met 35,5 procent."
+      ],
+      "context": "In Portugal hebben veel hypotheken een variabele rente gekoppeld aan de Euribor, waardoor ECB-besluiten snel doorwerken in maandlasten. Bacalhau is het traditionele kerstavondgerecht (consoada), dus de prijs ligt in december extra gevoelig.",
+      "slug": "ecb-verwacht-rente-te-verhogen-bacalhau-mogelijk-nog-duurder",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/13/eco-da-semana-subida-do-bce-oe2027-viaja-para-belem-e-g20-em-miami/",
+          "title": "ECO da Semana: Subida do BCE, OE2027 viaja para Belém e G20 em Miami"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/13/bacalhau-pode-voltar-a-ficar-mais-caro-devido-a-distorcoes-comerciais/",
+          "title": "Bacalhau pode voltar a ficar mais caro devido a distorções comerciais"
+        }
+      ]
+    },
+    {
+      "title": "Arganil en Oliveira do Hospital presenteren begrotingen voor 2027",
+      "category": "Regio",
+      "lead": "Arganil trekt 48,2 miljoen euro uit voor 2027, Oliveira do Hospital 51,6 miljoen. Beide gemeenten zetten in op woningbouw.",
+      "body": [
+        "De gemeente Arganil, zo'n 15 kilometer van Meda de Mouros, werkt met een begroting van 48,2 miljoen euro voor 2027. Volgens de berichtgeving gaat er meer geld naar huisvesting, gezondheidszorg en cultuur.",
+        "Buurgemeente Oliveira do Hospital, eveneens op ongeveer 15 à 20 kilometer, keurde een begroting van 51,6 miljoen euro goed, 'met de nadruk op huisvesting, het wegennet en onderwijs'.",
+        "In Oliveira do Hospital heeft de Câmara Municipal bovendien 16 december vastgesteld als uiterste datum voor de afronding van de verbouwing van het gezondheidscentrum (Centro de Saúde)."
+      ],
+      "context": "De Câmara Municipal is het gemeentebestuur, onder leiding van een presidente da Câmara (burgemeester). De gemeentebegroting bepaalt onder meer investeringen in wegen, water en woningen; de gemeente stelt ook het tarief van de onroerendgoedbelasting IMI vast.",
+      "slug": "arganil-en-oliveira-do-hospital-presenteren-begrotingen-voor",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZDJYbWxQYVFfa0EyQWtMQnFkVW5LMGxBVThfVVNpV3lCM3dsSWlsNjgzajBqaFFKRV96RTJCWU9VUXBjUkFITW1paVlieHh2bllSUEtGUU9ZWFppQnpOWVZtQWZEU2tjTFRWaGtSQnpZRXY1X29ncHJSYXhvTDV6NWpVSzRRY1RFeXpVRlVLU0tLZ3J4TXBiVzlB?oc=5",
+          "title": "Arganil avança com orçamento de 48,2 milhões de euros para 2027 - Diário do Distrito"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcnM0dWM5SVg5Tkdtd1MtVnhVSkdEX3dhODVzTkdmcUwxNTQyYk9VckJ0VGZ6bHdHeG4yRXhVQ1JMcUY4cnJCUTBSdUgzNlZKX2h3YUtfeXRDVDQ1ejZIbmU2V09tLW5wM1pob28ycVNfakxOeTJrQ3VtdWhCLWdHb2J4cHpqWGkxME1sM0ZlR21GNU9aVDBQRlV2SUVJY3RGTHZsU0VJaVJLdFJkVHVmWEFJZmZRaUdkZFBGb3dnUF9aYU9mNGRBZldfOXVlTFRxdll4d2pFZw?oc=5",
+          "title": "Arganil: Orçamento de 48,2 milhões de euros reforça investimento na habitação, saúde e cultura - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMUlqWVIyVXBueFpXUGcteUp3RVM1LUlpSlE5eGRwY1BZNmJMYXYyQ0o4dmFFVEp5VkNwVUQtN0NDQm9MbDVLWjZZeHo1akRjRnBCcEw3SU1hLU5vODZDOWwxUE1Ua1FKWTc2VHdpeFBOMHVLZXNEaUhoZWRYM3dESjZlU1JVbkNnV0IwMzliR2pwYnFRdFRWejc0U3dpVnpZT0RFbWVvY1dHbGxSLUpwMXFTX1FOSm9McHkwdmlHUTFVbktIX0JFUElvaHJyUdIB0wFBVV95cUxOelpoRFVENU5ZSC05WlNKUnhMVDREa1dmYUl3Y0t4YXF3SWc0SGZ4OFZWZkEwRzJmWF96WURIZ3RlNXo1WFUxcEFrR3ZIVXNOSnVnUDJsOEtBUjZGM3hWYk9PQUw3LUlNUWNEd1FEVFFwaTI5bGlnRS1OY0RQMTVBaElDOExhQkM0cXFRLU5Ec3hSSm1HTnpHajdsWjBQYndXTVlhLW85eTdOcGxNNEZnRm50am5fd3pSRHQwTEw0d0h5OGVsSm1VS2VCZWFKUEV4dW1B?oc=5",
+          "title": "Oliveira do Hospital aprovou orçamento de 51,6 milhões “com aposta na habitação, rede viária e educação” - Correio da Beira Serra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbHVOa3BkcEFnSmI2R2pQTjNFd0NmSGZuTlZWMXNVZ1pxSnl5Q2UtZDR3UDZ3Q3A1aER4bXNHaU1jcTFvRHdmMHg5TkRlVFlyMWZ2UUFleEwxdWltS1lGdHJ5V1hRelJfNkFuNDZEZUZfYVhCWkI4X2FGd3B4dWhCRW81WEh4YVI0WlJXcm0tU3k2cWgyZGZqazJieWI5VTFnQ3RyQzVsRks3VHp2ZUM2UHVtYmVSSGhUOHNERFdpVmJ1NkJJMVFSd3E0Vm55bmR5MjJlMWhB0gHbAUFVX3lxTE9RMENUMFg2VFpBVDlxZTg5Q0dybW1hNWFaZURFNmF6VUYtUzhTanRWc3U4RlpNVGY4OUdqbU51N0k0UDJLR3pDYnNDdUdrallVOWRwUHBZc0NRNUVFSndtYVExc1VIZmhZZmRGRnBpSy15bDhhZXdhM2xZNHlBS1ktSHRkZ3dRRDkycGs3RGtMMkhRVUN3RHJsQTZZSWRTRHJ3RUNvWENRRnIybDNZdm81WXVEMU9oaEVNSEN0WjNObnE0RVpKY0ljMi1idXRLUnU2N2MwTU1QZ0tOdw?oc=5",
+          "title": "Câmara fixou 16 de Dezembro como prazo para conclusão das obras do Centro de Saúde de Oliveira do Hospital - Correio da Beira Serra"
+        }
+      ]
+    },
+    {
+      "title": "Kort uit de buurt: vervoer op afroep, spoedpost Arganil en ongelukken",
+      "category": "Regio",
+      "lead": "Het belbusje in Oliveira do Hospital wordt druk gebruikt, de sluitingen van de spoedpost in Arganil blijven onderwerp van discussie en op de IP3 bij Penacova viel een dode.",
+      "body": [
+        "Oliveira do Hospital loopt voorop bij het programma SIT FLEXI, vervoer op afroep (transporte flexível a pedido). Het programma telt in de gemeente inmiddels meer dan 7.600 reserveringen.",
+        "De basisspoedpost (SUB) in Arganil was opnieuw overdag gesloten wegens gebrek aan een arts; volgens Notícias de Coimbra ging hij binnen vijf dagen twee keer dicht. Daarover berichtten we vorige keer al; nieuw is dat de PSD nu een oplossing voor de sluitingen eist.",
+        "Op de IP3 bij Penacova (ongeveer 40 kilometer ten westen van Meda de Mouros) kwam zaterdagavond een vrouw om het leven bij een frontale botsing tussen twee auto's, richting Viseu. Twee mensen raakten zwaargewond en twee lichtgewond. Op de EN17 in Oliveira do Hospital raakten donderdag twee mensen gewond bij een aanrijding.",
+        "De civiele bescherming van Covilhã waarschuwt met het koude weer voor koolmonoxide (monóxido de carbono) van komfoortjes (braseiras) en kachels binnenshuis."
+      ],
+      "context": "De SUB in Arganil is de dichtstbijzijnde spoedpost voor een groot deel van de Serra do Açor; bij sluiting moeten patiënten uitwijken naar het ziekenhuis in Coimbra of elders. Bel bij nood altijd 112. SIT FLEXI is een regionaal systeem waarbij je vooraf een rit reserveert, bedoeld voor dunbevolkte gebieden zonder vaste busdienst.",
+      "slug": "kort-uit-de-buurt-vervoer-op-afroep-spoedpost-arganil-en-ong",
+      "sources": [
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZm1BS2F2aTlOZllFdlJNTjd3RXpheGI2aHIxSHZXMU80VThDb3lQUlh3aWhBZkpCX1JMcnpJaEczRDhpU2hZX1ZfWnZiQjZaV0lDQVVXWVNsVXVTOXZXWlFYOEp4X1NjOW1EVDRGZG5XNmsteC14RkFtdmhuWkdyMjlwWlZuZ3hnTU1uQ3pDb1JCaFltbm5DNFJ2VkRCMDBKUEstVFZEMEozN205SWhvY1FtNVY4YWw4MnIzU0pQdjVNYUNIR2pkbFF2NklELWJ1?oc=5",
+          "title": "Oliveira do Hospital lidera a adesão ao programa SIT FLEXI – Transporte Flexível a Pedido - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNekRzZlJhZ3l0Q1NWamVGQ3p0bjVrNUlYdlR1VXJaZkNWa2JvRXhWdGRDSUJ6OXo4RjZ0cTVwcXdfZnQ1dTdqbUFVRnh3MXUzdGwxSVVqQlFhX2FfWWxyNnFVazdSRE1xU2k3N3J2VjBSMVFQdk5EYnpiMlRtUXg0VkxfcEtLWkFvWE9aVVpVOXhkdDNBc1B6WW9zdkRWbGJuMnoxX0E4MC1vd1dBSnVRNmExSm5STXRZaXl4NF9XSWlDZHFQaXhVWU1wMEpNMGFTWXBvaVBmX2wtX1NYQ194R3FKaW9sTE1DX2c?oc=5",
+          "title": "SIT FLEXI reforça mobilidade e coesão social em Oliveira do Hospital com mais de 7.600 reservas acumuladas - SAPO"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXlrbjBiTV9iR0dWS2JzTjlXQlFBSXROOGp6WnhpR2w4SjFOdjdBNlhURHdHOE9yZVRPWGlzMU85VGhFQk5HWHQ3dC1JT21oVVJFS29MdEVNaDZ1cVNDZ3BESmNFLWt2Y3d5bkZiUGl6bkRnRnRTQWthaVNDWmZwdGc2dElYVVVheGxTODZqTUVwbmtLZ3A2UkVfbw?oc=5",
+          "title": "SUB de Arganil encerrado de dia por falta de um médico - Diário de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3BNSXh4SjEwZ2RwN1UzbWx0Y3A4NHZpZkNYUW1sUU9oRWd0SEJ1UU5JOG1sTE0xT2JOSUVISlVKU2x4WjFxZnZTNnNYUU0wLUpBVmNla2wwLW1yQ3N2eEdjMFZheEdHM2J3M2J4TjFhQVBJN0N3aTZ5RkJWY21NcENEamk4SVNPa3VEMTBFMFhGaHhXNUE?oc=5",
+          "title": "Serviço de Urgência de Arganil fecha duas vezes em 5 dias - Notícias de Coimbra"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzNtQlNZRldkeWg5WXU3Z2ZFZHd0Y2ltaVd2UnZmRHAxb3dEYXZEa3JKUUdvVHdWQzBONUgzSFhKZy1pNWs5a0h3bTRieDlPcm9wNWgyX1RuTEJpaE03Sk5nYU5iTGppRG51Vno5b2hQRTk1TWxWR3BpWl84eGg4ZHJHZWNTN0VGTXhXMHlCNjJHYlFyS0trNVhOeW5ZNHZm0gGmAUFVX3lxTE5WWXhaQXFVM19KZkhmQmtpMk5ST2NGS0dnamRUejNpUXlBTnVTSmtVbVRMS1BiZ2NGTktHQXAwUE8teU1YUFVPcEhBVklSc0VCWXhpSzA5OFVUbGYzVUpGd1E3bWJvODZXR2VpdldQQVBZVVQtX1NiNWZZV3RKQVNienp1UE1ILV9CS0laQkU1TzB5MjB4X0FLWTBvenRSRkhSV05oR0E?oc=5",
+          "title": "PSD exige solução para encerramentos da Urgência Básica de Arganil - Correio da Beira Serra"
+        },
+        {
+          "name": "Diário As Beiras",
+          "url": "https://www.asbeiras.pt/colisao-no-ip3-em-penacova-faz-um-morto-e-quatro-feridos/",
+          "title": "Colisão no IP3 em Penacova faz um morto e quatro feridos"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/francinete-morre-em-violenta-colisao-frontal-no-ip3-em-penacova/",
+          "title": "Francinete morre em violenta colisão frontal no IP3 em Penacova"
+        },
+        {
+          "name": "Google Nieuws lokaal",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUk1SUVfOFpvREc5LU9mXzdtdXpsbUVLY2p4VG81OE1sSnJLZGgxbEJuVERabjhEdDJZYUhKRkt5WEZPRmxsb1NlXzk3MHJDZ0dsSW9fNGlZT2YyaFVBU0p1UnV6NW1LMnNkNnBjOU1sMVhLVWpIX1BKU2xxY2xTbi1zTVJRRVRYLUlvYkxBMVpvVS1LQjBETm1jOS1OV094N25xMU0ta0I5QdIBrwFBVV95cUxNS3UteTBKRlRsX0hsMEhjb2psRWxHMWxUa1FMc3Y2aUItZEVKTkNjSWpsNExkdWFGVXJPMmtYR29QUzdLd0s2VTFfczVQdFFEaVlzcDQ0SkxTZ2RTdXhEYWhYRjcxcGlDMkk1RmFZb2xOQ2E3WEEyVmllMVZuSmJSaEVHSlNvRHBKQzlUcXZlTzdxMm5DUlhiODl2TzBfZ0VjQmFGdkFpWWFFUlZVRmo4?oc=5",
+          "title": "Colisão entre dois veículos provoca dois feridos na EN17 em Oliveira do Hospital - CentroTV"
+        },
+        {
+          "name": "Notícias de Coimbra",
+          "url": "https://www.noticiasdecoimbra.pt/protecao-civil-alerta-braseiras-e-aquecedores-podem-esconder-um-perigo-fatal-dentro-de-casa/",
+          "title": "Proteção civil alerta: Braseiras e aquecedores podem esconder um perigo fatal dentro de casa"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "pt": "têm que ir embora",
+      "nl": "ze moeten vertrekken",
+      "example": "Os estrangeiros que não cumpram as regras têm que ir embora."
+    },
+    {
+      "pt": "herança indivisa",
+      "nl": "onverdeelde erfenis",
+      "example": "O Governo criou um mecanismo para desbloquear heranças indivisas."
+    },
+    {
+      "pt": "greve",
+      "nl": "staking",
+      "example": "Os tripulantes da easyJet anunciaram uma greve no Réveillon."
+    },
+    {
+      "pt": "taxa de juro",
+      "nl": "rente",
+      "example": "O BCE deve aumentar as taxas de juro esta semana."
+    },
+    {
+      "pt": "orçamento",
+      "nl": "begroting",
+      "example": "Arganil avança com um orçamento de 48,2 milhões de euros para 2027."
+    },
+    {
+      "pt": "serviço de urgência",
+      "nl": "spoedeisende hulp, spoedpost",
+      "example": "O serviço de urgência de Arganil fechou duas vezes em cinco dias."
+    }
+  ]
+}
